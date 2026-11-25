@@ -121,7 +121,6 @@ description: "Find answers about operation priorities, planning dates, grouping,
 | Why is the list still filtered after I close search? | [Answer](/en/help-center/faq/planning-and-imports#search-keeps-filtering) |
 | Can I choose two customers and still filter by priority? | [Answer](/en/help-center/faq/planning-and-imports#combine-find-filters) |
 | How do I search for P10 or OP10? | [Answer](/en/help-center/faq/planning-and-imports#find-priority-code) |
-| Why does the page move straight to the board or table when I scroll? | [Answer](/en/help-center/faq/planning-and-imports#focus-scroll) |
 | How do I find an order in Gantt without searching every machine? | [Answer](/en/help-center/faq/planning-and-imports#gantt-find-order) |
 | Why did going to a machine replace another one or leave the order view? | [Answer](/en/help-center/faq/planning-and-imports#gantt-find-machine) |
 | Can I find a product if I only know its name? | [Answer](/en/help-center/faq/planning-and-imports#product-name-search) |
@@ -148,6 +147,12 @@ description: "Find answers about operation priorities, planning dates, grouping,
 | Why is Save Mapping unavailable? | [Answer](/en/help-center/faq/planning-and-imports#import-save-disabled) |
 | Should I choose Save and import or Import without saving? | [Answer](/en/help-center/faq/planning-and-imports#import-save-question) |
 | Will saving a smaller file erase my saved column choices? | [Answer](/en/help-center/faq/planning-and-imports#import-missing-columns) |
+| How do I choose the filters that stay at the top? | [Answer](/en/help-center/faq/planning-and-imports#filter-float) |
+| How do I show and enlarge a product picture on a card? | [Answer](/en/help-center/faq/planning-and-imports#product-image) |
+| Can I show the revision and highlight planned values on cards? | [Answer](/en/help-center/faq/planning-and-imports#card-revision-highlight) |
+| What does 2/5 in the parts column mean, and can I tick parts here? | [Answer](/en/help-center/faq/planning-and-imports#orders-parts-count) |
+| Can I select every machine or a whole hall at once? | [Answer](/en/help-center/faq/planning-and-imports#select-machines-together) |
+| Can I hide start and end dates without hiding durations? | [Answer](/en/help-center/faq/planning-and-imports#orders-table-choices) |
 
 <a id="operation-priority" />
 
@@ -878,12 +883,6 @@ Yes. In the Planner, two customer chips show work for either customer; an order-
 
 In the Planner’s Find box, type P10 for order priority 10, OP10 for operation priority 10, or 10 for both choices. Choose the suggestion to apply it. Names, lowercase letters, and spaces work too. See [priority search](/en/platform-intro/pages/search-and-filter).
 
-<a id="focus-scroll" />
-
-## Why does the page move straight to the board or table when I scroll?
-
-On larger screens, the Planner and Orders & Products move from the upper controls to the work area as you scroll down. Scroll up from its top to return. The page glides between the controls and the work area and never stops half-way between the two. The orders table keeps its headings and page controls visible, and the footer is reachable below. This is automatic, has no setting, and is off on phones. See [scrolling behavior](/en/platform-intro/pages/search-and-filter).
-
 <a id="gantt-find-order" />
 
 ## How do I find an order in Gantt without searching every machine?
@@ -1039,3 +1038,39 @@ After **Import (n)**, choose **Save and import** to keep your changed mapping fo
 ## Will saving a smaller file erase my saved column choices?
 
 No: when you choose **Map Columns → Save Mapping**, a column missing from this file keeps its saved choice for future files. If you choose a replacement column, that new choice is saved instead, as explained in [saved mappings](/en/platform-intro/pages/erp-upload-planner#save-mapping).
+
+<a id="filter-float" />
+
+## How do I choose the filters that stay at the top?
+
+Scroll past the filter panel or toolbar to show **Filter Float**. Open its three-dot menu and choose your controls. Your account remembers the choice separately on each page. In the Planner this works in the rows layout. Follow [choose your controls](/en/platform-intro/workflows/search-and-filter#filter-float).
+
+<a id="product-image" />
+
+## How do I show and enlarge a product picture on a card?
+
+In the Planner, enable **Columns → Product image**. On the PDA page, use the gear icon, then **Card Display Settings → Columns → Product image**, and select **Save**. It starts off. Tap an available thumbnail beside the card buttons to enlarge it. See [card display choices](/en/platform-intro/pages/data-acquisition#choose-the-assignment-view). Admins upload one picture per product under **Admin Panel → Configure Products & Orders → Products → Upload Image**; a product without a picture has no thumbnail. Admins can enable **Product image** for all tablets of selected machines through **Admin Panel → PDA access templates**; see [PDA access templates](/en/platform-intro/pages/bde-access-templates).
+
+<a id="card-revision-highlight" />
+
+## Can I show the revision and highlight planned values on cards?
+
+Enable **Columns → Revision** in the Planner. It is off by default. The revision comes from the parts list imported with the operation, using the import’s **Ref. Stand** column. Only operations imported with a parts list have a revision. For example, an operation imported with A1 shows A1 on its card, so the person preparing the machine can see that the drawing changed from A0. **Highlight** emphasizes any visible text, including revision and planned values. On the PDA page, quantities, scrap, planned duration, preparation and planned dates can also be highlighted. Coloured chips keep their own colours. See [Planner card details](/en/platform-intro/pages/assignment-planner#search-filters-and-card-details).
+
+<a id="orders-parts-count" />
+
+## What does 2/5 in the parts column mean, and can I tick parts here?
+
+It means two of five parts are still open. Enable **Columns → Parts list** and optionally **Revision**, then click an operation’s count to open the list. Anyone with the required access can tick parts; Admins can edit. Use the operation’s own row; the order’s summary row leaves **Parts list** and **Revision** empty. An operation without a parts list shows a dash. Follow [check parts](/en/platform-intro/workflows/parts-lists).
+
+<a id="select-machines-together" />
+
+## Can I select every machine or a whole hall at once?
+
+Yes. Choose **Select all** in the first row or use a hall’s checkbox for that hall’s machines. You can still tick machines individually. In Planner and Gantt, **Select all** fills up to the 25-machine limit. The Planner’s hall filter also offers **Select all**. Pickers show up to two machine chips and +N for the rest; Orders & Products shows one chip and +N. Close the Gantt picker to apply the choice. See [planning controls](/en/platform-intro/pages/assignment-gantt#view-controls-and-limits).
+
+<a id="orders-table-choices" />
+
+## Can I hide start and end dates without hiding durations?
+
+Yes. In Orders & Products, **Columns** offers **Planned Start**, **Planned End**, **Actual Start** and **Actual End** separately. They are on by default. The table also remembers your rows-per-page choice and keeps headings visible as you scroll. See [Orders & Products](/en/platform-intro/pages/orders-products).

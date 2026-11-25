@@ -30,6 +30,10 @@ Users open it from the dashboard navigation.
 
 Open ⓘ beside a setting to understand its effect; see [Help on every page (ⓘ)](/en/platform-intro/concepts/field-help).
 
+**Filter Float** keeps your chosen controls at the top once the filter panel or toolbar scrolls out of view. Use its three-dot menu to choose what stays there. Your choice is saved for your account separately on each page. The ⓘ explains the bar. Scroll back to the original controls to hide it. See [Filter Float](/en/platform-intro/pages/search-and-filter#keep-controls-visible-with-filter-float).
+
+In the machine picker, choose **Select all** in the first row or use a hall’s checkbox to select that hall’s machines. You can also tick machines individually. The picker stays on one line and shows one machine chip and +N for the rest.
+
 ## What You Can Do
 
 - Search, filter, and sort across the complete order dataset.
@@ -55,6 +59,8 @@ A production order brings the planned work together. Within it, work orders cont
 ### Check Parts for an Operation
 
 Open an order, then use an existing operation’s edit icon to find **Parts list** below its details. Anyone with access can tick parts there. Admins can also add or edit the list. See [parts lists in order details](/en/platform-intro/pages/order-detail#parts-lists) and [check and maintain parts lists](/en/platform-intro/workflows/parts-lists).
+
+Enable **Columns → Parts list** and **Revision** to review parts without opening the order. Both are off by default. The parts count shows open parts out of the total, for example 2/5 means two of five parts are still open. Click it to open the parts-list side panel. Anyone with the required access can tick parts; Admins can also edit the list. The revision comes from that operation’s list. Use the operation’s own row; the order’s summary row leaves **Parts list** and **Revision** empty. An operation without a parts list shows a dash.
 
 ### Keep Key Columns Visible and Open an Order
 
@@ -125,7 +131,7 @@ When creating an order or editing an operation, choose the operation's priority 
 
 ## Filters, Refresh, and Summary Counts
 
-Several values of the same filter match either value; different filter kinds must all match. When a **Customer, Order, Product, or Machine** filter is active, the **date range is ignored**. For example, selecting a customer can show matching orders outside the date window. Sorting covers every order, not just the loaded page. Auto-refresh reloads every **60 seconds**.
+Several values of the same filter match either value; different filter kinds must all match. When typed search or a customer, order, product or machine filter is active, the date range is ignored. For example, selecting a customer can show matching orders outside the date window. Sorting covers every order, not just the loaded page. Auto-refresh reloads every **60 seconds**. While typed search looks through all orders regardless of the period, the date range shows **Date range inactive**.
 
 Summary cards show the company-wide total on top and the number in the current view underneath. Each order counts once; **Planned** includes both planned and released orders, and selecting the card shows both. Grouped planned dates span the whole order; each assignment row has its own planned and actual window.
 
@@ -133,7 +139,13 @@ Choose planned or actual dates beside the date pickers to decide which dates the
 
 Press Ctrl+F (⌘F on a Mac) or choose the magnifier in the filter header. Type to filter live or choose suggestions as chips. You can select several customers; changing them clears the selected orders. Esc and the box's × keep the text active as **Search: …**. Remove that chip to clear the text, or choose **Reset all** to reset the filters too. See [Search and Filter](/en/platform-intro/pages/search-and-filter).
 
-On larger screens, scrolling down past the controls brings the table into view. It is at most one screen high, with column headings and page controls visible while rows scroll. Scroll up from the table's top to return to the controls, or continue below to the footer. The page glides between the controls and the work area and never stops half-way between the two. This happens automatically, with no setting, and is off on phones. Ctrl+F remains available from the table.
+Ctrl+F opens search even when the upper controls are out of view.
+
+Column headings stay at the top as you scroll down the page, below **Filter Float** while it is visible. They follow the table when you scroll sideways. Your rows-per-page choice is remembered for your account.
+
+Under **Columns**, choose **Planned Start**, **Planned End**, **Actual Start** and **Actual End** independently of their duration columns. All four are on by default. **Metrics Updated** follows its column choice and appears last; it remains on by default.
+
+The Machine column shows **Hall pool · &lt;hall name&gt;**, for example **Hall pool · Assembly**, with a pool icon and dashed outline. Operations not yet assigned to a machine or hall pool are not rows in this table; find them in the Planner under **Unassigned Operations**.
 
 ## Status and Delivery Warnings
 
@@ -173,7 +185,7 @@ Order status follows its assignments. **Live** means an interval is running now.
 - Users identify planning or production issues across one or more orders.
 
 ### Limits and Empty States
-- Different filter kinds must all match; customer, order, product, or machine filters override the date range.
+- Different filter kinds must all match; typed search and customer, order, product or machine filters override the date range.
 - Sorting and filtering apply across the complete order list, not only the currently visible result page.
 - Orders without deeper structure may need the detail page before they can be planned well.
 

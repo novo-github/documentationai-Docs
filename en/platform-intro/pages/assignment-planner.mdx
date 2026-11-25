@@ -26,6 +26,8 @@ Users open it from the Planner section in the main navigation.
 - A selectable set of machines in the Gantt timeline.
 - Scheduling overlaps and links to the related orders.
 
+In the rows layout, **Filter Float** keeps your chosen controls at the top once the filter panel or toolbar scrolls out of view. Use its three-dot menu to choose what stays there. Your choice is saved for your account separately on each page. The ⓘ explains the bar. Scroll back to the original controls to hide it. See [Filter Float](/en/platform-intro/pages/search-and-filter#keep-controls-visible-with-filter-float).
+
 ## What You Can Do
 
 - Search assignments and unassigned operations, with results updating as you type.
@@ -36,7 +38,7 @@ Users open it from the Planner section in the main navigation.
 - Review warnings before overlapping assignments are rearranged.
 - Open Assignment Gantt to inspect the production schedule and use automatic assignment.
 
-On larger screens, scrolling down past the controls brings the board into view. Scroll up from the board's top to return to the controls. The page glides between the controls and the work area and never stops half-way between the two. The footer remains reachable below. This has no button or setting and is off on phones. Ctrl+F opens search from the board without returning to the controls.
+Ctrl+F opens search even when the upper controls are out of view.
 
 ## Machine Queues and Hall Pools
 
@@ -88,17 +90,21 @@ Press Ctrl+F (⌘F on a Mac) or click the search icon in the always-visible **Fi
 | **Machines** | Only work on machines, not machine names. |
 | **Everything** | The list, hall pools, and machines together. |
 
-Text and order, product, and customer chips only filter the area chosen under **Search in**. Status, priority, and tag filters apply to the unassigned list and all queues. The import filter narrows only the unassigned list to one ERP upload. Areas outside your search choice keep showing their cards. Your search-area choice is saved for your account. When the search includes the unassigned list, it also shows how many unassigned operations were found. Esc or the × in the box closes it and keeps the text active as a **Search: …** chip. Remove that chip to clear the text.
+Text and order, product, and customer chips only filter the area chosen under **Search in**. Status, priority, and tag filters apply to the unassigned list and all queues. The import filter narrows only the unassigned list to one ERP upload. Areas outside your search choice keep showing their cards. Your search-area choice is saved for your account. When the search includes the unassigned list, it also shows how many unassigned operations were found. Esc or the × in the box closes it and keeps the text active as a **Search: …** chip. Remove that chip to clear the text. After an ERP import, imported orders that are not planned yet appear in the Planner under **Unassigned Operations**.
 
 A link with search text uses **Everything** while that text remains, unless you choose another area. A link from an order, product, or customer adds a chip and starts in **Unassigned**, including matching work beyond the first part of the list. These links leave your saved choice unchanged. Remove a chip to clear its filter; order chips outline matching unassigned cards.
 
 Pick suggestions as filter chips or browse **Filter by** to add and remove values. Search priorities by P10 for an order, OP10 for an operation, or 10 for both. Machine and hall-pool choices change the lanes; **Clear all** keeps those lanes. See [Search and Filter](/en/platform-intro/pages/search-and-filter) for categories, combined filters, and keys.
 
-Select machines by hall; click the hall checkbox or hall name to select or clear the whole hall. Empty space in the heading does not change the selection. You can show up to 25 machines plus hall pools. Status filters apply to individual assignments. Order tags appear when your company has defined them. The import filter narrows only the unassigned list to one ERP upload.
+Select machines by hall; click the hall checkbox or hall name to select or clear the whole hall. Empty space in the heading does not change the selection. You can show up to 25 machines plus hall pools. Status filters apply to individual assignments. Order tags appear when your company has defined them. The import filter narrows only the unassigned list to one ERP upload. The first row, **Select all**, fills up to the 25-machine limit. The hall filter also has **Select all**. The picker shows up to two machine chips and +N for the rest.
 
 **Columns** controls the values shown on cards. Some values cannot be hidden. **Highlight** emphasizes visible values. Both choices are saved to your profile. Highlighting a hidden value has no visible effect until you show it. You can also read and edit operation or assignment notes here.
 
 When machines are shown in rows, **Filter & Sort → Display → Show full text** is an on/off button remembered for your account. With it on, every value is shown in full and each card is only as tall as its own values. One long note does not stretch the other cards. With it off, each value uses one line; long values are cut off, and you can hover over a value to read it all. In the column layout, cards always show every value in full, so this button is absent. In the row layout, **Order Date** and **Delivery Date** each have their own line, so **Delivery Date** remains readable.
+
+Under **Columns**, enable **Product image** to show a small thumbnail beside the card buttons. It is off by default. Click the thumbnail to open the available picture large. **Revision** is also off by default. The revision comes from the parts list imported with the operation, using the import’s **Ref. Stand** column. Only operations imported with a parts list have a revision. For example, an operation imported with A1 shows A1 on its card, so the person preparing the machine can see that the drawing changed from A0. You can show or hide **Planned start** and **Planned end** separately; both are on by default. The ⓘ beside **Columns** explains which values you can hide, such as durations. Admins upload one picture per product under **Admin Panel → Configure Products & Orders → Products → Upload Image**; a product without a picture has no thumbnail. Admins can enable **Product image** for all tablets of selected machines through **Admin Panel → PDA access templates**; see [PDA access templates](/en/platform-intro/pages/bde-access-templates).
+
+Use **Highlight** for any visible text value, including revision, planned quantity, preparation time, duration and the operation’s planned start and end. Order, product, customer, priority, tag and sequence chips keep their own colours. Card text is brighter, including on cards waiting for an earlier operation.
 
 ### Recognize Reopened Work
 

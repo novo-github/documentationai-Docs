@@ -30,6 +30,10 @@ User öffnen diese Seite über die Dashboard-Navigation.
 
 Öffnen Sie ⓘ neben einer Einstellung, um ihre Wirkung zu verstehen; siehe [Hilfe auf jeder Seite (ⓘ)](/de/platform-intro/concepts/field-help).
 
+**Filter Float** hält Ihre gewählten Bedienelemente oben sichtbar, sobald der Filterbereich oder die Werkzeugleiste aus dem Bild scrollt. Wählen Sie im Drei-Punkte-Menü, welche dort bleiben. Die Auswahl wird für Ihr Konto auf jeder Seite getrennt gespeichert. Das ⓘ erklärt die Leiste. Scrollen Sie zu den ursprünglichen Bedienelementen zurück, um sie auszublenden. Siehe [Filter Float](/de/platform-intro/pages/search-and-filter#bedienelemente-mit-filter-float-sichtbar-halten).
+
+Wählen Sie in der ersten Zeile der Maschinenauswahl **Alle auswählen** oder mit dem Kästchen einer Halle deren Maschinen. Sie können Maschinen auch einzeln anhaken. Die Auswahl bleibt in einer Zeile und zeigt eine Maschinenkennzeichnung und +N für den Rest.
+
 ## Was Sie tun können
 
 - Den vollständigen Auftragsbestand durchsuchen, filtern und sortieren.
@@ -55,6 +59,8 @@ Ein Produktionsauftrag fasst die geplante Arbeit zusammen. Darin enthalten Arbei
 ### Teile für einen Arbeitsgang prüfen
 
 Öffnen Sie einen Auftrag und wählen Sie das Bearbeitungssymbol eines bestehenden Arbeitsgangs. Unter seinen Angaben finden Sie **Stückliste**. Alle mit Zugriff können dort Teile abhaken. Admins können die Liste auch anlegen oder bearbeiten. Siehe [Stücklisten in den Auftragsdetails](/de/platform-intro/pages/order-detail#parts-lists) und [Stücklisten prüfen und pflegen](/de/platform-intro/workflows/parts-lists).
+
+Aktivieren Sie unter **Spalten** die Optionen **Stückliste** und **Revisionsstand**, um Teile ohne Öffnen des Auftrags zu prüfen. Beide sind anfangs ausgeschaltet. Die Anzahl zeigt offene Teile im Verhältnis zur Gesamtzahl: 2/5 bedeutet beispielsweise, dass zwei von fünf Teilen noch offen sind. Klicken Sie darauf, um den Seitenbereich mit der Stückliste zu öffnen. Alle mit dem nötigen Zugriff können Teile abhaken. Admins können die Liste auch bearbeiten. Der Revisionsstand stammt aus der Liste dieses Arbeitsgangs. Nutzen Sie die eigene Zeile des Arbeitsgangs. In der Sammelzeile des Auftrags bleiben **Stückliste** und **Revisionsstand** leer. Ein Arbeitsgang ohne Stückliste zeigt einen Strich.
 
 ### Wichtige Spalten sichtbar halten und einen Auftrag öffnen
 
@@ -125,7 +131,7 @@ Wählen Sie beim Anlegen eines Auftrags oder Bearbeiten eines Arbeitsgangs desse
 
 ## Filter, Aktualisierung und Übersichtszahlen
 
-Bei mehreren Werten desselben Filters genügt eine Übereinstimmung. Verschiedene Filterarten müssen alle zutreffen. Bei aktivem **Kunden-, Auftrags-, Produkt- oder Maschinenfilter** wird der **Datumsbereich ignoriert**. Ein Kundenfilter kann beispielsweise passende Aufträge außerhalb des Datumsfensters zeigen. Sortierung gilt für alle Aufträge, nicht nur die geladene Seite. Automatische Aktualisierung lädt alle **60 Sekunden** neu.
+Bei mehreren Werten desselben Filters genügt eine Übereinstimmung. Verschiedene Filterarten müssen alle zutreffen. Bei aktiver Textsuche oder einem Kunden-, Auftrags-, Produkt- oder Maschinenfilter wird der Datumsbereich ignoriert. Ein Kundenfilter kann beispielsweise passende Aufträge außerhalb des Datumsfensters zeigen. Sortierung gilt für alle Aufträge, nicht nur die geladene Seite. Automatische Aktualisierung lädt alle **60 Sekunden** neu. Während die Textsuche unabhängig vom Zeitraum alle Aufträge durchsucht, zeigt der Datumsbereich **Datumsbereich inaktiv**.
 
 Übersichtskarten zeigen oben die unternehmensweite Zahl und darunter die Anzahl der aktuellen Ansicht. Jeder Auftrag zählt einmal; **Geplant** umfasst geplante und freigegebene Aufträge und zeigt beim Auswählen beide an. Gruppierte Plandaten umfassen den Gesamtauftrag; jede Zuweisungszeile hat eigene Plan- und Istzeiten.
 
@@ -133,7 +139,13 @@ Wählen Sie neben der Datumsauswahl geplante oder tatsächliche Termine. Damit l
 
 Drücken Sie Strg+F (⌘F auf dem Mac) oder wählen Sie die Lupe im Filterkopf. Tippen Sie zum direkten Filtern oder wählen Sie Vorschläge als Chips. Sie können mehrere Kunden wählen; Änderungen entfernen die ausgewählten Aufträge. Esc und das × im Suchfenster behalten den Text als aktiven Chip **Suche: …**. Entfernen Sie den Chip zum Löschen des Textes oder wählen Sie **Alles zurücksetzen**, um auch die Filter zurückzusetzen. Siehe [Suchen und filtern](/de/platform-intro/pages/search-and-filter).
 
-Auf größeren Bildschirmen rückt die Tabelle ins Bild, wenn Sie an den Bedienelementen vorbei nach unten scrollen. Sie ist höchstens einen Bildschirm hoch. Spaltenüberschriften und Seitenauswahl bleiben beim Scrollen der Zeilen sichtbar. Scrollen Sie vom Tabellenanfang nach oben zu den Bedienelementen oder weiter nach unten zur Fußzeile. Die Seite gleitet zwischen den Bedienelementen und dem Arbeitsbereich und bleibt nie auf halbem Weg dazwischen stehen. Das geschieht automatisch, ohne Einstellung, und ist auf Smartphones aus. Strg+F bleibt aus der Tabelle verfügbar.
+Strg+F öffnet die Suche auch bei ausgeblendeten oberen Bedienelementen.
+
+Spaltenüberschriften bleiben beim Scrollen der Seite oben sichtbar, unter **Filter Float**, solange die Leiste eingeblendet ist. Beim seitlichen Scrollen folgen sie der Tabelle. Ihre gewählte Zeilenanzahl je Seite wird für Ihr Konto gespeichert.
+
+Wählen Sie unter **Spalten** **Geplanter Start**, **Geplantes Ende**, **Tatsächlicher Start** und **Tatsächliches Ende** unabhängig von den Dauerspalten. Alle vier sind anfangs eingeschaltet. **Kennzahlen aktualisiert** folgt seiner Spaltenauswahl und steht zuletzt. Die Spalte bleibt anfangs eingeschaltet.
+
+Die Maschinenspalte zeigt **Hallenpool · &lt;Hallenname&gt;**, zum Beispiel **Hallenpool · Montage**, mit Poolsymbol und gestricheltem Rand. Arbeitsgänge ohne Maschine oder Hallenpool stehen nicht als Zeilen in dieser Tabelle. Sie stehen im Zuweisungsplaner unter **Nicht zugewiesene Arbeitsgänge**.
 
 ## Status und Lieferwarnungen
 
@@ -173,7 +185,7 @@ Der Auftragsstatus folgt seinen Zuweisungen. **Live** bedeutet ein jetzt laufend
 - User erkennen Planungs- oder Produktionsprobleme über einen oder mehrere Aufträge hinweg.
 
 ### Grenzen und Leerzustände
-- Verschiedene Filterarten müssen alle zutreffen. Kunden-, Auftrags-, Produkt- oder Maschinenfilter setzen den Datumsbereich außer Kraft.
+- Verschiedene Filterarten müssen alle zutreffen. Textsuche sowie Kunden-, Auftrags-, Produkt- oder Maschinenfilter setzen den Datumsbereich außer Kraft.
 - Sortierung und Filterung gelten für die vollständige Auftragsliste, nicht nur für die aktuell sichtbare Ergebnisseite.
 - Aufträge ohne tiefere Struktur benötigen möglicherweise die Detailseite, bevor sie sinnvoll geplant werden können.
 

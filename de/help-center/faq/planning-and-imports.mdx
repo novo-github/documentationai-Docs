@@ -121,7 +121,6 @@ description: "Antworten zu Arbeitsgangprioritäten, Planungsterminen, Gruppierun
 | Warum bleibt die Liste nach dem Schließen der Suche gefiltert? | [Antwort](/de/help-center/faq/planning-and-imports#search-keeps-filtering) |
 | Kann ich zwei Kunden wählen und zusätzlich nach Priorität filtern? | [Antwort](/de/help-center/faq/planning-and-imports#combine-find-filters) |
 | Wie suche ich nach P10 oder AG10? | [Antwort](/de/help-center/faq/planning-and-imports#find-priority-code) |
-| Warum rückt beim Scrollen gleich der Plan oder die Tabelle ins Bild? | [Antwort](/de/help-center/faq/planning-and-imports#focus-scroll) |
 | Wie finde ich einen Auftrag im Gantt, ohne jede Maschine zu durchsuchen? | [Antwort](/de/help-center/faq/planning-and-imports#gantt-find-order) |
 | Warum ersetzt der Sprung zu einer Maschine eine andere oder verlässt die Auftragsansicht? | [Antwort](/de/help-center/faq/planning-and-imports#gantt-find-machine) |
 | Kann ich ein Produkt finden, wenn ich nur seinen Namen kenne? | [Antwort](/de/help-center/faq/planning-and-imports#product-name-search) |
@@ -148,6 +147,12 @@ description: "Antworten zu Arbeitsgangprioritäten, Planungsterminen, Gruppierun
 | Warum ist Zuordnung speichern nicht verfügbar? | [Antwort](/de/help-center/faq/planning-and-imports#import-save-disabled) |
 | Sollte ich Speichern und importieren oder Ohne Speichern importieren wählen? | [Antwort](/de/help-center/faq/planning-and-imports#import-save-question) |
 | Verliere ich meine gespeicherten Spaltenzuordnungen bei einer kleineren Datei? | [Antwort](/de/help-center/faq/planning-and-imports#import-missing-columns) |
+| Wie wähle ich die Filter, die oben sichtbar bleiben? | [Antwort](/de/help-center/faq/planning-and-imports#filter-float) |
+| Wie zeige ich ein Produktbild auf einer Karte an und öffne es groß? | [Antwort](/de/help-center/faq/planning-and-imports#product-image) |
+| Kann ich den Revisionsstand anzeigen und Planwerte auf Karten hervorheben? | [Antwort](/de/help-center/faq/planning-and-imports#card-revision-highlight) |
+| Was bedeutet 2/5 in der Stücklistenspalte und kann ich hier Teile abhaken? | [Antwort](/de/help-center/faq/planning-and-imports#orders-parts-count) |
+| Kann ich alle Maschinen oder eine ganze Halle auf einmal auswählen? | [Antwort](/de/help-center/faq/planning-and-imports#select-machines-together) |
+| Kann ich Start- und Endtermine ausblenden und die Dauern behalten? | [Antwort](/de/help-center/faq/planning-and-imports#orders-table-choices) |
 
 <a id="operation-priority" />
 
@@ -872,12 +877,6 @@ Ja. Im Planer zeigen zwei Kundenchips Arbeit für einen der beiden Kunden. Ein A
 
 Tippen Sie im Suchfenster des Planers P10 für Auftragspriorität 10, AG10 für Arbeitsgangpriorität 10 oder 10 für beide Auswahlen. Wählen Sie den Vorschlag zum Anwenden. Namen, Kleinbuchstaben und Leerzeichen funktionieren ebenfalls. Siehe [Prioritäten suchen](/de/platform-intro/pages/search-and-filter).
 
-<a id="focus-scroll" />
-
-## Warum rückt beim Scrollen gleich der Plan oder die Tabelle ins Bild?
-
-Auf größeren Bildschirmen wechseln Planer und Aufträge & Produkte beim Scrollen nach unten von den oberen Bedienelementen zum Arbeitsbereich. Scrollen Sie von dessen Anfang nach oben zurück. Die Seite gleitet zwischen den Bedienelementen und dem Arbeitsbereich und bleibt nie auf halbem Weg dazwischen stehen. Die Auftragstabelle behält Überschriften und Seitenauswahl im Bild. Die Fußzeile bleibt weiter unten erreichbar. Das geschieht automatisch, hat keine Einstellung und ist auf Smartphones aus. Siehe [Scrollverhalten](/de/platform-intro/pages/search-and-filter).
-
 <a id="gantt-find-order" />
 
 ## Wie finde ich einen Auftrag im Gantt, ohne jede Maschine zu durchsuchen?
@@ -1033,3 +1032,39 @@ Wählen Sie nach **Importieren (n)** die Auswahl **Speichern und importieren**, 
 ## Verliere ich meine gespeicherten Spaltenzuordnungen bei einer kleineren Datei?
 
 Nein: Wenn Sie **Spalten zuordnen → Zuordnung speichern** wählen, bleibt die Zuordnung einer hier fehlenden Spalte für künftige Dateien erhalten. Wählen Sie eine Ersatzspalte, wird diese neue Auswahl gespeichert, wie unter [gespeicherte Zuordnungen](/de/platform-intro/pages/erp-upload-planner#save-mapping) beschrieben.
+
+<a id="filter-float" />
+
+## Wie wähle ich die Filter, die oben sichtbar bleiben?
+
+Scrollen Sie am Filterbereich oder an der Werkzeugleiste vorbei, bis **Filter Float** erscheint. Öffnen Sie das Drei-Punkte-Menü und wählen Sie Ihre Bedienelemente. Ihr Konto merkt sich die Auswahl für jede Seite getrennt. Im Zuweisungsplaner gilt dies in der Zeilenansicht. Folgen Sie [Bedienelemente auswählen](/de/platform-intro/workflows/search-and-filter#filter-float).
+
+<a id="product-image" />
+
+## Wie zeige ich ein Produktbild auf einer Karte an und öffne es groß?
+
+Aktivieren Sie im Zuweisungsplaner unter **Spalten** die Option **Produktbild**. Nutzen Sie auf der BDE-Seite das Zahnradsymbol, dann **Kartenanzeige-Einstellungen → Spalten → Produktbild** und **Speichern**. Anfangs ist das Bild ausgeschaltet. Tippen Sie auf ein vorhandenes Vorschaubild neben den Kartenschaltflächen, um es groß zu öffnen. Siehe [Kartenanzeige](/de/platform-intro/pages/data-acquisition#die-zuweisungsansicht-wählen). Admins laden je Produkt unter **Admin-Panel → Produkte und Aufträge konfigurieren → Produkte → Bild hochladen** ein Bild hoch. Ohne Produktbild erscheint kein Vorschaubild. Admins können **Produktbild** über **Admin-Panel → BDE-Zugriffsvorlagen** für alle Tablets der ausgewählten Maschinen einschalten; siehe [BDE-Zugriffsvorlagen](/de/platform-intro/pages/bde-access-templates).
+
+<a id="card-revision-highlight" />
+
+## Kann ich den Revisionsstand anzeigen und Planwerte auf Karten hervorheben?
+
+Aktivieren Sie im Zuweisungsplaner unter **Spalten** den **Revisionsstand**. Er ist anfangs ausgeblendet. Der Revisionsstand stammt aus der mit dem Arbeitsgang importierten Stückliste und der Importspalte **Ref. Stand**. Nur Arbeitsgänge, die mit Stückliste importiert wurden, haben einen Revisionsstand. Ein mit A1 importierter Arbeitsgang zeigt zum Beispiel A1 auf seiner Karte. So ist beim Vorbereiten der Maschine erkennbar, dass sich die Zeichnung seit A0 geändert hat. **Highlight** hebt jeden sichtbaren Text hervor, auch Revisionsstand und Planwerte. Auf der BDE-Seite können Sie auch Mengen, Ausschuss, geplante Dauer, Vorbereitung und geplante Termine hervorheben. Farbige Kennzeichnungen behalten ihre eigenen Farben. Siehe [Kartendetails im Planer](/de/platform-intro/pages/assignment-planner#suche-filter-und-kartendetails).
+
+<a id="orders-parts-count" />
+
+## Was bedeutet 2/5 in der Stücklistenspalte und kann ich hier Teile abhaken?
+
+Zwei von fünf Teilen sind noch offen. Aktivieren Sie unter **Spalten** die **Stückliste** und bei Bedarf den **Revisionsstand**. Klicken Sie auf die Anzahl des Arbeitsgangs, um die Liste zu öffnen. Alle mit dem nötigen Zugriff können Teile abhaken. Admins können die Liste bearbeiten. Nutzen Sie die eigene Zeile des Arbeitsgangs. In der Sammelzeile des Auftrags bleiben **Stückliste** und **Revisionsstand** leer. Ein Arbeitsgang ohne Stückliste zeigt einen Strich. Folgen Sie [Teile prüfen](/de/platform-intro/workflows/parts-lists).
+
+<a id="select-machines-together" />
+
+## Kann ich alle Maschinen oder eine ganze Halle auf einmal auswählen?
+
+Ja. Wählen Sie **Alle auswählen** in der ersten Zeile oder das Kästchen einer Halle für deren Maschinen. Einzelne Maschinen lassen sich weiterhin anhaken. In Zuweisungsplaner und Gantt füllt **Alle auswählen** bis zur Grenze von 25 Maschinen auf. Auch der Hallenfilter im Zuweisungsplaner bietet **Alle auswählen**. Die Auswahl zeigt höchstens zwei Maschinenkennzeichnungen und +N für den Rest. Aufträge & Produkte zeigt eine Kennzeichnung und +N. Schließen Sie im Gantt die Liste, um die Auswahl zu übernehmen. Siehe [Ansichtsoptionen und Grenzen](/de/platform-intro/pages/assignment-gantt#ansichtsoptionen-und-grenzen).
+
+<a id="orders-table-choices" />
+
+## Kann ich Start- und Endtermine ausblenden und die Dauern behalten?
+
+Ja. Wählen Sie unter **Spalten** in Aufträge & Produkte **Geplanter Start**, **Geplantes Ende**, **Tatsächlicher Start** und **Tatsächliches Ende** einzeln. Anfangs sind sie eingeschaltet. Die Tabelle merkt sich auch Ihre Zeilenanzahl je Seite und hält Überschriften beim Scrollen sichtbar. Siehe [Aufträge & Produkte](/de/platform-intro/pages/orders-products).

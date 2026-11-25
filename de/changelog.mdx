@@ -6,6 +6,73 @@ toc: false
 
 ## Releases
 
+<Update label="2026-11-25" description="v1.5.200" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
+  {/* commits: c6301dfa, 89de6a97, 4b2ef508, a366dba4, 8937130b, 600d4d51, 61b3ab96, 44d32e87, dc30f9f2, 7306ae5f, 9867732e, 169a9dfb, 11a510f2, 8b098e87, 3b092056, 5e97b780, 30caad56, 0f2b4df5, 819b6590, 7d67dd08, 45d6bccb, 10896f3f, 23c3b7a9, a5ac9cd8, d53dc498, 4cfe6c7c, 8173d01d, 231c5eeb, 4a92f8a4, a3252676, b8722517, e7d6a893, a3f5ca48, 51c20395, 5f0a2bdc, 12bc042c, e6dd9c32, ce878af8, d3c49a6c, bab06189, 7fa6e084, 23ac340b */}
+
+  **Release-Zeitraum:** 24.–25. November 2026
+
+  ### Neue Funktionen
+
+  #### [Gewählte Bedienelemente mit Filter Float erreichbar halten](/de/platform-intro/pages/search-and-filter)
+  {/* feature: filter-float */}
+
+  **Filter Float** erscheint oben, sobald die ursprünglichen Filter aus dem Bild scrollen. Öffnen Sie das Drei-Punkte-Menü **Wähle, was oben bleibt**, um die sichtbaren Bedienelemente auszuwählen. Ihr Konto merkt sich die Auswahl für jede Seite getrennt. Die Leiste gibt es in der Zeilenansicht des Zuweisungsplaners, im Zuweisungs-Gantt, in Aufträge & Produkte, im Schichtplaner, in Versus, in beiden Berichtsansichten und im Peak Optimizer. Auf den Maschinenseiten gibt es die Leiste nicht. Zum Beispiel bleiben beim Scrollen durch die Warteschlangen von 20 Fräsmaschinen die Maschinen- und Statusfilter oben sichtbar. So lässt sich zu den Drehmaschinen wechseln, ohne nach oben zurückzuscrollen. Folgen Sie [Bedienelemente auswählen](/de/platform-intro/workflows/search-and-filter#filter-float).
+
+  #### [Bilder und Revisionsstände auf Planungskarten prüfen](/de/platform-intro/pages/assignment-planner)
+  {/* feature: product-image-card-details */}
+
+  Wählen Sie im Zuweisungsplaner unter **Spalten** die Option **Produktbild** oder **Revisionsstand**. Öffnen Sie auf der BDE-Seite über das Zahnradsymbol **Kartenanzeige-Einstellungen → Spalten → Produktbild** und wählen Sie **Speichern**. Diese Optionen sind anfangs ausgeschaltet. Ein vorhandenes Produktbild erscheint als kleines Vorschaubild neben den Kartenschaltflächen. Wählen Sie es, um das Bild groß zu öffnen. Admins laden je Produkt unter **Admin-Panel → Produkte und Aufträge konfigurieren → Produkte → Bild hochladen** ein Bild hoch. Ohne Produktbild erscheint kein Vorschaubild. Admins können **Produktbild** über **Admin-Panel → BDE-Zugriffsvorlagen** für alle Tablets der ausgewählten Maschinen einschalten; siehe [BDE-Zugriffsvorlagen](/de/platform-intro/pages/bde-access-templates).
+
+  Der Revisionsstand stammt aus der mit dem Arbeitsgang importierten Stückliste und der Importspalte **Ref. Stand**. Nur Arbeitsgänge, die mit Stückliste importiert wurden, haben einen Revisionsstand. Ein mit A1 importierter Arbeitsgang zeigt zum Beispiel A1 auf seiner Karte. So ist beim Vorbereiten der Maschine erkennbar, dass sich die Zeichnung seit A0 geändert hat. Im Zuweisungsplaner stehen außerdem **Geplanter Start** und **Geplantes Ende** zur Auswahl. Beide sind anfangs eingeschaltet.
+
+  Mit **Highlight** heben Sie sichtbaren Text auf Planer- und BDE-Karten hervor, auch Planmengen, Vorbereitung, Dauer und geplante Termine des Arbeitsgangs. Auf Planerkarten steht auch der Revisionsstand zur Auswahl. Farbige Kennzeichnungen behalten ihre eigenen Farben. Folgen Sie [BDE-Darstellung einstellen](/de/platform-intro/workflows/data-acquisition#die-darstellung-der-betriebsdatenerfassung-v3-einstellen).
+
+  #### [Teile direkt aus der Auftragstabelle prüfen](/de/platform-intro/pages/orders-products)
+  {/* feature: orders-parts-list-revision */}
+
+  Wählen Sie in Aufträge & Produkte unter **Spalten** die Optionen **Stückliste** und **Revisionsstand**. Beide sind anfangs ausgeblendet. Die Anzahl zeigt offene Teile im Verhältnis zur Gesamtzahl: Bei 2/5 müssen Sie noch zwei Teile prüfen. Klicken Sie darauf, um die Liste neben der Tabelle zu öffnen. Alle mit dem nötigen Zugriff können Teile abhaken. Admins können die Liste bearbeiten. Nutzen Sie die eigene Zeile des Arbeitsgangs. In der Sammelzeile des Auftrags bleiben **Stückliste** und **Revisionsstand** leer. Ein Arbeitsgang ohne Stückliste zeigt einen Strich. Folgen Sie [Teile prüfen](/de/platform-intro/workflows/parts-lists).
+
+  ### Verbesserungen
+
+  #### [Maschinen gemeinsam wählen und den Wochenplan leichter lesen](/de/platform-intro/pages/scheduler)
+  {/* feature: machine-selection-shift-table */}
+
+  In Zuweisungsplaner, Gantt, Aufträge & Produkte, Schichtplaner, Berichten, Versus und Automator bietet die erste Zeile der Maschinenauswahl **Alle auswählen**. Daneben lassen sich ganze Hallen oder einzelne Maschinen wählen. Die Auswahl zeigt höchstens zwei Maschinenkennzeichnungen und +N für den Rest. Aufträge & Produkte zeigt eine Kennzeichnung und +N. Auch der Hallenfilter im Zuweisungsplaner bietet **Alle auswählen**. In Zuweisungsplaner und Gantt füllt **Alle auswählen** bis zur Grenze von 25 Maschinen auf. Im Gantt übernehmen Sie die Auswahl durch Schließen der Liste.
+
+  Im Schichtplaner bleiben Überschriften oben unter **Filter Float** und die Maschinenspalte beim seitlichen Scrollen sichtbar. Unter jedem Wochentag steht das Datum. Wählen Sie 10 oder 25 Zeilen je Seite. Ihr Konto merkt sich die Auswahl. Der Wechsel auf 25 Zeilen geht jetzt schnell. Beim Bearbeiten bleibt die aktuelle Ergebnisseite erhalten. **Suche** zeigt eine Ladeanzeige, während der Plan lädt. Folgen Sie [Maschinenschichten zuweisen](/de/platform-intro/workflows/assign-machine-shifts).
+
+  #### [Auftragsüberschriften sichtbar halten und Termine einzeln wählen](/de/platform-intro/pages/orders-products)
+  {/* feature: orders-table-display */}
+
+  Aufträge & Produkte hält die Überschriften beim Scrollen oben sichtbar, unter **Filter Float**, solange die Leiste eingeblendet ist. Ihre Zeilenanzahl je Seite wird gespeichert. Wählen Sie unter **Spalten** **Geplanter Start**, **Geplantes Ende**, **Tatsächlicher Start** und **Tatsächliches Ende** unabhängig von den Dauerspalten. Alle bleiben anfangs eingeschaltet.
+
+  Arbeit im Hallenpool zeigt in der Maschinenspalte jetzt den Hallennamen mit Poolsymbol und gestricheltem Rand. Auch Texte auf Planer- und BDE-Karten sind heller, einschließlich Karten, die auf einen früheren Arbeitsgang warten.
+
+  Auf allen Seiten aktualisieren sich die Ergebnisse im Strg+F-Suchfenster nach einer kurzen Tipp-Pause. So bleibt die Seite beim Tippen flüssig.
+
+  ### Fehlerbehebungen
+
+  #### [Aufträge außerhalb des gewählten Zeitraums finden](/de/platform-intro/pages/orders-products)
+  {/* feature: orders-search-period */}
+
+  Die Texteingabe im Suchfenster durchsucht jetzt wie die Auswahl eines Vorschlags alle Aufträge. Zuvor konnte ein Auftrag außerhalb des Datumsbereichs in den Vorschlägen erscheinen, während die Tabelle leer blieb. Während die Textsuche unabhängig vom Zeitraum alle Aufträge durchsucht, zeigt der Datumsbereich **Datumsbereich inaktiv**.
+
+  #### [Noch nicht geplante importierte Aufträge finden](/de/platform-intro/pages/assignment-planner)
+  {/* feature: imported-unassigned-orders */}
+
+  Nach einem ERP-Import stehen noch nicht geplante importierte Aufträge im Zuweisungsplaner unter **Nicht zugewiesene Arbeitsgänge**.
+
+  #### [Die Kennzahlenaktualisierung wie gewählt ausblenden](/de/platform-intro/pages/orders-products)
+  {/* feature: orders-metrics-column */}
+
+  **Kennzahlen aktualisiert** wird jetzt ausgeblendet, wenn Sie die Spalte unter **Spalten** abwählen. Eingeblendet steht sie zuletzt. Zuvor blieb sie trotz Abwahl sichtbar. Anfangs bleibt sie eingeschaltet.
+
+  #### [Maschinenauswahl beim ersten Klick erkennen](/de/platform-intro/pages/versus)
+  {/* feature: machine-picker-selection */}
+
+  Versus zeigt den Haken bei einer Maschine jetzt schon beim ersten Klick. Auch bei vielen gewählten Maschinen bleibt die Auswahl in einer Zeile und verschiebt benachbarte Bedienelemente nicht mehr.
+</Update>
+
 <Update label="2026-11-23" description="v1.5.191" tags={["Funktion"]}>
   {/* commits: ad92edb2, 666040a9, dea91366, c0d5b9c6, 61df992f, 70626966, 8d6ec988, 9f8fa08b, fcc898cf, 6f58de6c, 6b0d19cc, 4e050476, 919fc234, 2b31cca5 */}
 

@@ -6,6 +6,73 @@ toc: false
 
 ## Releases
 
+<Update label="2026-11-25" description="v1.5.200" tags={["feature", "improvement", "fix"]}>
+  {/* commits: c6301dfa, 89de6a97, 4b2ef508, a366dba4, 8937130b, 600d4d51, 61b3ab96, 44d32e87, dc30f9f2, 7306ae5f, 9867732e, 169a9dfb, 11a510f2, 8b098e87, 3b092056, 5e97b780, 30caad56, 0f2b4df5, 819b6590, 7d67dd08, 45d6bccb, 10896f3f, 23c3b7a9, a5ac9cd8, d53dc498, 4cfe6c7c, 8173d01d, 231c5eeb, 4a92f8a4, a3252676, b8722517, e7d6a893, a3f5ca48, 51c20395, 5f0a2bdc, 12bc042c, e6dd9c32, ce878af8, d3c49a6c, bab06189, 7fa6e084, 23ac340b */}
+
+  **Release period:** November 24–25, 2026
+
+  ### New Features
+
+  #### [Keep chosen controls in reach with Filter Float](/en/platform-intro/pages/search-and-filter)
+  {/* feature: filter-float */}
+
+  **Filter Float** appears at the top when the original filters scroll out of view. Open its three-dot menu, titled **Choose what stays at the top**, to choose which controls stay visible. Your account remembers the choice separately on each page. It works in the Planner’s rows layout, Assignment Gantt, Orders & Products, Shift Planner, Versus, both Reports views and Peak Optimizer. It is not available on the Machines pages. For example, while you scroll through the queues of 20 milling machines, the machine and status filters stay at the top, so you can switch to the lathes without scrolling back up. Follow [choose your controls](/en/platform-intro/workflows/search-and-filter#filter-float).
+
+  #### [Check pictures and revisions on planning cards](/en/platform-intro/pages/assignment-planner)
+  {/* feature: product-image-card-details */}
+
+  In the Planner, choose **Columns → Product image** or **Revision**. On the PDA page, open the gear icon, then **Card Display Settings → Columns → Product image** and select **Save**. These options start off. An available product picture appears as a small thumbnail beside the card buttons; select it to open the picture large. Admins upload one picture per product under **Admin Panel → Configure Products & Orders → Products → Upload Image**; a product without a picture has no thumbnail. Admins can enable **Product image** for all tablets of selected machines through **Admin Panel → PDA access templates**; see [PDA access templates](/en/platform-intro/pages/bde-access-templates).
+
+  The revision comes from the parts list imported with the operation, using the import’s **Ref. Stand** column. Only operations imported with a parts list have a revision. For example, an operation imported with A1 shows A1 on its card, so the person preparing the machine can see that the drawing changed from A0. The Planner also offers **Planned start** and **Planned end**, both on by default.
+
+  Use **Highlight** to emphasize visible text on Planner and PDA cards, including planned quantities, preparation, duration and the operation’s planned dates. Planner cards also offer revision. Coloured chips keep their own colours. Follow [configure the PDA display](/en/platform-intro/workflows/data-acquisition#configure-the-data-acquisition-v3-display).
+
+  #### [Check parts directly from the orders table](/en/platform-intro/pages/orders-products)
+  {/* feature: orders-parts-list-revision */}
+
+  In Orders & Products, choose **Columns → Parts list** and **Revision**. Both start hidden. The parts count shows open parts out of the total: 2/5 means two parts still need checking. Click it to open the list beside the table. Anyone with the required access can tick parts; Admins can edit the list. Use the operation’s own row; the order’s summary row leaves **Parts list** and **Revision** empty. An operation without a parts list shows a dash. Follow [check parts](/en/platform-intro/workflows/parts-lists).
+
+  ### Improvements
+
+  #### [Select machines together and keep the weekly plan readable](/en/platform-intro/pages/scheduler)
+  {/* feature: machine-selection-shift-table */}
+
+  Machine pickers offer **Select all** in the first row, whole halls or individual machines in the Planner, Gantt, Orders & Products, Shift Planner, Reports, Versus and Automator. The picker shows up to two machine chips and +N for the rest; Orders & Products shows one chip and +N. The Planner’s hall filter also offers **Select all**. In Planner and Gantt, **Select all** fills up to the 25-machine limit; close the Gantt picker to apply the choice.
+
+  In Shift Planner, headings stay at the top below **Filter Float**, the machine column stays visible sideways and each weekday shows its date. Choose 10 or 25 rows per page; your account remembers the choice. Switching to 25 rows is now quick. Editing keeps the current results page. **Search** shows a loading indicator while the plan loads. Follow [assign machine shifts](/en/platform-intro/workflows/assign-machine-shifts).
+
+  #### [Keep order headings visible and choose dates separately](/en/platform-intro/pages/orders-products)
+  {/* feature: orders-table-display */}
+
+  Orders & Products keeps its headings visible as you scroll the page, below **Filter Float** while it shows. Your rows-per-page choice is remembered. Under **Columns**, choose **Planned Start**, **Planned End**, **Actual Start** and **Actual End** independently of duration columns. They remain on by default.
+
+  Work waiting in a hall pool now shows the hall’s name with a pool icon and dashed outline in the machine column. Planner and PDA card text is also brighter, including cards waiting for an earlier operation.
+
+  On all pages, Ctrl+F results update after a short pause in typing, so the page stays smooth while you type.
+
+  ### Fixes
+
+  #### [Find orders outside the selected period](/en/platform-intro/pages/orders-products)
+  {/* feature: orders-search-period */}
+
+  Typing in the Find box now searches all orders, like choosing a suggestion. Previously, an order outside the date range could appear in suggestions while the table stayed empty. While typed search looks through all orders regardless of the period, the date range shows **Date range inactive**.
+
+  #### [See imported orders that are not planned yet](/en/platform-intro/pages/assignment-planner)
+  {/* feature: imported-unassigned-orders */}
+
+  After an ERP import, imported orders that are not planned yet appear in the Planner under **Unassigned Operations**.
+
+  #### [Hide the metrics update column when you choose](/en/platform-intro/pages/orders-products)
+  {/* feature: orders-metrics-column */}
+
+  **Metrics Updated** now hides when you clear it under **Columns** and appears last when shown. Previously, clearing it did nothing; it remains on by default.
+
+  #### [See machine selections on the first click](/en/platform-intro/pages/versus)
+  {/* feature: machine-picker-selection */}
+
+  Versus now ticks a machine on the first click. Selecting many machines also keeps the picker on one line, so it no longer pushes nearby controls away.
+</Update>
+
 <Update label="2026-11-23" description="v1.5.191" tags={["feature"]}>
   {/* commits: ad92edb2, 666040a9, dea91366, c0d5b9c6, 61df992f, 70626966, 8d6ec988, 9f8fa08b, fcc898cf, 6f58de6c, 6b0d19cc, 4e050476, 919fc234, 2b31cca5 */}
 
