@@ -5,6 +5,9 @@ description: "Find reports, understand their status, and update them after produ
 
 | Your question | Read the answer |
 | --- | --- |
+| Where can I see which orders ran on each machine in my report? | [Answer](/en/help-center/faq/reports#timeline-orders) |
+| Why do I see orders from other shifts in my Timeline report? | [Answer](/en/help-center/faq/reports#orders-shift) |
+| Why do orders show only the last 3 months of my longer report? | [Answer](/en/help-center/faq/reports#orders-period) |
 | Why does my report show Revision 3 and Version 2? | [Answer](/en/help-center/faq/reports#revision-layout) |
 | Will I get another email when a report is rebuilt? | [Answer](/en/help-center/faq/reports#revision-email) |
 | Why is the last check time missing from my report? | [Answer](/en/help-center/faq/reports#last-check) |
@@ -35,6 +38,24 @@ description: "Find reports, understand their status, and update them after produ
 | Can I add an interval for production that has already happened? | [Answer](/en/help-center/faq/reports#past-interval) |
 | Why is the main downtime reason missing from the summary table? | [Answer](/en/help-center/faq/reports#summary-reason) |
 | Why is planned time shorter than my shift time? | [Answer](/en/help-center/faq/reports#planned-stop-time) |
+
+<a id="timeline-orders" />
+
+## Where can I see which orders ran on each machine in my report?
+
+Open **Reports → Timeline**, choose machines and dates, then select **Generate report**. Under each machine’s figures, **Orders** shows worked stretches and cards grouped by day. Select a bar or card to inspect the operation and its order. Changing machines or dates in the pickers leaves these sections unchanged until you generate again. Follow [review orders in a Timeline report](/en/platform-intro/workflows/reports#review-timeline-orders).
+
+<a id="orders-shift" />
+
+## Why do I see orders from other shifts in my Timeline report?
+
+The **Orders** section always covers whole days of the generated report period. Shift tabs change the figures but do not narrow the orders. A machine with no figures for the chosen shift is hidden together with its orders. See [orders under each machine](/en/platform-intro/pages/timeline-analysis#machine-orders).
+
+<a id="orders-period" />
+
+## Why do orders show only the last 3 months of my longer report?
+
+The **Orders** view covers only the last 3 months for longer report periods. The notice **Orders are shown for the last 3 months of the selected period.** explains the shorter view. Choose a shorter period and select **Generate report** to review earlier work. See [orders under each machine](/en/platform-intro/pages/timeline-analysis#machine-orders).
 
 <a id="revision-layout" />
 
