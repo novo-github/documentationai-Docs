@@ -33,7 +33,38 @@ The ⓘ beside tabs, sections and settings explains their effect; see [Help on e
 
 For **Sensor powered by machine**, **Active shift**, **Energy monitor**, and the options under **PDA Assist**, click the checkbox or its title. Clicking descriptions or empty space leaves the setting unchanged.
 
-Admins can ask the assistant to create a machine or work center, or change an existing machine’s basic information, ratings, time ranges, downtime reason rules, PDA assistance and warnings, available downtime reasons, energy monitoring or features. Name the machine and the change in the chat. The matching tab opens; check its values and choose **Save this tab**. Each tab ends separately after saving. Ask in the chat to continue with another tab. AVA assignments, deleting or switching off a machine, and sensor settings for work centers are not part of guided filling. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
+Admins can ask the assistant to create a machine or work center, or change an existing machine’s basic information, ratings, time ranges, downtime reason rules, PDA assistance and warnings, available downtime reasons, energy monitoring or features. Name the machine and the change in the chat. The matching tab opens; check its values and choose **Save this tab**. Each tab ends separately after saving. For individual changes, ask in the chat to continue with another tab. The setup checklist’s assistant offers the next step after each save. AVA assignments, deleting or switching off a machine, and sensor settings for work centers are not part of guided filling. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
+
+<a id="machine-setup" />
+
+## Machine Setup Checklist
+
+Admins see **Machine setup** in the header of the machine’s day page and settings while setup is incomplete. Select the progress bar to open the checklist. The first open step is highlighted. Each action takes you to the matching setting and highlights it, for example **Enter voltage and current →** opens the machine’s basic information.
+
+| Step | What completes it |
+| --- | --- |
+| **Data source** | An AVA is assigned, even if it is inactive or has not sent data yet. **No data yet** means readings are still missing. This step is not counted during the machine’s first 24 hours. |
+| **Hall** | A hall is selected. |
+| **Shifts** | A shift group with a weekday schedule is assigned, or active shifts are enabled. |
+| **Voltage and current** | Both values are greater than zero. |
+| **Machine photo** | A photo is uploaded. |
+| **Machine type** | A machine type is selected. |
+| **Downtime reasons** | The machine has its own saved selection with at least one reason. |
+| **Timeline ranges** | The standard ranges are changed, or you choose **Keep the standard**. |
+| **Automatic downtime reasons** | At least one rule or default reason for off, idle or preparation is set. |
+| **PDA Assist** | Assistance is enabled, or you choose **Keep the standard** to keep it off. |
+
+A sensor machine has 10 steps. A work center has only **Machine photo**, **Machine type**, **Downtime reasons** and **PDA Assist**. Ratings, machine operator assignments and explained stops do not count toward setup.
+
+For **Timeline ranges** and **PDA Assist**, **Keep the standard** marks the step done without changing those settings. Use **Do not keep the standard** to undo that choice. In a step’s menu, **Skip for this machine** also counts it as done without changing the machine. **Don't skip** makes it needed again. A completed tab has a green check with **Set up**.
+
+When you open downtime reasons from the checklist and the machine has no own selection yet, every reason starts off. Switch on the reasons that apply and save. Nothing changes until you save; opening the tab normally keeps its usual behavior.
+
+Choose **Set up with the assistant** to finish one step at a time. It opens the relevant form or points you to the setting, then continues after you save. You connect the AVA and upload the photo yourself. Saving unchanged standard timeline ranges or unchanged, switched-off PDA assistance through the guided card also counts as keeping the standard.
+
+Progress updates after saving. **Fully set up!** appears when you finish the last step; use **Next machine** to continue when offered. A completed checklist can include kept standards and skipped steps. It does not prove that sensor data is arriving. Follow [finish machine setup](/en/platform-intro/workflows/machine-configuration#finish-machine-setup).
+
+Only Admins with access to this machine can change its settings or photo.
 
 ## AVA Device Assignments
 

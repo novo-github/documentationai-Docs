@@ -11,7 +11,7 @@ Es ergänzt die [klassischen Alarmregeln](/de/platform-intro/pages/alert-rules).
 
 Wählen Sie in der ersten Zeile der Maschinenauswahl **Alle auswählen** oder mit dem Kästchen einer Halle deren Maschinen. Sie können Maschinen auch einzeln anhaken. Die Auswahl bleibt in einer Zeile und zeigt höchstens zwei Maschinenkennzeichnungen und +N für den Rest. Nutzen Sie diese Auswahl für die Ereignisliste und die Maschinen einer Regel.
 
-Admins können eine neue Regel oder eine Änderung im Assistenten beschreiben, etwa: „Informieren Sie die Instandhaltung, wenn Presse 4 länger als 10 Minuten stillsteht.“ Der Assistent füllt Geltungsbereich und Bedingungen aus und fragt nach fehlenden Angaben wie Empfängern und Reaktionszeit. Empfohlene Einstellungen fasst er unter **Behalten** und **Etwas ändern** zusammen. Prüfen Sie die Übersicht vor **Für mich speichern**. Keine ausgewählte Maschine bedeutet weiterhin alle Maschinen. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
+Admins können eine neue Regel oder eine Änderung im Assistenten beschreiben. Er stellt eine Frage nach der anderen zu Maschinen, E-Mail-Empfängern, Reaktionszeit und Eskalation. Dazu gehört, wer informiert werden soll, wenn niemand rechtzeitig reagiert. Wählen Sie ausdrücklich einzelne Maschinen oder **Alle Maschinen**. Der Assistent erklärt UND/ODER-Gruppen in Worten, nennt empfohlene Schicht- und Tageseinstellungen und bezieht den Siebentagetest vor dem Speichern ein. Prüfen Sie das Formular vor **Für mich speichern**. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
 
 ## Geltungsbereich, Bedingungen und Zeitsteuerung
 
@@ -21,13 +21,15 @@ Admins können eine neue Regel oder eine Änderung im Assistenten beschreiben, e
 | **Bedingungsgruppe** | Mit UND oder ODER kombinierte Bedingungen; Gruppen können verschachtelt werden. |
 | **Polling-Intervall (Minuten)** | Häufigkeit der Bedingungsprüfung. |
 | **Minimum true duration** | Erforderliche Dauer einer erfüllten Bedingung vor der Ereigniserstellung. |
-| **Freigabedauer (Minuten)** | Erforderliche Dauer eines normalen Zustands vor dem Aufheben des Ereignisses. |
+| **Freigabedauer (Minuten)** | Minuten seit dem Auslösen des Ereignisses, bevor es automatisch schließen kann, sofern die Bedingung dann nicht mehr zutrifft. |
 | **Aktive Schicht erforderlich** | Pausiert Prüfungen außerhalb der geplanten oder aktiven Schicht der Maschine nach der Ortszeit des Unternehmens. |
 | **Wartezeit** | Zeit nach einem Alarm bis zur erneuten Alarmierung. Ohne Wartezeit kann erneut alarmiert werden, sobald die Bedingung wieder eintritt. |
 
 **Beispiel:** Eine 30 Sekunden lang erfüllte Bedingung erzeugt kein Ereignis, wenn Minimum true duration 2 Minuten beträgt. Polling interval bestimmt die Prüfhäufigkeit und ist eine andere Einstellung als diese Verzögerung.
 
 Verwendet eine Regel Maschinen- oder Sensormesswerte, nennt ein Hinweis die betroffenen Kennzahlen und ausgewählten Arbeitsplätze. Für diese Arbeitsplätze löst sie nie aus, da sie keine AVA haben. Prüfen Sie ausgewählte Ziele und Bedingungen vor dem Speichern.
+
+Automator-Regeln für OEE, Leistung und Verfügbarkeit verwenden die Schichtkennzahlen ohne ausgeschlossene geplante Stopps. Ohne erfasste Zeit gibt es keinen prüfbaren Wert. Diese Bedingungen lösen daher nicht allein beim Schichtbeginn aus.
 
 ## Grenzwerte und buchungsabhängige Kennzahlen
 
@@ -63,11 +65,25 @@ Terminplan-Bedingungen lassen sich nicht mit Maschinen- oder Auftragsbedingungen
 
 ## Reaktionen und Eskalation
 
-Sie können einen Alarm automatisch beheben lassen, nachdem seine Bedingung für die gewählte Dauer entfallen ist. Oder Sie lassen ihn offen, bis jemand ihn behebt. Mit **Bei Lösung benachrichtigen** erhalten die ausgewählten E-Mail-Empfänger der Regel eine E-Mail nach dem manuellen oder automatischen Beheben. Die Eskalation benachrichtigt ausgewählte Eskalationsempfänger, wenn der Alarm nicht rechtzeitig bearbeitet wird.
+Sie können einen Alarm automatisch beheben lassen, sobald die gewählte Zeit seit dem Auslösen vergangen ist und seine Bedingung nicht mehr zutrifft. Oder Sie lassen ihn offen, bis jemand ihn behebt. Mit **Bei Lösung benachrichtigen** erhalten die ausgewählten E-Mail-Empfänger der Regel eine E-Mail nach dem manuellen oder automatischen Beheben. Die Eskalation benachrichtigt ausgewählte Eskalationsempfänger, wenn der Alarm nicht rechtzeitig bearbeitet wird.
 
 Kontrollieren Sie unter **Prüfen** die Bereiche **Was diese Regel bewirkt** und **Deine Einstellungen**. Lesen Sie Bedingungen, Maschinen, aktive Tage, Prüfintervall, Empfänger, Reaktionszeit, Wartezeit und Einstellungen zur Lösung. Ohne Maschinenauswahl gilt die Regel für alle Maschinen. Eine ausgeschaltete Regel wird gespeichert, läuft aber nicht.
 
 Ohne E-Mail-Empfänger erscheint der Alarm in den Ereignissen, aber niemand erhält eine E-Mail. Eine Eskalation ohne Eskalationsempfänger kann niemanden benachrichtigen. Wählen Sie vor dem Speichern die nötigen Empfänger, wenn Sie E-Mail-Benachrichtigungen benötigen.
+
+Als Benachrichtigungskanal steht nur **E-Mail** zur Auswahl. E-Mail- und Eskalationsempfänger benötigen eine bestätigte E-Mail-Adresse. Personen ohne bestätigte Adresse erscheinen nicht in der Auswahl.
+
+<a id="rule-trial" />
+
+## Eine Regel mit den letzten sieben Tagen testen
+
+**Test: letzte 7 Tage** schätzt vor dem Speichern, wie oft Ihre Regel ausgelöst hätte. Im Automator erscheint der Test beim Prüfen der Regel. Bei klassischen Alarmregeln erscheint er im Regelformular, sobald die erforderlichen Angaben vollständig sind. Für eine gespeicherte Regel wählen Sie im Zeilenmenü **Ausprobieren**. Der bisherige Seitenzugriff gilt weiterhin.
+
+Lesen Sie die geschätzte Gesamtzahl, die Tageswerte und die Maschinenliste mit der jeweils ersten Auslösung. Das Ergebnis zeigt auch die Anzahl geprüfter Maschinen. Hätte die Regel häufig ausgelöst, erwägen Sie einen strengeren Grenzwert oder eine längere Dauer und prüfen Sie den Test erneut. Keine Auslösung kann bedeuten, dass der Grenzwert zu streng ist oder die nötigen Bedingungen nicht vorkamen.
+
+Vergangene Daten können Leerlauf- und Ausdauern sowie OEE, Leistung und Verfügbarkeit abdecken. Klassische Alarmregeln können auch Grenzwerte einzelner Sensormesswerte testen. **Vollständiger Test** umfasst die mit vergangenen Daten prüfbaren Bedingungen. **Teilweiser Test** lässt Bedingungen aus, die Live-Daten benötigen, etwa Sensortrennung, Auftrags- und Zyklusprüfungen oder Prognosebedingungen. Lesen Sie die ausgelassenen Bedingungen und Hinweise auf unvollständige Ergebnisse. Ein Teilergebnis sagt nicht, wie sich die gesamte Regel verhalten hätte. Ist keine Bedingung prüfbar, zeigt die Karte **Diese Regel lässt sich nicht mit vergangenen Daten testen.** Arbeitsplätze bleiben ohne Sensordaten unberücksichtigt. Höchstens 50 Maschinen werden geprüft. Ein Test kann vorzeitig enden und nur einen Teil des Ergebnisses zeigen.
+
+Der Test ändert nichts, verschickt keine Alarme und verbraucht keine KI-Credits. Die Zahlen sind Schätzungen aus vergangenen Daten und versprechen keine künftige Alarmanzahl. Für manuell zu lösende Ereignisse nimmt der Test an, dass sie beim Ende ihrer Bedingung geschlossen werden. Folgen Sie [Regel erstellen und prüfen](/de/platform-intro/workflows/automator-rule-creation).
 
 ## Mit einer Vorlage starten
 

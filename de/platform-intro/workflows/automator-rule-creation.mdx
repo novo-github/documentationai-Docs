@@ -9,15 +9,18 @@ description: "Wählen Sie Geltungsbereich, Bedingungen, Zeiten, Reaktion und Esk
 
 Mit KI-Zugang können Sie im Chat beschreiben, was die Regel auslösen soll und wer reagieren soll. Der Assistent bereitet die Schritte vor und fasst empfohlene Einstellungen unter **Behalten** oder **Etwas ändern** zusammen. Prüfen Sie die Übersicht vor **Für mich speichern**. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
 
+Der Assistent fragt ausdrücklich nach Maschinen, E-Mail-Empfängern, Reaktionszeit und Eskalation. Bei eingeschalteter Eskalation nennen Sie die zusätzlich zu informierenden Personen. Regel- und Eskalationsmails können nur Personen mit bestätigter E-Mail-Adresse erhalten. Der Assistent erklärt UND/ODER-Gruppen in Worten, fragt nach den empfohlenen Einstellungen und bezieht den Siebentagetest vor dem Speichern ein.
+
 ## Erstellen und prüfen
 
 1. Wählen Sie **Mit einer Vorlage starten** oder **Von Grund auf neu**. Eine Vorlage füllt Einstellungen vor, erstellt aber noch nichts. Prüfen Sie die genannten Voraussetzungen.
-2. Benennen Sie die Regel und wählen Sie Maschinen. Ohne Auswahl gilt sie für alle Maschinen. Nennt ein Hinweis ausgewählte Arbeitsplätze und Maschinen- oder Sensormesswerte, löst die Regel für diese Arbeitsplätze nie aus. Prüfen Sie Ziele und Bedingungen, bevor Sie fortfahren.
+2. Benennen Sie die Regel und wählen Sie Maschinen oder **Alle Maschinen**. Ohne Auswahl gilt sie für alle Maschinen. Nennt ein Hinweis ausgewählte Arbeitsplätze und Maschinen- oder Sensormesswerte, löst die Regel für diese Arbeitsplätze nie aus. Prüfen Sie Ziele und Bedingungen, bevor Sie fortfahren.
 3. Prüfen Sie Bedingungen und Schwellwerte. **Vorbereitung dauert zu lange** beginnt beispielsweise bei 120 % der geplanten Vorbereitungszeit, **Produktion hinter dem erwarteten Tempo** bei 15 % Rückstand. Passen Sie diese Werte an Ihren Prozess an. Vorbereitungs- und Ausschusswerte ändern sich mit BDE-Meldungen.
 4. Legen Sie Prüfintervall, erforderliche Dauer, aktive Tage, Beschränkung auf aktive Schichten und Wartezeit fest. Prüfen Sie alle Werte mit **Aus der Vorlage – bitte prüfen** und wählen Sie **Als geprüft markieren**.
 5. Wählen Sie E-Mail-Empfänger, Reaktionszeit und Eskalationsempfänger. Entscheiden Sie, ob der Alarm nach Entfallen der Bedingung automatisch gelöst und bei der Lösung eine weitere E-Mail gesendet werden soll.
 6. Lesen Sie unter **Prüfen** die Bereiche **Was diese Regel bewirkt** und **Deine Einstellungen**. Prüfen Sie Hinweise auf fehlende Empfänger, alle Maschinen oder eine ausgeschaltete Regel. Ohne Empfänger erscheinen Alarme in den Ereignissen, aber niemand erhält eine E-Mail. Auch die Eskalation benötigt eigene Empfänger.
-7. Speichern Sie und kontrollieren Sie die Regel in der Liste. Öffnen Sie ein ausgelöstes Ereignis und lesen Sie seine Details, bevor Sie es bestätigen oder lösen.
+7. Lesen Sie vor dem Speichern **Test: letzte 7 Tage**. Prüfen Sie geschätzte Auslösungen, Tageswerte, geprüfte Maschinen und ausgelassene Bedingungen. Passen Sie bei Bedarf Grenzwert oder Dauer an und prüfen Sie den neuen Test. Ein teilweiser Test bildet nicht die gesamte Regel ab. Der Test ändert nichts und versendet keine Alarme.
+8. Speichern Sie und kontrollieren Sie die Regel in der Liste. Öffnen Sie ein ausgelöstes Ereignis und lesen Sie seine Details, bevor Sie es bestätigen oder lösen.
 
 ## Einen Liefer- oder Verzögerungsalarm erstellen
 
@@ -27,6 +30,8 @@ Mit KI-Zugang können Sie im Chat beschreiben, was die Regel auslösen soll und 
 4. Wählen Sie Empfänger, prüfen Sie Zeiten und Zusammenfassung und speichern Sie. Öffnen Sie ein entstandenes Ereignis und nutzen Sie **Im Gantt anzeigen**, um die Ursache vor einer Planänderung zu prüfen.
 
 Alle sechs Bedingungen finden Sie unter [Forecaster-Alarme](/de/platform-intro/pages/automator).
+
+Bei einer vorhandenen Regel wählen Sie im Zeilenmenü **Ausprobieren**. Siehe [Schätzungen und Grenzen des Tests](/de/platform-intro/pages/automator#rule-trial). Als Benachrichtigungskanal bietet Automator nur **E-Mail** an.
 
 ## Erwartetes Ergebnis und häufige Probleme
 

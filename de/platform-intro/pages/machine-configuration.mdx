@@ -33,7 +33,38 @@ Das ⓘ neben Tabs, Bereichen und Einstellungen erklärt deren Wirkung; siehe [H
 
 Klicken Sie bei der Sensorstromversorgung, der Energieüberwachung, **Aktive Schicht** und den Optionen unter **BDE Assist** auf das Kontrollkästchen oder seinen Titel. Beschreibungen und freie Flächen ändern die Einstellung nicht.
 
-Admins können den Assistenten bitten, eine Maschine oder einen Arbeitsplatz anzulegen oder Grundinformationen, Zielwerte, Zeitbereiche, Regeln für Stillstandsgründe, BDE-Hilfe und Warnungen, verfügbare Stillstandsgründe, Energiemessung oder Merkmale einer vorhandenen Maschine zu ändern. Nennen Sie die Maschine und die Änderung im Chat. Der passende Tab öffnet sich. Prüfen Sie die Werte und wählen Sie **Diesen Tab speichern**. Jeder Tab endet nach dem Speichern separat. Bitten Sie im Chat darum, mit einem weiteren Tab fortzufahren. AVA-Zuweisungen, Löschen oder Abschalten einer Maschine sowie Sensoreinstellungen für Arbeitsplätze gehören nicht zum gemeinsamen Ausfüllen. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
+Admins können den Assistenten bitten, eine Maschine oder einen Arbeitsplatz anzulegen oder Grundinformationen, Zielwerte, Zeitbereiche, Regeln für Stillstandsgründe, BDE-Hilfe und Warnungen, verfügbare Stillstandsgründe, Energiemessung oder Merkmale einer vorhandenen Maschine zu ändern. Nennen Sie die Maschine und die Änderung im Chat. Der passende Tab öffnet sich. Prüfen Sie die Werte und wählen Sie **Diesen Tab speichern**. Jeder Tab endet nach dem Speichern separat. Bitten Sie bei einzelnen Änderungen im Chat darum, mit einem weiteren Tab fortzufahren. Der Einrichtungsassistent bietet nach dem Speichern den nächsten Schritt an. AVA-Zuweisungen, Löschen oder Abschalten einer Maschine sowie Sensoreinstellungen für Arbeitsplätze gehören nicht zum gemeinsamen Ausfüllen. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
+
+<a id="machine-setup" />
+
+## Checkliste zur Maschineneinrichtung
+
+Admins sehen **Maschineneinrichtung** im Kopf der Tagesseite und der Einstellungen einer Maschine, solange die Einrichtung unvollständig ist. Wählen Sie den Fortschrittsbalken, um die Checkliste zu öffnen. Der erste offene Schritt ist hervorgehoben. Jede Aktion führt zur passenden Einstellung und hebt sie hervor. **Spannung und Strom eintragen →** öffnet zum Beispiel die Grundinformationen der Maschine.
+
+| Schritt | Wann er erledigt ist |
+| --- | --- |
+| **Datenquelle** | Eine AVA ist zugewiesen, auch wenn sie inaktiv ist oder noch keine Daten gesendet hat. **Noch keine Daten** bedeutet, dass Messwerte fehlen. In den ersten 24 Stunden einer Maschine zählt dieser Schritt noch nicht. |
+| **Halle** | Eine Halle ist ausgewählt. |
+| **Schichten** | Eine Schichtgruppe mit Wochenplan ist zugewiesen oder aktive Schichten sind eingeschaltet. |
+| **Spannung und Strom** | Beide Werte sind größer als 0. |
+| **Maschinenfoto** | Ein Foto ist hochgeladen. |
+| **Maschinentyp** | Ein Maschinentyp ist ausgewählt. |
+| **Stillstandsgründe** | Eine eigene Auswahl mit mindestens einem Grund ist für die Maschine gespeichert. |
+| **Zeitspannen** | Die voreingestellten Zeitspannen sind geändert oder Sie wählen **Standard behalten**. |
+| **Automatische Stillstandsgründe** | Mindestens eine Regel oder ein Standardgrund für Aus, Leerlauf oder Vorbereitung ist festgelegt. |
+| **BDE Assist** | Die Hilfe ist eingeschaltet oder Sie behalten sie mit **Standard behalten** ausgeschaltet. |
+
+Eine Sensormaschine hat 10 Schritte. Ein Arbeitsplatz hat nur **Maschinenfoto**, **Maschinentyp**, **Stillstandsgründe** und **BDE Assist**. Zielwerte, zugewiesene Maschinenbediener und erklärte Stopps zählen nicht zur Einrichtung.
+
+Bei **Zeitspannen** und **BDE Assist** markiert **Standard behalten** den Schritt als erledigt, ohne die Einstellungen zu verändern. Mit **Standard nicht behalten** machen Sie diese Wahl rückgängig. Im Menü eines Schritts zählt auch **Für diese Maschine überspringen** als erledigt, ohne die Maschine zu verändern. **Nicht überspringen** macht ihn wieder erforderlich. Ein fertiger Tab erhält einen grünen Haken mit **Eingerichtet**.
+
+Wenn Sie Stillstandsgründe aus der Checkliste öffnen und die Maschine noch keine eigene Auswahl hat, sind zunächst alle Gründe ausgeschaltet. Schalten Sie die passenden Gründe ein und speichern Sie. Erst beim Speichern ändert sich die Auswahl. Beim gewöhnlichen Öffnen des Tabs bleibt das bisherige Verhalten erhalten.
+
+Wählen Sie **Mit dem Assistenten einrichten**, um einen Schritt nach dem anderen abzuschließen. Er öffnet das passende Formular oder zeigt die Einstellung und fährt nach dem Speichern fort. Die AVA verbinden und das Foto hochladen müssen Sie selbst. Speichern Sie unveränderte Standardzeitspannen oder unveränderte, ausgeschaltete BDE-Hilfe über die geführte Karte, zählt das ebenfalls als Behalten des Standards.
+
+Nach dem Speichern wird der Fortschritt aktualisiert. **Fertig eingerichtet!** erscheint nach dem letzten Schritt. Mit **Nächste Maschine** können Sie fortfahren, wenn dies angeboten wird. Eine vollständige Checkliste kann beibehaltene Standards und übersprungene Schritte enthalten. Sie bestätigt nicht, dass Sensordaten eintreffen. Folgen Sie [Maschineneinrichtung abschließen](/de/platform-intro/workflows/machine-configuration#finish-machine-setup).
+
+Nur Admins mit Zugriff auf diese Maschine können ihre Einstellungen oder ihr Foto ändern.
 
 ## AVA-Geräte zuweisen
 

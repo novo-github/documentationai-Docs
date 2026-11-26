@@ -11,7 +11,7 @@ It complements [classic Alert Rules](/en/platform-intro/pages/alert-rules). A wo
 
 In the machine picker, choose **Select all** in the first row or use a hall’s checkbox to select that hall’s machines. You can also tick machines individually. The picker stays on one line and shows up to two machine chips and +N for the rest. Use this selection for the event list and the machines in a rule.
 
-Admins can describe a new rule or a change in the assistant, for example “Tell maintenance when Press 4 stands still for more than 10 minutes.” The assistant fills in scope and conditions, then asks for missing details such as recipients and response time. It groups recommended settings under **Keep** and **Change something**. Check the review before **Save for me**. No machines selected still means all machines. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
+Admins can describe a new rule or change in the assistant. It asks one question at a time about machines, email recipients, response time and escalation, including who should be told if nobody reacts in time. Choose particular machines or **All Machines** explicitly. The assistant explains AND/OR groups in words, names the recommended shift and day settings, and includes the seven-day trial before saving. Check the form before **Save for me**. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
 
 ## Scope, Conditions, and Timing
 
@@ -21,13 +21,15 @@ Admins can describe a new rule or a change in the assistant, for example “Tell
 | **Condition group** | Conditions combined with AND or OR; groups can be nested. |
 | **Polling interval** | How often conditions are checked. |
 | **Minimum true duration** | How long a condition must hold before an event is created. |
-| **Clear duration** | How long a normal condition must persist before the event can clear. |
+| **Clear duration** | Minutes since the event fired before it can close automatically, provided the condition is no longer true by then. |
 | **Requires active shift** | Pauses checks outside the machine’s scheduled or active shift, using the company’s local time. |
 | **Cooldown** | Waiting time after an alert before alerting again. With no cooldown, it can alert again as soon as the condition returns. |
 
 **Example:** A condition that stays true for 30 seconds will not create an event if Minimum true duration is 2 minutes. Polling interval sets checking frequency; it is a different setting from that delay.
 
 If a rule uses machine or sensor measurements, a warning names the affected measurements and selected work centers. It never triggers for those work centers because they have no AVA. Review the selected destinations and conditions before saving.
+
+Automator rules for OEE, performance and availability use the shift’s figures, leaving out excluded planned stops. Without recorded time, there is no figure to check, so these conditions do not trigger just because a shift has started.
 
 ## Thresholds and Booking-Dependent Metrics
 
@@ -63,11 +65,25 @@ Schedule conditions cannot be combined with machine or order conditions in one r
 
 ## Responses and Escalation
 
-You can let an alert resolve after its condition has been absent for the chosen time, or leave it open until someone resolves it. With **Notify on resolve**, the rule’s selected email recipients receive an email after manual or automatic resolution. Escalation emails selected escalation recipients if the alert is not handled in time.
+You can let an alert resolve once the chosen time since triggering has passed and its condition is no longer true, or leave it open until someone resolves it. With **Notify on resolve**, the rule’s selected email recipients receive an email after manual or automatic resolution. Escalation emails selected escalation recipients if the alert is not handled in time.
 
 In **Review**, check **What this alert will do** and **Your settings**. Read the conditions, machines, active days, check frequency, recipients, response time, cooldown, and resolution settings. No machines selected means all machines. A switched-off rule is saved but does not run.
 
 Without email recipients, an alert appears in Events but nobody receives an email. Escalation without escalation recipients cannot notify anyone. Select the required recipients before saving if you need email notifications.
+
+Only **Email** is offered as the notification channel. Email and escalation recipients must have confirmed email addresses; people without one are absent from the choices.
+
+<a id="rule-trial" />
+
+## Try a Rule on the Last Seven Days
+
+Before saving, **Trial: last 7 days** estimates how often your rule would have fired. In Automator, find it in the review step. In classic Alert Rules, it appears in the rule form once the required details are complete. For a saved rule, choose **Try it** in its row menu. Existing page access still applies.
+
+Read the estimated total, daily counts and machine list with each machine’s first triggering time. The result also shows how many machines were checked. If the rule would fire often, consider a stricter threshold or a longer duration, then check the trial again. No triggers can mean the threshold is too strict or the needed conditions did not occur.
+
+Past data can cover idle and off durations, OEE, performance and availability. Classic alert rules can also try thresholds for individual sensor readings. **Full trial** covers the conditions supported by past data. **Partial trial** leaves out conditions that need live data, such as sensor disconnection, order and cycle checks, or forecast conditions. Read the omitted conditions and any notice about incomplete results. A partial result cannot tell you how the whole rule would have behaved. If none of its conditions can be tried, the card says **This rule cannot be tried on past data.** Work centers are left out because they have no sensor data. At most 50 machines are checked; a trial may stop early and show only part of the result.
+
+The trial changes nothing, sends no alerts and uses no AI credits. Counts are estimates from past data, not a promise of future alert numbers. Rules left open for manual resolution are estimated as closed when their condition ends. Follow [create and review a rule](/en/platform-intro/workflows/automator-rule-creation).
 
 ## Start from a Template
 

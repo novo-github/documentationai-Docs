@@ -38,6 +38,9 @@ description: "Understand PDA Assist warnings, alarm sound, and Automator templat
 | Can I change setup corrections without changing production corrections? | [Answer](/en/help-center/faq/warnings-and-automation#separate-setup) |
 | Why did options become selected when I turned assistance on? | [Answer](/en/help-center/faq/warnings-and-automation#recommended-options) |
 | Can I see how a warning will look before saving it? | [Answer](/en/help-center/faq/warnings-and-automation#warning-preview) |
+| Can I check how often a rule would alert before saving it? | [Answer](/en/help-center/faq/warnings-and-automation#rule-trial) |
+| Why does the trial leave out some conditions or machines? | [Answer](/en/help-center/faq/warnings-and-automation#rule-trial-partial) |
+| Why can’t I choose someone to receive rule emails? | [Answer](/en/help-center/faq/warnings-and-automation#rule-email-person) |
 
 <a id="enable-warnings" />
 
@@ -237,3 +240,21 @@ With no saved options, enabling **Interval assist** preselects start and end cor
 ## Can I see how a warning will look before saving it?
 
 Yes. As an Admin, open the information icon beside the warning under **PDA Assist → Warnings**. **When it appears** shows its delay; **What the machine operator sees** previews its severity and sound choice. It follows unsaved settings. The preview does not flash or play an alarm. Follow [Configure a Machine](/en/platform-intro/workflows/machine-configuration).
+
+<a id="rule-trial" />
+
+## Can I check how often a rule would alert before saving it?
+
+Yes. Complete the draft and read **Trial: last 7 days** in the Automator review or classic alert rule form. For an existing rule, choose **Try it** in its row menu. It changes nothing, sends no alerts and uses no AI credits. [Try a rule](/en/platform-intro/pages/automator#rule-trial).
+
+<a id="rule-trial-partial" />
+
+## Why does the trial leave out some conditions or machines?
+
+**Partial trial** means some conditions need live data. A trial can also stop before checking every machine and checks at most 50. Read omitted conditions, notices and the number checked. Work centers have no sensor data and are excluded. The result is an estimate and may not describe the complete rule. [Read trial limits](/en/platform-intro/pages/automator#rule-trial).
+
+<a id="rule-email-person" />
+
+## Why can’t I choose someone to receive rule emails?
+
+Email and escalation choices include only people with confirmed email addresses. Ask the person to confirm their address, then choose them again. This also applies when the assistant fills in a rule. [Set recipients and escalation](/en/platform-intro/workflows/automator-rule-creation).

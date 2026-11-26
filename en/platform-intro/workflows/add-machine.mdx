@@ -19,7 +19,7 @@ Only **Basic Information** can be opened before creation. All other tabs show a 
 4. Optionally select **Click to upload image**. After uploading, use **Change Image** or **Delete Image** as needed. Click the image to preview it.
 5. Enable **Sensor powered by machine** if the sensor loses power whenever the machine is switched off. A missing signal is then treated as the machine being off instead of unknown.
 6. Under **Halls**, choose one hall. To create a hall, type its name and press Enter. Under **Tags**, you can select several tags or type a new tag and press Enter to create it.
-7. In **Pre-configurations**, you can choose an AVA sensor box under **AVAs** for a machine and select a **Shift group** as needed. This section appears only when adding. For a work center, **AVAs** is disabled because work centers cannot have an AVA.
+7. In **Pre-configurations**, you can choose an AVA sensor box under **AVAs** for a machine and select a **Shift group** as needed. This section appears only when adding. For a work center, AVA selection is hidden because work centers cannot have an AVA.
 8. In **Shifts**, choose whether to enable **Active shift**. See **Choose the Shift Model** below for the settings and their effect on the shift group.
 9. In **Planning → Jobs in parallel**, enter how many jobs the machine can run at once. Use a whole number from 1 to 100; the default is 1. The Forecaster uses this value.
 10. Optionally use **Machine Type → Choose Machine Type** to open **Select Machine Type**. After choosing a type, you can use **Change Machine Type** or **Remove**.
@@ -28,6 +28,8 @@ Only **Basic Information** can be opened before creation. All other tabs show a 
 ## Choose the Shift Model
 
 In **Basic Information**, use **Shifts → Active shift** if shifts should start with idle, production, or preparation. Set **Minimum shift length**, **Stop that ends a shift**, and **Maximum shift length** in hours. All values must be greater than 0, neither the minimum nor the stop length may exceed the maximum, and the maximum is 24 hours. The shift group is not used while this is enabled. Leave it off for scheduled shifts. See [active shift settings](/en/platform-intro/pages/machine-configuration) before saving.
+
+After creating the machine or work center, open **Machine setup** in its header and follow [finish machine setup](/en/platform-intro/workflows/machine-configuration#finish-machine-setup).
 
 ## Continue After Creation
 

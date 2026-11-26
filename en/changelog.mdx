@@ -7,7 +7,7 @@ toc: false
 ## Releases
 
 <Update label="2026-11-26" description="v1.5.204" tags={["feature", "improvement", "fix"]}>
-  {/* commits: d277aea4, ba31c38a, 701126dc, 53b8ca7f, f59723b8, 5ce4eb0d, 4b8bbc0d, e9262f77, 0d25b159, 06f02c9f, 9391a10e, 68e6acdc, 57894340, 3461d96b, 3d264bab, a5f87b6e, 4a1bf985, d5827040, c6e541e7, cfb0a12e, 59e2e5b1, ced25c51, 1f518b86, 39594fea, 2019b7e6, c1f0dc75, a8a39cf2, 6834a1af, 87f4f31f, 6e17bb53, 8dbbb9f3, e4ff7be5, b6d759b5, a855cfb4, 9f662ab4, 67427590, 889663c9, d5846a09, f4f5e7b9, bb407f2b */}
+  {/* commits: d277aea4, ba31c38a, 701126dc, 53b8ca7f, f59723b8, 5ce4eb0d, 4b8bbc0d, e9262f77, 0d25b159, 06f02c9f, 9391a10e, 68e6acdc, 57894340, 3461d96b, 3d264bab, a5f87b6e, 4a1bf985, d5827040, c6e541e7, cfb0a12e, 59e2e5b1, ced25c51, 1f518b86, 39594fea, 2019b7e6, c1f0dc75, a8a39cf2, 6834a1af, 87f4f31f, 6e17bb53, 8dbbb9f3, e4ff7be5, b6d759b5, a855cfb4, 9f662ab4, 67427590, 889663c9, d5846a09, f4f5e7b9, bb407f2b, 3b20cc5a, 5d71515b, b58c18d4, 290d83e6, f9d2b5c2, a98fd694, 601b9bb5, 9ba18e44, 6263b630, c2ddc4c4, 02f9a32f, 3d2ac594, 42cdb17d, ecdb5b23, 293b2f8d, 71ce2df5, 33644d0a, 0a957bd0, 60312e94, 27bd94e0, 6e645ffe, 22fd1b55, 3931c7ab, 941aca6d, 2c4a1a3b, a5a02a01, 791b0d42, f9d5189c, cdaa38ef, 49607a1e, c8c2c58c, 514204c3, cdfaa43a, 97216c78, 2533efb9, ae1e15bf, c0e8561d, f530e82f */}
 
   **Release period:** November 25–26, 2026
 
@@ -27,6 +27,20 @@ toc: false
 
   You need AI access, permission to create tickets and a machine template that allows **Fill in tickets with AI**. Answering these questions costs no extra credits. Follow [create a ticket by voice](/en/platform-intro/workflows/pda-ticket-voice).
 
+  #### [Finish machine setup with a checklist](/en/platform-intro/pages/machine-configuration#machine-setup)
+  {/* feature: assisted-setup-machines */}
+
+  Admins can now open **Machine setup** in the header of the Machines overview, a machine’s day page or its settings. The checklist points to the exact setting to complete. Choose **Set up with the assistant** for one question at a time, or complete the steps yourself.
+
+  Sensor machines have 10 steps; work centers have four. Choose **Keep the standard** for timeline ranges or PDA assistance when the current standard suits you. **Skip for this machine** counts a step as done without changing the machine and can be undone. Follow [finish machine setup](/en/platform-intro/workflows/machine-configuration#finish-machine-setup).
+
+  #### [Check how often a rule would alert before saving](/en/platform-intro/pages/automator#rule-trial)
+  {/* feature: assisted-setup-rule-trial */}
+
+  **Trial: last 7 days** shows how often your draft rule would have fired, with daily counts and affected machines. Find it in the Automator review or the classic alert rule form. For a saved rule, open its row menu and choose **Try it**. Automator remains Admin only; classic alert rules keep their existing page access.
+
+  The trial changes nothing and sends no alerts. Results are estimates; read any **Partial trial** notice and the number of machines checked. Conditions needing live data are left out. The trial itself uses no AI credits. Follow [create and review an Automator rule](/en/platform-intro/workflows/automator-rule-creation).
+
   ### Improvements
 
   #### [Get field explanations that fit your form](/en/platform-intro/concepts/field-help)
@@ -34,12 +48,37 @@ toc: false
 
   **Ask AI** in ⓘ help can now use the current contents of supported forms, even without guided filling. For example, an explanation can refer to the product you selected. These explanations still cost no credits.
 
+  #### [Choose rule recipients and escalation with the assistant](/en/platform-intro/pages/automator)
+  {/* feature: assisted-setup-guidance */}
+
+  The assistant now asks which machines to monitor, who should get the email, how soon someone must respond and whether to escalate. It explains combined AND/OR conditions in words and includes the seven-day trial before saving. Email and escalation choices list only people with confirmed email addresses. For several choices, select them and press **Confirm selection (2)**, for example after picking two people.
+
   ### Fixes
 
   #### [Start a new product or energy price after editing](/en/platform-intro/pages/admin-panel)
   {/* feature: admin-dialog-edit-state */}
 
   After you close a product or energy-price edit, adding a new one no longer keeps the previous edit selected.
+
+  #### [Receive Automator alerts for OEE, performance and availability](/en/platform-intro/pages/automator)
+  {/* feature: assisted-setup-oee-fix */}
+
+  Automator rules for OEE, performance and availability previously did not fire. They now use the shift’s figures, leaving out excluded planned stops, and wait for recorded time before checking a figure; review existing rules with **Try it**.
+
+  #### [Read the correct automatic closing delay](/en/platform-intro/pages/automator)
+  {/* feature: assisted-setup-clear-duration */}
+
+  The help now explains that the closing delay starts when the event fires. Once that time has passed, the event can close automatically if its condition is no longer true; the behavior is unchanged.
+
+  #### [Continue guided filling with clear answers](/en/platform-intro/pages/chat-history#guided-forms)
+  {/* feature: assisted-setup-guided-fixes */}
+
+  Editing a saved rule no longer stops on optional details it left empty, and **Ask AI** in the condition editor uses the rule as currently filled in. Timeline ranges now read as durations, and clicking a name or an answer keeps replies in your app language.
+
+  #### [Keep machine changes within Admin access](/en/platform-intro/pages/machine-configuration)
+  {/* feature: assisted-setup-machine-access */}
+
+  Machine photo changes now require Admin access. Admins restricted to certain machines can change only those machines.
 </Update>
 
 <Update label="2026-11-25" description="v1.5.201" tags={["feature"]}>

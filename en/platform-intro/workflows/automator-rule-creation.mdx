@@ -9,15 +9,18 @@ description: "Choose scope, conditions, timing, response, and escalation, then r
 
 With AI access, describe what should trigger the rule and who should respond in the chat. The assistant prepares the steps and groups recommended settings under **Keep** or **Change something**. Check the review before **Save for me**. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
 
+The assistant now asks explicitly which machines, who gets the email, how soon someone should respond and whether to escalate. If escalation is on, name who should be told next. Only people with confirmed email addresses can receive rule or escalation emails. It explains AND/OR groups in words, asks about the recommended settings and includes the seven-day trial before you save.
+
 ## Create and Review
 
 1. Choose **Start from a template** or **Start from scratch**. A template prefills settings but creates nothing yet. Check its listed prerequisites.
-2. Name the rule and select machines. No selection means all machines. If a warning names selected work centers and machine or sensor measurements, the rule never triggers for those work centers. Review the destinations and conditions before continuing.
+2. Name the rule and select machines, or choose **All Machines**. No selection means all machines. If a warning names selected work centers and machine or sensor measurements, the rule never triggers for those work centers. Review the destinations and conditions before continuing.
 3. Check the conditions and thresholds. For example, **Preparation taking too long** starts at 120% of planned setup time; **Production behind expected pace** starts at a 15% shortfall. Adjust these for your process. Preparation and scrap values update with PDA entries.
 4. Set the check frequency, required duration, active days, active-shift restriction, and cooldown. Review every value marked **From the template – please review**, then select **Mark as reviewed**.
 5. Choose email recipients, response time, and escalation recipients. Decide whether the alert should resolve automatically after its condition clears and whether to send another email on resolution.
 6. In **Review**, read **What this alert will do** and **Your settings**. Check warnings about missing recipients, all-machine scope, or a switched-off rule. Without recipients, alerts appear in Events but nobody receives an email. Escalation also needs its own recipients.
-7. Save and check the rule in the list. Open a triggered event to inspect its details before acknowledging or resolving it.
+7. Read **Trial: last 7 days** before saving. Check the estimated triggers, daily counts, machines checked and omitted conditions. If needed, adjust the threshold or duration and review the new trial. A partial trial does not represent the whole rule. The trial changes nothing and sends no alerts.
+8. Save and check the rule in the list. Open a triggered event to inspect its details before acknowledging or resolving it.
 
 ## Create a Delivery or Delay Alert
 
@@ -27,6 +30,8 @@ With AI access, describe what should trigger the rule and who should respond in 
 4. Choose recipients, review timing and the rule summary, then save. Open a resulting event and use **Show in Gantt** to inspect the cause before changing the plan.
 
 See [Forecaster alerts](/en/platform-intro/pages/automator) for all six conditions.
+
+For an existing rule, choose **Try it** in its row menu. See [trial estimates and limits](/en/platform-intro/pages/automator#rule-trial). The only notification channel offered in Automator is **Email**.
 
 ## Expected Result and Common Problems
 

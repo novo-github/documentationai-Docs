@@ -38,6 +38,9 @@ description: "BDE Assist, Alarmton sowie Automator-Vorlagen und Benachrichtigung
 | Kann ich Vorbereitungskorrekturen unabhängig von Produktionskorrekturen ändern? | [Antwort](/de/help-center/faq/warnings-and-automation#separate-setup) |
 | Warum sind nach dem Einschalten der Hilfe schon Optionen ausgewählt? | [Antwort](/de/help-center/faq/warnings-and-automation#recommended-options) |
 | Kann ich vor dem Speichern sehen, wie eine Warnung aussieht? | [Antwort](/de/help-center/faq/warnings-and-automation#warning-preview) |
+| Kann ich vor dem Speichern prüfen, wie oft eine Regel alarmieren würde? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-trial) |
+| Warum lässt der Test manche Bedingungen oder Maschinen aus? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-trial-partial) |
+| Warum kann ich eine Person nicht für Regel-E-Mails auswählen? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-email-person) |
 
 <a id="enable-warnings" />
 
@@ -243,3 +246,21 @@ Ohne gespeicherte Optionen wählt das Einschalten von **Intervall-Assistent** St
 ## Kann ich vor dem Speichern sehen, wie eine Warnung aussieht?
 
 Ja. Öffnen Sie als Admin unter **BDE Assist → Warnungen** das Informationssymbol neben der Warnung. **Wann sie erscheint** zeigt die Verzögerung. **Was der Maschinenbediener sieht** zeigt Schweregrad und Tonauswahl. Die Vorschau folgt ungespeicherten Einstellungen. Sie blinkt nicht und spielt keinen Alarm ab. Folgen Sie [Maschine konfigurieren](/de/platform-intro/workflows/machine-configuration).
+
+<a id="rule-trial" />
+
+## Kann ich vor dem Speichern prüfen, wie oft eine Regel alarmieren würde?
+
+Ja. Vervollständigen Sie den Entwurf und lesen Sie **Test: letzte 7 Tage** beim Prüfen im Automator oder im Formular für klassische Alarmregeln. Bei einer vorhandenen Regel wählen Sie im Zeilenmenü **Ausprobieren**. Der Test ändert nichts, verschickt keine Alarme und verbraucht keine KI-Credits. [Eine Regel testen](/de/platform-intro/pages/automator#rule-trial).
+
+<a id="rule-trial-partial" />
+
+## Warum lässt der Test manche Bedingungen oder Maschinen aus?
+
+**Teilweiser Test** bedeutet, dass manche Bedingungen Live-Daten benötigen. Ein Test kann auch enden, bevor alle Maschinen geprüft sind, und prüft höchstens 50. Lesen Sie ausgelassene Bedingungen, Hinweise und die Anzahl geprüfter Maschinen. Arbeitsplätze bleiben ohne Sensordaten unberücksichtigt. Das Ergebnis ist eine Schätzung und bildet möglicherweise nicht die vollständige Regel ab. [Testgrenzen lesen](/de/platform-intro/pages/automator#rule-trial).
+
+<a id="rule-email-person" />
+
+## Warum kann ich eine Person nicht für Regel-E-Mails auswählen?
+
+Für E-Mail und Eskalation stehen nur Personen mit bestätigter E-Mail-Adresse zur Auswahl. Bitten Sie die Person, ihre Adresse zu bestätigen, und wählen Sie sie danach erneut. Das gilt auch beim Ausfüllen mit dem Assistenten. [Empfänger und Eskalation festlegen](/de/platform-intro/workflows/automator-rule-creation).

@@ -19,7 +19,7 @@ Vor dem Erstellen lässt sich nur **Grundinformationen** öffnen. Alle anderen T
 4. Wählen Sie bei Bedarf **Klick zum Hochladen eines Bildes**. Danach stehen **Bild ändern** und **Bild löschen** zur Verfügung. Klicken Sie auf das Bild, um die Vorschau zu öffnen.
 5. Aktivieren Sie **Sensor wird von der Maschine mit Strom versorgt**, wenn der Sensor beim Ausschalten der Maschine ebenfalls keinen Strom mehr erhält. Ein fehlendes Signal wird dann als ausgeschaltete Maschine statt als unbekannt gewertet.
 6. Wählen Sie unter **Hallen** eine Halle. Geben Sie zum Erstellen einer Halle deren Namen ein und drücken Sie Enter. Unter **Tags** können Sie mehrere Tags auswählen oder durch Eingabe eines neuen Namens und Enter ein Tag erstellen.
-7. Im Abschnitt **Vorkonfigurationen** können Sie unter **AVAs** eine AVA-Sensorbox für eine Maschine wählen. Bei Bedarf wählen Sie im selben Abschnitt auch eine **Schichtgruppe**. Dieser Abschnitt erscheint nur beim Hinzufügen. Bei einem Arbeitsplatz ist **AVAs** gesperrt, da Arbeitsplätze keine AVA haben können.
+7. Im Abschnitt **Vorkonfigurationen** können Sie unter **AVAs** eine AVA-Sensorbox für eine Maschine wählen. Bei Bedarf wählen Sie im selben Abschnitt auch eine **Schichtgruppe**. Dieser Abschnitt erscheint nur beim Hinzufügen. Bei einem Arbeitsplatz ist die AVA-Auswahl ausgeblendet, da Arbeitsplätze keine AVA haben können.
 8. Entscheiden Sie unter **Schichten**, ob Sie **Aktive Schicht** einschalten möchten. Der Abschnitt **Schichtmodell wählen** unten erklärt die Einstellungen und ihre Wirkung auf die Schichtgruppe.
 9. Geben Sie unter **Planung → Parallele Aufträge** ein, wie viele Aufträge die Maschine gleichzeitig bearbeiten kann. Erlaubt sind ganze Zahlen von 1 bis 100; voreingestellt ist 1. Der Forecaster verwendet diesen Wert.
 10. Öffnen Sie bei Bedarf über **Maschinentyp → Maschinentyp wählen** die Auswahl **Maschinentyp auswählen**. Nach der Auswahl stehen **Maschinentyp ändern** und **Entfernen** zur Verfügung.
@@ -28,6 +28,8 @@ Vor dem Erstellen lässt sich nur **Grundinformationen** öffnen. Alle anderen T
 ## Schichtmodell wählen
 
 Wählen Sie unter **Grundinformationen** im Abschnitt **Schichten** die Option **Aktive Schicht**, wenn Schichten bei Leerlauf, Produktion oder Vorbereitung beginnen sollen. Stellen Sie **Minimale Schichtlänge**, **Stillstand, der eine Schicht beendet** und **Maximale Schichtlänge** in Stunden ein. Alle Werte müssen größer als 0 sein. Mindest- und Stillstandsdauer dürfen die Höchstdauer nicht überschreiten. Diese beträgt höchstens 24 Stunden. Die Schichtgruppe wird währenddessen nicht verwendet. Lassen Sie die Einstellung für geplante Schichten ausgeschaltet. Lesen Sie vor dem Speichern die [Einstellungen aktiver Schichten](/de/platform-intro/pages/machine-configuration).
+
+Öffnen Sie nach dem Erstellen der Maschine oder des Arbeitsplatzes **Maschineneinrichtung** im Kopf der Seite und folgen Sie [Maschineneinrichtung abschließen](/de/platform-intro/workflows/machine-configuration#finish-machine-setup).
 
 ## Nach dem Erstellen fortfahren
 
