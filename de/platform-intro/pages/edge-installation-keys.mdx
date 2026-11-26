@@ -1,0 +1,52 @@
+---
+title: "Edge-Installationsschlüssel"
+description: "Geben Sie Wartungsteams und Servicepartnern ohne Watchmen-Konto Zugriff auf die Industrial-Edge-Geräte Ihres Unternehmens."
+---
+
+## Überblick
+
+**Zugriff:** Nur Admin. User und Maschinenbediener können diese Schlüssel nicht verwalten.
+
+Öffnen Sie **Admin-Panel → Sicherheit und API konfigurieren → Edge-Installationsschlüssel**. Mit Schlüsseln richten Wartungsteams oder Servicepartner Industrial-Edge-Geräte in der Watchmen-App ohne Watchmen-Konto ein. Jeder Schlüssel erreicht nur Geräte Ihres Unternehmens.
+
+## Was Sie sehen
+
+Die Tabelle zeigt die neuesten Schlüssel zuerst:
+
+| Spalte | Bedeutung |
+| --- | --- |
+| **Name** | Der gewählte Name, mit einer Notiz darunter, falls vorhanden. |
+| **Schlüssel** | Nur die letzten vier Zeichen, damit Sie den Schlüssel erkennen, ohne ihn vollständig anzuzeigen. |
+| **Geräte** | **Alle Geräte** oder die Anzahl ausgewählter Geräte. **Alle Geräte** entspricht **Alle unsere Geräte** im Formular und umfasst nur Geräte Ihres Unternehmens. Zeigen Sie auf die Anzahl, um deren Namen zu sehen. |
+| **Gültig bis** | Der letzte gültige Tag oder **Läuft nicht ab**. |
+| **Zuletzt verwendet** | Der letzte Zeitpunkt, zu dem ein Servicepartner Geräte geladen hat. **Nie** bedeutet, dass der Schlüssel noch nicht genutzt wurde. |
+| **Status** | **Aktiv**, **Abgelaufen** oder **Widerrufen**. Ein abgelaufener Schlüssel funktioniert nicht mehr. Ein widerrufener Schlüssel kann weder genutzt noch bearbeitet werden. |
+
+## Was Sie tun können
+
+Wählen Sie **Neuer Schlüssel**, um einen Schlüssel anzulegen. Über **Schlüssel bearbeiten** im Dreipunktmenü ändern Sie Name, Notiz, Gültigkeit oder Geräteauswahl. Wählen Sie danach **Speichern**. Mit **Widerrufen** und der anschließenden Bestätigung verhindern Sie, dass Servicepartner damit weitere Geräte laden. Der Widerruf kann nicht rückgängig gemacht werden.
+
+Nach **Schlüssel erstellen** erscheint der vollständige Schlüssel einmalig. Wählen Sie **Kopieren**, bevor Sie **Fertig** wählen. Nach dem Schließen des Dialogs kann er nicht erneut angezeigt werden. Geht er verloren, widerrufen Sie ihn und erstellen Sie einen Ersatz.
+
+Folgen Sie [Servicepartnern Zugriff auf Ihre Industrial-Edge-Geräte geben](/de/platform-intro/workflows/edge-installation-keys).
+
+## Einstellungen und ihre Wirkung
+
+| Einstellung | Ihre Auswahl |
+| --- | --- |
+| **Name** | Ein erforderlicher Name mit bis zu 100 Zeichen, etwa Partner und Halle. |
+| **Notiz (optional)** | Eine Erinnerung an den Auftrag oder Besuch. |
+| **Gültig bis** | Ein zukünftiges Datum, etwa das Ende des Wartungsbesuchs. Der Schlüssel gilt bis zum Ende des gewählten Tages. |
+| **Läuft nicht ab** | Deaktiviert die Datumsauswahl. Der Schlüssel gilt, bis Sie ihn widerrufen. |
+| **Alle unsere Geräte** | Umfasst die Geräte Ihres Unternehmens, auch später hinzugefügte. Geräte, die in ein anderes Unternehmen verschoben werden, sind nicht mehr enthalten. |
+| **Ausgewählte Geräte** | Beschränkt den Zugriff auf mindestens ein gewähltes Gerät. Nutzen Sie **Nach Name oder Seriennummer suchen**. Geräte, die in ein anderes Unternehmen verschoben werden, sind nicht mehr enthalten. |
+
+## Änderungen und Grenzen
+
+Die Geräte müssen zu Ihrem Unternehmen gehören. Ein Schlüssel erreicht keine Geräte anderer Unternehmen. Fehlt ein Gerät in der Liste, wenden Sie sich an den Watchmen-Support oder Ihre Watchmen-Ansprechperson.
+
+## Verwandte Seiten
+
+- [Administrationsbereich](/de/platform-intro/pages/admin-panel)
+- [Servicepartnern Zugriff auf Ihre Industrial-Edge-Geräte geben](/de/platform-intro/workflows/edge-installation-keys)
+- [Fragen zu Edge-Installationsschlüsseln](/de/help-center/faq/edge-installation-keys)

@@ -1,0 +1,52 @@
+---
+title: "Edge installation keys"
+description: "Give maintenance teams and service partners access to your company’s Industrial Edge units without a Watchmen account."
+---
+
+## Overview
+
+**Access:** Admin only. Users and Machine operators cannot manage these keys.
+
+Open **Admin Panel → Configure Security and API → Edge installation keys**. Keys let maintenance teams or service partners set up Industrial Edge units in the Watchmen app without a Watchmen account. Each key reaches only your company’s units.
+
+## What You Can See
+
+The table lists keys newest first:
+
+| Column | Meaning |
+| --- | --- |
+| **Name** | The name you chose, with a note below it if provided. |
+| **Key** | Only the last four characters, so you can recognize a key without showing it in full. |
+| **Units** | **All units** or the number selected. **All units** corresponds to **All our units** in the form and includes only your company’s units. Point at a selected-unit count to see the names. |
+| **Valid until** | The last day the key works, or **No expiry**. |
+| **Last used** | The last time a service partner loaded units. **Never** means the key has not been used. |
+| **Status** | **Active**, **Expired** or **Revoked**. An expired key no longer works. A revoked key cannot be used or edited. |
+
+## What You Can Do
+
+Choose **New key** to create a key. In a key’s three-dot menu, choose **Edit key** to change its name, note, expiry or unit selection, then **Save**. Choose **Revoke** and confirm to stop service partners from loading units with it. Revoking cannot be undone.
+
+After **Create key**, the full key appears once. Choose **Copy** before **Done**. It cannot be shown again after the dialog closes. If you lose it, revoke it and create a replacement.
+
+Follow [Give a service partner access to your Industrial Edge units](/en/platform-intro/workflows/edge-installation-keys).
+
+## Settings and Their Effects
+
+| Setting | What to choose |
+| --- | --- |
+| **Name** | A required name of up to 100 characters, such as the partner and hall. |
+| **Note (optional)** | A reminder of the work or visit. |
+| **Valid until** | A future date, such as the end of the maintenance visit. The key works through the chosen day. |
+| **No expiry** | Turns off the date choice. The key works until you revoke it. |
+| **All our units** | Includes your company’s units, including units added later. Units moved out of your company are no longer included. |
+| **Selected units** | Limits access to at least one unit you choose. Search using **Search by name or serial**. Units moved out of your company are no longer included. |
+
+## Changes and Limits
+
+Units must belong to your company. A key cannot reach another company’s units. If a unit is missing from the list, contact Watchmen support or your Watchmen contact.
+
+## Related Pages
+
+- [Admin Panel](/en/platform-intro/pages/admin-panel)
+- [Give a service partner access to your Industrial Edge units](/en/platform-intro/workflows/edge-installation-keys)
+- [Edge installation key FAQs](/en/help-center/faq/edge-installation-keys)

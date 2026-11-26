@@ -1,0 +1,64 @@
+---
+title: "Give a service partner access to your Industrial Edge units"
+description: "Create, copy, limit and revoke a key for your maintenance team or service partner."
+---
+
+## Goal
+
+Let a service partner load your company’s Industrial Edge units in the Watchmen app without a Watchmen account.
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+- Required access: Admin.
+- Entry point: **Admin Panel → Configure Security and API → Edge installation keys**.
+</Callout>
+
+### Preconditions
+
+- The units belong to your company.
+- Decide which units the service partner needs and when access should end.
+
+## Steps
+
+<Steps>
+  <Step title="Start a key" icon="arrow-right" title-type="p">
+    Open **Edge installation keys** and choose **New key**. Enter **Name**, for example the partner and hall. Add **Note (optional)** if useful.
+  </Step>
+  <Step title="Set the end of access" icon="arrow-right" title-type="p">
+    Choose a future **Valid until** date. For a permanent partner, turn on **No expiry** instead. You will need to revoke that key when access should end.
+  </Step>
+  <Step title="Choose the units" icon="arrow-right" title-type="p">
+    Under **Units**, choose **All our units** to include future additions too. Choose **Selected units** to limit access, then select at least one unit. Use **Search by name or serial** to find it.
+  </Step>
+  <Step title="Create and copy the key" icon="arrow-right" title-type="p">
+    Check your choices and choose **Create key**. Choose **Copy** and keep the key for the service partner before **Done**. The full key cannot be shown again. Give it to the maintenance team or service partner who will use the Watchmen app.
+  </Step>
+  <Step title="Review or end access" icon="arrow-right" title-type="p">
+    Return to the table to check **Last used** and **Status**. Open the key’s three-dot menu and choose **Edit key**, then **Save** to change the expiry or unit selection. To stop further loading of units, choose **Revoke** and confirm. This cannot be undone.
+  </Step>
+</Steps>
+
+## Decision Points
+
+- Choose **Selected units** when a partner needs only part of your company’s equipment.
+- Choose **All our units** when access should follow the company’s unit list automatically.
+- Use an end date for a visit or limited contract. Use **No expiry** only when you intend to end access yourself.
+
+## Expected Result
+
+The service partner can load the units covered by the key while it is valid. Units moved out of your company are no longer included.
+
+## Common Problems and Edge Cases
+
+- The full key is lost: revoke it and create a replacement. The table shows only its last four characters.
+- You cannot create the key: enter a name, choose a future date or **No expiry**, and select at least one unit when using **Selected units**.
+- A unit is missing: check that it belongs to your company. If it is still missing, contact Watchmen support or your Watchmen contact.
+- A key is **Expired**: edit it and choose a future date or **No expiry**, then **Save**.
+- A key is **Revoked**: create a new key. Revoked keys cannot be edited or restored.
+
+## Related Pages
+
+- [Edge installation keys](/en/platform-intro/pages/edge-installation-keys)
+- [Admin Panel](/en/platform-intro/pages/admin-panel)
+- [Edge installation key FAQs](/en/help-center/faq/edge-installation-keys)

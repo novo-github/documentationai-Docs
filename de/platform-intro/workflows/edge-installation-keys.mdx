@@ -1,0 +1,64 @@
+---
+title: "Servicepartnern Zugriff auf Ihre Industrial-Edge-Geräte geben"
+description: "Erstellen, kopieren, begrenzen und widerrufen Sie einen Schlüssel für Ihr Wartungsteam oder Ihren Servicepartner."
+---
+
+## Ziel
+
+Ermöglichen Sie einem Servicepartner, Industrial-Edge-Geräte Ihres Unternehmens ohne Watchmen-Konto in der Watchmen-App zu laden.
+
+## Bevor Sie beginnen
+
+<Callout kind="info" title="Zugriff auf diesen Ablauf">
+- Erforderlicher Zugriff: Admin.
+- Einstieg: **Admin-Panel → Sicherheit und API konfigurieren → Edge-Installationsschlüssel**.
+</Callout>
+
+### Voraussetzungen
+
+- Die Geräte gehören zu Ihrem Unternehmen.
+- Legen Sie fest, welche Geräte der Servicepartner benötigt und wann der Zugriff enden soll.
+
+## Schritte
+
+<Steps>
+  <Step title="Einen Schlüssel anlegen" icon="arrow-right" title-type="p">
+    Öffnen Sie **Edge-Installationsschlüssel** und wählen Sie **Neuer Schlüssel**. Geben Sie unter **Name** beispielsweise Partner und Halle ein. Ergänzen Sie bei Bedarf **Notiz (optional)**.
+  </Step>
+  <Step title="Das Zugriffsende festlegen" icon="arrow-right" title-type="p">
+    Wählen Sie unter **Gültig bis** ein zukünftiges Datum. Für einen dauerhaften Partner aktivieren Sie stattdessen **Läuft nicht ab**. Diesen Schlüssel müssen Sie widerrufen, wenn der Zugriff enden soll.
+  </Step>
+  <Step title="Die Geräte wählen" icon="arrow-right" title-type="p">
+    Wählen Sie unter **Geräte** die Option **Alle unsere Geräte**, um auch künftige Ergänzungen einzuschließen. Für begrenzten Zugriff wählen Sie **Ausgewählte Geräte** und mindestens ein Gerät. Nutzen Sie **Nach Name oder Seriennummer suchen**, um es zu finden.
+  </Step>
+  <Step title="Den Schlüssel erstellen und kopieren" icon="arrow-right" title-type="p">
+    Prüfen Sie Ihre Auswahl und wählen Sie **Schlüssel erstellen**. Wählen Sie **Kopieren** und bewahren Sie den Schlüssel für den Servicepartner auf, bevor Sie **Fertig** wählen. Der vollständige Schlüssel kann nicht erneut angezeigt werden. Geben Sie ihn an das Wartungsteam oder den Servicepartner weiter, der die Watchmen-App nutzt.
+  </Step>
+  <Step title="Den Zugriff prüfen oder beenden" icon="arrow-right" title-type="p">
+    Prüfen Sie später in der Tabelle **Zuletzt verwendet** und **Status**. Wählen Sie im Dreipunktmenü **Schlüssel bearbeiten** und danach **Speichern**, um Gültigkeit oder Geräteauswahl zu ändern. Um weiteres Laden von Geräten zu verhindern, wählen Sie **Widerrufen** und bestätigen Sie. Dies kann nicht rückgängig gemacht werden.
+  </Step>
+</Steps>
+
+## Entscheidungspunkte
+
+- Wählen Sie **Ausgewählte Geräte**, wenn ein Partner nur einen Teil Ihrer Geräte benötigt.
+- Wählen Sie **Alle unsere Geräte**, wenn der Zugriff automatisch der Geräteliste Ihres Unternehmens folgen soll.
+- Nutzen Sie ein Enddatum für einen Besuch oder befristeten Auftrag. Nutzen Sie **Läuft nicht ab** nur, wenn Sie den Zugriff selbst beenden möchten.
+
+## Erwartetes Ergebnis
+
+Der Servicepartner kann die vom Schlüssel erfassten Geräte laden, solange der Schlüssel gültig ist. Geräte, die in ein anderes Unternehmen verschoben werden, sind nicht mehr enthalten.
+
+## Häufige Probleme und Sonderfälle
+
+- Der vollständige Schlüssel ist verloren: Widerrufen Sie ihn und erstellen Sie einen Ersatz. Die Tabelle zeigt nur die letzten vier Zeichen.
+- Sie können den Schlüssel nicht erstellen: Geben Sie einen Namen ein, wählen Sie ein zukünftiges Datum oder **Läuft nicht ab** und bei **Ausgewählte Geräte** mindestens ein Gerät.
+- Ein Gerät fehlt: Prüfen Sie, ob es zu Ihrem Unternehmen gehört. Fehlt es weiterhin, wenden Sie sich an den Watchmen-Support oder Ihre Watchmen-Ansprechperson.
+- Ein Schlüssel ist **Abgelaufen**: Bearbeiten Sie ihn, wählen Sie ein zukünftiges Datum oder **Läuft nicht ab** und danach **Speichern**.
+- Ein Schlüssel ist **Widerrufen**: Erstellen Sie einen neuen Schlüssel. Widerrufene Schlüssel können weder bearbeitet noch wiederhergestellt werden.
+
+## Verwandte Seiten
+
+- [Edge-Installationsschlüssel](/de/platform-intro/pages/edge-installation-keys)
+- [Administrationsbereich](/de/platform-intro/pages/admin-panel)
+- [Fragen zu Edge-Installationsschlüsseln](/de/help-center/faq/edge-installation-keys)

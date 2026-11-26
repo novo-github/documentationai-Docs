@@ -258,6 +258,11 @@
                             "title": "PDA Access Templates",
                             "path": "en/platform-intro/pages/bde-access-templates",
                             "icon": "file-text"
+                          },
+                          {
+                            "title": "Edge installation keys",
+                            "path": "en/platform-intro/pages/edge-installation-keys",
+                            "icon": "file-text"
                           }
                         ]
                       },
@@ -534,6 +539,11 @@
                             "icon": "play-circle"
                           },
                           {
+                            "title": "Give a service partner access to your Industrial Edge units",
+                            "path": "en/platform-intro/workflows/edge-installation-keys",
+                            "icon": "play-circle"
+                          },
+                          {
                             "title": "Manage Shift Definitions",
                             "path": "en/platform-intro/workflows/shift-management",
                             "icon": "play-circle"
@@ -640,6 +650,10 @@
                   {
                     "title": "Account and Email FAQs",
                     "path": "en/help-center/faq/account-and-email"
+                  },
+                  {
+                    "title": "Edge Installation Key FAQs",
+                    "path": "en/help-center/faq/edge-installation-keys"
                   },
                   {
                     "title": "AI Assistant FAQs",
@@ -925,6 +939,11 @@
                             "title": "BDE-Zugriffsvorlagen",
                             "path": "de/platform-intro/pages/bde-access-templates",
                             "icon": "file-text"
+                          },
+                          {
+                            "title": "Edge-Installationsschlüssel",
+                            "path": "de/platform-intro/pages/edge-installation-keys",
+                            "icon": "file-text"
                           }
                         ]
                       },
@@ -1201,6 +1220,11 @@
                             "icon": "play-circle"
                           },
                           {
+                            "title": "Servicepartnern Zugriff auf Ihre Industrial-Edge-Geräte geben",
+                            "path": "de/platform-intro/workflows/edge-installation-keys",
+                            "icon": "play-circle"
+                          },
+                          {
                             "title": "Schichtdefinitionen verwalten",
                             "path": "de/platform-intro/workflows/shift-management",
                             "icon": "play-circle"
@@ -1307,6 +1331,10 @@
                   {
                     "title": "Fragen zu Konto und E-Mail",
                     "path": "de/help-center/faq/account-and-email"
+                  },
+                  {
+                    "title": "Fragen zu Edge-Installationsschlüsseln",
+                    "path": "de/help-center/faq/edge-installation-keys"
                   },
                   {
                     "title": "Fragen zum KI-Assistenten",
