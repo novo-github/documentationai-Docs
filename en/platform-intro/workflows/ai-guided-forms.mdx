@@ -1,0 +1,65 @@
+---
+title: "Fill In a Form with the Assistant"
+description: "Describe what you need, answer missing details and check the real form before saving."
+---
+
+## Goal
+
+Create or change a record together with the assistant, while keeping control of the values and the final save.
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+You need access to the AI assistant and the form you want to use. Admins have assistant access; Users and Machine operators need **AI Chats** page access and **AI access** enabled. Administrative forms remain Admin only. See [supported forms and limits](/en/platform-intro/pages/chat-history#guided-forms).
+</Callout>
+
+### Preconditions
+
+- Use a larger screen, such as a tablet with enough room for the chat and form. On phones, the assistant can open the ordinary form instead.
+- Know which record you want to create or change. Include its name and the details you already know.
+- Each assistant answer uses credits at the selected answer mode’s rate. A whole form is not one charge.
+
+## Steps
+
+<Steps>
+  <Step title="Describe the task in the chat" icon="arrow-right" title-type="p">
+    Ask the assistant, for example “Add a hall called Assembly 4” or “Change the night shift’s break to 45 minutes.” If it asks before opening the form, accept the opening action. If a form is already open, ask the assistant to help with it. Your own typed values stay unless you ask to change them.
+  </Step>
+  <Step title="Answer what is missing" icon="arrow-right" title-type="p">
+    Read the current step’s explanation. Choose offered names or type your answer. For a choice that accepts several items, select the items and finish the selection. The assistant passes steps that need no answer. Choose **Keep** for the recommended settings, or **Change something** and say what to change.
+  </Step>
+  <Step title="Check and correct the real form" icon="arrow-right" title-type="p">
+    Use **Show form** if needed. Check the names, dates and other values in the form and chat card. A sparkle marks what the assistant filled in; a pencil marks your later edits. Change a value directly or ask, for example “Go back and change the break to 30 minutes.” Add any attachments or images yourself.
+  </Step>
+  <Step title="Save when you are ready" icon="arrow-right" title-type="p">
+    Choose **Save for me** on the chat card or save in the form. Both save the values currently shown with your own access. For a machine-settings tab, use **Save this tab**. If **Still missing:** appears, complete the named details first. If **Not saved:** appears, correct the reason and retry.
+  </Step>
+  <Step title="Check the result" icon="arrow-right" title-type="p">
+    The card shows **Saved:** with the form’s name and no further actions. The assistant asks what else it can help with. To change the saved record or continue with another machine-settings tab, ask again in the chat.
+  </Step>
+</Steps>
+
+## Decision Points
+
+- Need more room? Choose **Floating window** or **Docked** on the card, move the window, or use **Minimise chat**. The reduced bar keeps the save action available.
+- Want to finish on your own? **Stop** ends guided filling and leaves the form open. Save in the form when ready.
+- Working at the machine’s PDA page? Follow [create a ticket by voice](/en/platform-intro/workflows/pda-ticket-voice) for its ticket questions.
+
+## Expected Result
+
+Your checked values are saved only after your click. The activity history identifies the save as **Prepared by the AI assistant, saved by you**. The chat returns to its earlier layout.
+
+## Common Problems and Edge Cases
+
+- Save is unavailable: check missing required details and the form’s own errors. An unchanged machine-settings tab may have nothing to save.
+- **Saved, but the rest failed:** The main details were saved, but a later part, such as a ticket comment or an order operation, failed. Inspect the saved record before trying the missing part again.
+- After a reload, the card asks you to open the form: choose **Show form** and check the values again. Unsaved input is not a saved draft.
+- The assistant cannot open a form: check your form and page access. Guided filling does not handle passwords, role changes, AI settings, AVA assignments or deletion.
+- An order edit changes the wrong position: check the work order and operation positions before saving. Edits match by position and do not remove existing work orders or operations.
+
+## Related Pages
+
+- [AI Assistant & Chats](/en/platform-intro/pages/chat-history#guided-forms)
+- [User Profile](/en/platform-intro/pages/user-profile#ai-preferences)
+- [Help on every page (ⓘ)](/en/platform-intro/concepts/field-help)
+- [AI Assistant FAQs](/en/help-center/faq/ai-assistant)

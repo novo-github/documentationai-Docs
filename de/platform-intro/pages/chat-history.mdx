@@ -114,9 +114,54 @@ Eine Websuche kostet zusätzlich 1 Credit; fehlgeschlagene Antworten sind kosten
 
 ## Änderungen und geöffnete Seiten prüfen
 
-Lesen Sie vor einer Änderung **Änderung prüfen**: Erst wenn Sie **Bestätigen** wählen, ändert sich etwas. Formulare werden nur ausgefüllt; Sie prüfen und speichern sie selbst. Unter **Seiten öffnen** ist **Erst fragen** voreingestellt. **Automatisch** lässt den Assistenten aus dem seitlichen oder frei beweglichen Chat Seiten und Formulare selbst öffnen, bestätigt aber keine Änderungen für Sie. Auf der KI-Chat-Seite fragt er immer vor dem Öffnen einer Seite oder eines Formulars, auch bei **Automatisch**. Wählen Sie **&lt;Seite&gt; öffnen und im Chat-Fenster weiterchatten** oder **Hier bleiben**, um auf der Chat-Seite zu bleiben.
+Prüfen Sie einen Änderungsvorschlag unter **Änderung prüfen** und wählen Sie **Bestätigen**, um ihn zu übernehmen. Gemeinsam ausgefüllte Formulare speichern Sie nach der Prüfung mit **Für mich speichern** oder im Formular selbst. Unter **Seiten öffnen** ist **Erst fragen** voreingestellt. **Automatisch** lässt den Assistenten aus dem seitlichen oder frei beweglichen Chat Seiten und Formulare selbst öffnen, bestätigt aber keine Änderungen für Sie. Auf der KI-Chat-Seite fragt er immer vor dem Öffnen einer Seite oder eines Formulars, auch bei **Automatisch**. Wählen Sie **&lt;Seite&gt; öffnen und im Chat-Fenster weiterchatten** oder **Hier bleiben**, um auf der Chat-Seite zu bleiben.
 
-Bitten Sie den Assistenten, ein neues Ticket zu öffnen, kann er Name, Beschreibung, Personen, Maschinen, Aufträge, Tags und Fälligkeitsdatum ausfüllen. Bitten Sie ihn etwa um ein Ticket für Anna zu Auftrag 4711 bis Freitag. Prüfen Sie die ausgefüllten Angaben und wählen Sie selbst **Ticket Erstellen**. Siehe [Ticket-Seitenleiste](/de/platform-intro/pages/kanban#ticket-panel).
+Bitten Sie den Assistenten, ein neues Ticket zu öffnen, kann er Name, Beschreibung, Personen, Maschinen, Aufträge, Tags und Fälligkeitsdatum ausfüllen. Bitten Sie ihn etwa um ein Ticket für Anna zu Auftrag 4711 bis Freitag. Prüfen Sie die ausgefüllten Angaben und wählen Sie **Für mich speichern** auf der Formularkarte oder **Ticket Erstellen** im Formular. Siehe [Ticket-Seitenleiste](/de/platform-intro/pages/kanban#ticket-panel).
+
+<a id="guided-forms" />
+
+## Ein Formular gemeinsam ausfüllen
+
+Beginnen Sie mit einer Bitte im Assistenten, zum Beispiel „Legen Sie eine Halle Montage 4 an“ oder „Ändern Sie die Pause der Nachtschicht auf 45 Minuten“. Das gemeinsame Ausfüllen startet aus Ihrer Chatnachricht. Ist das Formular bereits offen, kann der Assistent damit weiterarbeiten. Ihre eigenen Eingaben bleiben geschützt, solange Sie keine Änderung daran verlangen.
+
+Das echte Formular bleibt neben dem Chat offen. Der Assistent trägt bekannte Angaben ein, erklärt den aktuellen Schritt und fragt nach fehlenden Pflichtangaben. Schritte ohne Rückfragen überspringt er. Empfohlene Einstellungen erscheinen gemeinsam: Wählen Sie **Behalten** oder **Etwas ändern**. Wählen Sie angebotene Namen oder schreiben Sie Ihre Antwort. Bei einer Mehrfachauswahl wählen Sie die Einträge und schließen die Auswahl ab.
+
+Ein Funkel-Symbol neben einem Feld oder Bereich bedeutet, dass der Assistent es ausgefüllt hat. Ein Stift bedeutet, dass Sie die Angabe danach geändert haben. Sie können direkt im Formular arbeiten oder den Assistenten bitten, zu einem früheren Schritt zurückzukehren.
+
+### Formulare zum gemeinsamen Ausfüllen
+
+Ihr Zugriff auf das jeweilige Formular gilt weiterhin. Der Assistent kann Ihnen keine zusätzlichen Rechte geben.
+
+| Aufgabe | Umfang und Grenzen |
+| --- | --- |
+| Tickets | Ein Ticket anlegen oder Beschreibung, Status, Personen, Maschinen, Tags und Fälligkeitsdatum eines vorhandenen Tickets ändern; einen Kommentar ergänzen. Nur die erstellende Person kann den Namen ändern. |
+| Feedback | Art, Titel, Beschreibung und Bereich einer Meldung vorbereiten. Anhänge fügen Sie selbst hinzu. |
+| Aufträge | Auftragsangaben, Arbeitsaufträge und Arbeitsgänge anlegen oder bearbeiten. Beim Bearbeiten erfolgt die Zuordnung anhand der Position; kein Arbeitsauftrag oder Arbeitsgang wird entfernt. Kunde und Tags werden nicht ausgefüllt. |
+| Verwaltung — nur Admin | Hallen, Schichten, Schichtgruppen, Stillstandsgründe, Tags, Konten für Maschinenbediener, Produkte, Energiepreise und Prioritätsstufen anlegen oder bearbeiten. Die Art eines Tags bleibt fest. Produktbilder fügen Sie selbst hinzu. |
+| Regeln — nur Admin | Automator-Regeln einschließlich Bedingungen, Empfängern und Eskalation oder klassische Alarmregeln anlegen oder bearbeiten. SMS-Empfänger und Zustimmung wählen Sie selbst. Grenzwerte für einzelne Sensormerkmale in klassischen Alarmregeln werden nicht ausgefüllt. |
+| Maschinen und BDE-Zugriffsvorlagen — nur Admin | Eine Maschine oder einen Arbeitsplatz anlegen; Grundinformationen, Zielwerte, Zeitbereiche, Regeln für Stillstandsgründe, BDE-Hilfe und Warnungen, verfügbare Stillstandsgründe, Energiemessung und Maschinenmerkmale bearbeiten, soweit verfügbar. BDE-Zugriffsvorlagen anlegen oder bearbeiten. Sensoreinstellungen stehen für Arbeitsplätze nicht zur Verfügung. |
+
+Bei Konten für Maschinenbediener übernimmt der Assistent keine Passwörter, Verifizierungs-E-Mails oder Rollenänderungen. Eine E-Mail-Adresse kann er beim Anlegen ausfüllen, später aber nicht ändern. Bei Prioritätsstufen füllt er Name und Nummer aus; die vorgeschlagene Farbe bleibt erhalten. Voreinstellungen und die Verwendung der Prioritäten ändern Sie selbst. AVA-Zuweisungen, Kontosicherheit, KI-Einstellungen und Löschen gehören nicht zum gemeinsamen Ausfüllen.
+
+### Prüfen und speichern
+
+Die Chatkarte zeigt das Formular, die Schritte und die zu prüfenden Werte. **Formular zeigen** bringt das Formular in den sichtbaren Bereich. Mit **Für mich speichern** speichern Sie genau die angezeigten Angaben mit Ihren eigenen Rechten. Sie können auch im Formular speichern. Der Assistent kann keine dieser Aktionen für Sie auslösen. Unternehmensschalter für Änderungen durch KI verhindern Ihren eigenen Klick auf **Für mich speichern** nicht.
+
+**Es fehlt noch:** nennt fehlende Pflichtangaben. Schlägt das Speichern fehl, nennt **Nicht gespeichert:** den Grund. Korrigieren Sie das Problem und versuchen Sie es erneut. Bei Maschineneinstellungen speichert **Diesen Tab speichern** nur den aktuellen Tab. In einem unveränderten Tab gibt es möglicherweise nichts zu speichern. Jeder Tab endet separat; bitten Sie im Chat darum, mit einem weiteren Tab fortzufahren.
+
+Nach dem Speichern zeigt die Karte **Gespeichert:** mit dem Formularnamen und ohne weitere Aktionen. Danach fragt der Assistent, wobei er noch helfen kann. Bitten Sie für eine spätere Änderung erneut im Chat darum. In der Aktivitätsübersicht erkennen Sie unterstützte Speichervorgänge an **Vom KI-Assistenten vorbereitet, von dir gespeichert**.
+
+Bei Aufträgen oder einem Ticket mit Kommentar bedeutet **Gespeichert, aber der Rest ist fehlgeschlagen:**, dass die Hauptangaben gespeichert wurden, ein späterer Teil jedoch fehlgeschlagen ist. Prüfen Sie vor einem erneuten Versuch, welcher Teil noch fehlt.
+
+### Anordnen, beenden oder fortsetzen
+
+Beim gemeinsamen Ausfüllen ist **Schwebendes Fenster** voreingestellt. Verschieben Sie es vom Formular weg, wählen Sie **Angedockt** auf der Karte oder verkleinern Sie es mit **Chat minimieren** zu einer Leiste mit Formular, Schritt und Speicheraktion. Die Seite behält ihre Breite. Bei Tickets steht der Chat links neben der Seitenleiste. Ihr [Benutzerprofil](/de/platform-intro/pages/user-profile#ai-preferences) merkt sich die Anordnung. Wenn Sie das gemeinsame Ausfüllen abschließen oder beenden, kehrt der Chat zu seiner vorherigen Anordnung zurück.
+
+**Beenden** beendet das gemeinsame Ausfüllen und lässt das Formular mit den aktuellen Werten offen. Es speichert nichts. Auch das Schließen des Formulars beendet das gemeinsame Ausfüllen. Nach dem Neuladen einer Unterhaltung können Sie das Formular über **Formular zeigen** zum Fortsetzen öffnen. Ungespeicherte Eingaben sind kein gespeicherter Entwurf. Prüfen Sie die Werte erneut.
+
+Gemeinsames Ausfüllen funktioniert auf größeren Bildschirmen, mit einem Formular zurzeit. Auf dem Smartphone kann der Assistent stattdessen das gewöhnliche Formular öffnen. Die BDE-Seite bietet [Ticketfragen](/de/platform-intro/workflows/pda-ticket-voice) statt gemeinsamem Ausfüllen anderer Formulare. Jede Assistentenantwort nutzt Credits zum Preis des gewählten Antwortmodus. Ein ganzes Formular ist keine einzelne Abrechnung. Erklärungen über **KI fragen** bleiben kostenlos.
+
+Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
 
 ## Das Chatfenster anordnen
 
@@ -156,7 +201,7 @@ Melden Sie sich mit Ihrem eigenen Watchmen-Konto an. Die Freigabeseite nennt die
 
 Nennen Sie genaue Bezeichnung und Kontext. Beispielsweise kann „Was bedeutet PRO im Hallenplan?“ aus dem [Glossar](/de/platform-intro/concepts/glossary) beantwortet werden. „Vergleichen Sie die Leerlaufzeit von Maschine A in dieser Schicht“ benötigt die entsprechende Freigabe der Unternehmensdaten.
 
-Passt ein Name zu mehreren Maschinen oder Aufträgen oder zu keinem, fragt der Assistent nach und bietet echte Namen zur Auswahl an oder beantwortet alle Treffer, wenn das kurz möglich ist. Einen klaren Wunsch wie „Erstellen Sie ein Ticket für Maschine A“ bereitet er sofort vor, sodass Sie nur noch **Bestätigen** wählen müssen.
+Passt ein Name zu mehreren Maschinen oder Aufträgen oder zu keinem, fragt der Assistent nach und bietet echte Namen zur Auswahl an oder beantwortet alle Treffer, wenn das kurz möglich ist. Bei einem klaren Wunsch wie „Erstellen Sie ein Ticket für Maschine A“ prüfen Sie die vorbereiteten Angaben und nutzen die angezeigte Speicher- oder Bestätigungsaktion.
 
 Nennen Sie bei Kennzahlenfragen Maschine, Datumsbereich, Schichtmodus und Mengenquelle. [Berechnungen](/de/platform-intro/concepts/calculations) erklärt bestätigte Definitionen und Grenzen. Durchsuchen Sie gespeicherte Gesprächstitel, vergeben Sie aussagekräftige Namen und markieren Sie nützliche Gespräche für später.
 

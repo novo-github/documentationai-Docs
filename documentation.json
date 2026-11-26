@@ -483,6 +483,11 @@
                             "icon": "play-circle"
                           },
                           {
+                            "title": "Fill In a Form with the Assistant",
+                            "path": "en/platform-intro/workflows/ai-guided-forms",
+                            "icon": "play-circle"
+                          },
+                          {
                             "title": "Ask the AI Assistant About a File",
                             "path": "en/platform-intro/workflows/chat-attachments",
                             "icon": "play-circle"
@@ -1142,6 +1147,11 @@
                           {
                             "title": "Wissen auf der BDE-Seite speichern und nutzen",
                             "path": "de/platform-intro/workflows/pda-knowledge",
+                            "icon": "play-circle"
+                          },
+                          {
+                            "title": "Ein Formular mit dem Assistenten ausfüllen",
+                            "path": "de/platform-intro/workflows/ai-guided-forms",
                             "icon": "play-circle"
                           },
                           {

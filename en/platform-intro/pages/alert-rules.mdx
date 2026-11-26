@@ -32,6 +32,8 @@ With **Leave planned stops out of OEE** on, idle and off time with a planned-sto
 - Filter by machine context.
 - Review alert history and resolve or reopen alert records.
 
+Admins can ask the assistant to create or edit a classic alert rule from a description. It can fill in machines, the supported comparison and threshold, days and email recipients. Select SMS recipients and consent yourself; thresholds for individual sensor features are not filled in. Check the form and choose **Save for me**. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
+
 ## Conditions, Channels, and Costs
 
 Classic Alert Rules support **OEE**, **Performance**, and **Availability** thresholds as percentages, with only less-than or greater-than comparisons. Time and shift checks include **Total Off Duration (Shift)**, **Total Idle Duration (Shift)**, **Continuous Off Duration**, **Continuous Idle Duration**, **Sensor Disconnected**, and **Shift Not Started**. Minute thresholds use greater-than comparisons. Minute values must be at least 1 minute. **Sensor Disconnected** alerts after the entered minutes without a sensor signal. An older rule saved with 0 minutes uses 30 minutes. **Shift Not Started** alerts when production has not started within the entered minutes after the scheduled shift start, on the selected days, in the company’s local time. This applies to scheduled shifts only. Read the selected condition and any active-shift limitation in the editor.

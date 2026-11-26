@@ -114,9 +114,54 @@ A web search adds 1 credit; failed answers are free. **Web search** is off until
 
 ## Review Changes and Opened Pages
 
-Before a change, read **Review this change**: nothing changes until you press **Confirm**. Forms are only filled in for you to check and save. Under **Opening pages**, **Ask first** is the default; **Automatic** lets the assistant open pages and forms by itself from the side panel or floating chat, but does not confirm changes for you. On the AI chat page, it always asks before opening a page or form, even with **Automatic**. Choose **Open &lt;page&gt; and keep chatting in a floating window** or **Stay here** to remain on the chat page.
+For a proposed change, read **Review this change** and press **Confirm** to apply it. Guided forms use **Save for me** or the form’s own save action after you check the values. Under **Opening pages**, **Ask first** is the default; **Automatic** lets the assistant open pages and forms by itself from the side panel or floating chat, but does not confirm changes for you. On the AI chat page, it always asks before opening a page or form, even with **Automatic**. Choose **Open &lt;page&gt; and keep chatting in a floating window** or **Stay here** to remain on the chat page.
 
-When you ask the assistant to open a new ticket, it can fill in the name, description, people, machines, orders, tags and due date. For example, ask it to open a ticket for Anna about order 4711 due Friday. Check the filled-in details and press **Create Ticket** yourself. See [the ticket panel](/en/platform-intro/pages/kanban#ticket-panel).
+When you ask the assistant to open a new ticket, it can fill in the name, description, people, machines, orders, tags and due date. For example, ask it to open a ticket for Anna about order 4711 due Friday. Check the filled-in details and choose **Save for me** on the guided card or **Create Ticket** in the form. See [the ticket panel](/en/platform-intro/pages/kanban#ticket-panel).
+
+<a id="guided-forms" />
+
+## Fill In a Form Together
+
+Start by asking in the assistant, for example “Add a hall called Assembly 4” or “Change the night shift’s break to 45 minutes.” Guided filling starts from your chat request. If the form is already open, the assistant can continue with it. Values you typed stay protected unless you ask to change them.
+
+The real form stays open beside the chat. The assistant fills in known details, explains the current step and asks for missing required details. It passes steps that need no answers. Recommended settings appear together: choose **Keep** or **Change something**. Select offered names or type your answer. For a choice that accepts several answers, select the items and finish the selection.
+
+A sparkle beside a field or section means the assistant filled it in. A pencil means you changed it afterwards. You can edit the form directly or ask the assistant to return to an earlier step.
+
+### Forms You Can Fill In Together
+
+Your access to each form still applies. The assistant cannot give you extra access.
+
+| Task | Coverage and limits |
+| --- | --- |
+| Tickets | Create a ticket, or change an existing ticket’s description, status, people, machines, tags and due date; add a comment. Only the creator can change its name. |
+| Feedback | Prepare a report’s type, title, description and area. Add attachments yourself. |
+| Orders | Create or edit the order details, work orders and operations. On edits, work orders and operations are matched by their position; none is removed. Customer and tags are not filled in. |
+| Admin records — Admin only | Create or edit halls, shifts, shift groups, downtime reasons, tags, Machine operator accounts, products, energy prices and priority levels. A tag’s kind stays fixed. Add product images yourself. |
+| Rules — Admin only | Create or edit Automator rules, including conditions, recipients and escalation, or classic alert rules. Select SMS recipients and consent yourself. Thresholds for individual sensor features in classic alert rules are not filled in. |
+| Machines and PDA access templates — Admin only | Create a machine or work center; edit basic information, ratings, time ranges, downtime reason rules, PDA assistance and warnings, available downtime reasons, energy monitoring and machine features where applicable. Create or edit PDA access templates. Sensor settings are unavailable for work centers. |
+
+For Machine operator accounts, the assistant does not handle passwords, verification emails or role changes. It can fill in an email address when creating an account, but cannot change it later. For priority levels, it fills in the name and number; the suggested colour stays. Presets and priority usage settings remain yours to change. Guided filling does not handle AVA assignments, account security, AI settings or deletion.
+
+### Review and Save
+
+The chat card shows the form, steps and values to check. **Show form** brings the form into view. Choose **Save for me** to save exactly what is currently shown, using your own access. You can also save in the form. The assistant cannot press either control for you. Company switches for changes made by AI do not block your own **Save for me** click.
+
+**Still missing:** names required details. If saving fails, **Not saved:** gives the reason; correct the problem and try again. For machine settings, **Save this tab** saves only the current tab. An unchanged tab may have nothing to save. Each tab finishes separately; ask in the chat to continue with another tab.
+
+After saving, the card shows **Saved:** with the form’s name and no further actions. The assistant then asks what else it can help with. Ask for a later change as a new chat request. Assisted saves appear in activity history as **Prepared by the AI assistant, saved by you**.
+
+For orders or a ticket with a comment, **Saved, but the rest failed:** means the main details were saved but a later part failed. Check what was saved before trying the missing part again.
+
+### Arrange, Stop or Resume
+
+**Floating window** is the default during guided filling. Move it away from the form, choose **Docked** on the card, or use **Minimise chat** to reduce it to a bar with the form, step and save action. The page keeps its width. Beside a ticket, the chat sits to its left. Your layout choice is remembered in your [profile](/en/platform-intro/pages/user-profile#ai-preferences). When you finish or stop guided filling, the chat returns to its earlier layout.
+
+**Stop** ends guided filling and leaves the form open with its current values. It does not save. Closing the form also ends guided filling. After reloading a conversation, **Show form** lets you open the form to continue; unsaved input is not a saved draft. Check the values again.
+
+Guided filling works on larger screens, one form at a time. On phones, the assistant can open the ordinary form instead. The PDA page offers [ticket questions](/en/platform-intro/workflows/pda-ticket-voice), rather than guided filling for other forms. Each assistant answer uses credits at the selected answer mode’s rate; a whole form is not one charge. **Ask AI** field explanations remain free.
+
+Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
 
 ## Arrange the Chat Window
 
@@ -156,7 +201,7 @@ Sign in with your own Watchmen account. The approval page names the app and list
 
 Include the exact label and context. For example, “What does PRO mean on the Hall Plan?” can be answered from the [glossary](/en/platform-intro/concepts/glossary). “Compare Machine A's idle time for this shift” needs the relevant company data access.
 
-If a name matches several machines or orders, or none, the assistant asks you to choose from real names, or answers for all matches when that is short. A clear request such as “Create a ticket for Machine A” is prepared right away so you only need to press **Confirm**.
+If a name matches several machines or orders, or none, the assistant asks you to choose from real names, or answers for all matches when that is short. For a clear request such as “Create a ticket for Machine A”, check the prepared details and use the save or confirmation action shown.
 
 For metric questions, include machine, date range, shift mode, and quantity source. Consult [calculations](/en/platform-intro/concepts/calculations) for confirmed definitions and limits. Search stored conversation titles, rename useful conversations descriptively, and star them for later retrieval.
 

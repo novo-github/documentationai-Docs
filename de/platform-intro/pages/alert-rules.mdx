@@ -32,6 +32,8 @@ Ist **Geplante Stillstände nicht in die OEE einrechnen** eingeschaltet, entfäl
 - Nach Maschinenkontext filtern.
 - Alarmhistorie prüfen und Alarmdatensätze lösen oder erneut öffnen.
 
+Admins können den Assistenten bitten, eine klassische Alarmregel anhand einer Beschreibung anzulegen oder zu bearbeiten. Er kann Maschinen, einen unterstützten Vergleich mit Grenzwert, Tage und E-Mail-Empfänger ausfüllen. SMS-Empfänger und Zustimmung wählen Sie selbst. Grenzwerte für einzelne Sensormerkmale werden nicht ausgefüllt. Prüfen Sie das Formular und wählen Sie **Für mich speichern**. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
+
 ## Bedingungen, Kanäle und Kosten
 
 Klassische Alarmregeln verwenden **OEE**, **Leistung** und **Verfügbarkeit** als Prozentgrenzen mit ausschließlich Kleiner-als- oder Größer-als-Vergleichen. Zeit- und Schichtprüfungen umfassen **Abgeschaltet gesamt (Schicht)**, **Leerlauf gesamt (Schicht)**, **Abgeschaltet am Stück**, **Leerlauf am Stück** (bisher **Stillstand am Stück**), **Sensor getrennt** und **Schicht nicht gestartet**. Minutengrenzen verwenden Größer-als-Vergleiche. Minutenwerte müssen mindestens 1 Minute betragen. **Sensor getrennt** alarmiert nach den eingegebenen Minuten ohne Sensorsignal. Eine ältere Regel mit gespeicherten 0 Minuten verwendet 30 Minuten. **Schicht nicht gestartet** alarmiert, wenn die Produktion nicht innerhalb der eingegebenen Minuten nach dem geplanten Schichtbeginn begonnen hat. Dabei gelten die ausgewählten Tage und die Ortszeit des Unternehmens. Dies gilt nur für geplante Schichten. Lesen Sie die jeweilige Bedingung und Einschränkungen bei aktiven Schichten im Editor.
