@@ -498,6 +498,11 @@
                             "icon": "play-circle"
                           },
                           {
+                            "title": "Connect an AI App",
+                            "path": "en/platform-intro/workflows/connect-ai-app",
+                            "icon": "play-circle"
+                          },
+                          {
                             "title": "Learn with Interactive Guides",
                             "path": "en/platform-intro/workflows/interactive-guides",
                             "icon": "play-circle"
@@ -1176,6 +1181,11 @@
                           {
                             "title": "Den KI-Assistenten zu einer Datei fragen",
                             "path": "de/platform-intro/workflows/chat-attachments",
+                            "icon": "play-circle"
+                          },
+                          {
+                            "title": "Eine KI-App verbinden",
+                            "path": "de/platform-intro/workflows/connect-ai-app",
                             "icon": "play-circle"
                           },
                           {

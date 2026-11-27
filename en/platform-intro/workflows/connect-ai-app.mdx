@@ -1,0 +1,133 @@
+---
+title: "Connect an AI App"
+description: "Connect Claude, ChatGPT or another AI app to your Watchmen account and choose whether it may make changes."
+---
+
+<a id="goal" />
+
+## Goal
+
+Ask an outside AI app about your Watchmen data. For example, a production manager asks: “Which machines stood still longest yesterday and why?” The app can answer from downtime durations and reasons.
+
+A connector is a link you paste into the AI app so it can ask Watchmen for data on your behalf. These apps are separate from the Watchmen assistant in the app. That assistant remains on for the company; each person's **AI access** still applies.
+
+<a id="before-you-begin" />
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+You need your own Watchmen account, **AI access**, and an Admin to switch on **AI apps**. Admins always have AI access. The app sees only what your role, page access and machine access allow.
+</Callout>
+
+<a id="preconditions" />
+
+### Preconditions
+
+- An Admin opens **Admin Panel → A.I. → AI assistant → Settings**. Under **Who can use it**, they set **AI apps** to **On** and choose **Save**.
+- Your **AI access** must be on. The link beside **Watchmen assistant (in the app)** opens **People**, where an Admin can check it. The link shows how many people are without AI access, or **People** if none are.
+- For company data, an Admin enables the relevant area under **What the AI may use**: **Machines & production**, **Planning (orders and queues)**, **Tickets** or **Company knowledge base**. You also need the matching page: Machines, Orders or Assignment Planner, Tickets, or Knowledge Base. **Customize** controls individual items. The **Watchmen guide** is always available.
+
+<a id="steps" />
+
+## Steps
+
+<Steps>
+  <Step title="Copy your connector link" icon="arrow-right" title-type="p">
+    Open your profile → **Connected apps → How to connect**. If you already have a connection, expand **How to connect another app**. Beside **Connector URL**, choose **Copy**; **Copied** confirms it. Admins can also copy it under **AI apps** in the **AI assistant** card when apps are on.
+  </Step>
+  <Step title="Add Watchmen in your AI app" icon="arrow-right" title-type="p">
+    Follow the matching instructions below for **Claude**, **ChatGPT** or **Other apps**. Use the link you just copied.
+  </Step>
+  <Step title="Check the Watchmen approval page" icon="arrow-right" title-type="p">
+    Sign in with your own Watchmen account if asked. The page names the app and shows its verified web address or **Not verified**, and where you will return. Check your name, e-mail and company under **Account**. Review **It will be able to read:** and use the information icons for details. Only company-enabled areas you can open appear.
+
+    If **It can also make these changes (it asks you each time):** appears, review the list. **Allow changes** is ticked by default. Untick it to connect for reading only. Choose **Allow** to return to the app, or **Cancel** to stop.
+  </Step>
+  <Step title="Ask your first question" icon="arrow-right" title-type="p">
+    In a chat, select Watchmen from the app's tools menu; in Claude, switch it on there. Ask a question with a machine and period, for example “Which machine had the lowest OEE last week?” Review each proposed change before approving it.
+  </Step>
+</Steps>
+
+<a id="claude" />
+
+### Claude
+
+1. Open **Settings → Connectors → Add custom connector**. On Team or Enterprise plans, an owner adds it once under **Organization settings → Connectors**; everyone then clicks **Connect**.
+2. Name it “Watchmen” and paste the connector link.
+3. Click **Connect**, then follow the Watchmen approval step above.
+
+<a id="chatgpt" />
+
+### ChatGPT
+
+1. In ChatGPT on the web, open **Settings → Apps → Advanced settings** and turn on **Developer mode**. This needs Plus, Pro, Business, Enterprise or Edu. In a business workspace, your admin may need to allow it.
+2. Return to **Apps** and choose **Create**. Name it “Watchmen”, paste the connector link and choose **OAuth** for authentication.
+3. Follow the Watchmen approval step above. ChatGPT sometimes renames these menus: look for **Developer mode** and **Create**.
+
+<a id="other-apps" />
+
+### Other Apps
+
+In the same **How to connect** box, the **Other apps** tab describes adding a remote (HTTP) **MCP server** with sign-in (**OAuth**). Paste the connector link there. On first use, sign in to Watchmen and follow the approval step above. Not every app works; Claude and ChatGPT have their own steps.
+
+<a id="decision-points" />
+
+## Decision Points
+
+<a id="read" />
+
+### What can I ask about?
+
+Availability depends on the company's enabled areas and your access:
+
+- Machines and production: status, OEE, quantities, energy, downtime reasons, shifts, shift plans and assigned Machine operators. You can request an Excel report for chosen machines over up to 366 days and get its download link when ready.
+- Planning and tickets: find orders and their operations, quantities, machines and parts lists; see machine queues; find tickets and read comments.
+- Documents and people: search company documents and read sections, search the Watchmen guide, check your own account and find colleagues. Only Admins see colleagues' e-mail addresses. Admins can also ask about halls and how far machines are set up (which setup steps are done or missing).
+
+<a id="changes" />
+
+### May the app change anything?
+
+Only if your company enables the action, its area is on, your role and page access allow it, and **Changes allowed** is on for this connection. The app asks before each change. Admins choose **Read & act** for the area and use **Customize → Actions** to select allowed actions, then save their settings.
+
+- Tickets: create tickets, add comments in your name and change status.
+- Shop floor: plan or remove shifts and assign Machine operators, up to 50 shift-plan rows at once. This needs Shift Planner page access. Set or remove downtime reasons for up to 20 stops on a machine; the reason must be allowed for that machine.
+- Admins only, under **Company settings**: create or edit shifts, create downtime reasons and invite people as User or Machine operator.
+
+The app cannot change API keys, roles, page or machine access, AI settings, passwords, e-mail addresses or sign-in settings, or delete people, machines, orders or company data.
+
+<a id="manage-access" />
+
+### Change or end access later
+
+Open your profile → **Connected apps**. Check **Connected since** and **Last used**, and change **Changes allowed** for your connection. Only you can turn changes on for it. Use the disconnect icon and confirm **Disconnect** to remove access immediately. To use the app again, connect again.
+
+Admins can open everyone's connections through the count beside **AI apps**. They can turn changes off for someone else's connection or disconnect it, but cannot turn changes on for that person. Switching **AI apps** to **Off** stops all connected apps from working at once.
+
+<a id="expected-result" />
+
+## Expected Result
+
+Your app is listed in **Connected apps** and can answer using the information shared with you. Reading data does not change it. If no company data is shared, the app can still connect and use only the Watchmen guide.
+
+<a id="common-problems" />
+
+## Common Problems and Edge Cases
+
+- **Connected apps** is missing: it is hidden without AI access, or when apps are off and you have no connections. Ask your Admin to check both settings.
+- **Your company has not allowed AI apps yet. An administrator can turn this on in the Admin Panel under "AI assistant".** Ask your Admin to enable apps. Admins can use **Open settings**. Only **Cancel** is available to leave.
+- **Your administrator has turned off the AI assistant for your account, so you cannot connect AI apps.** Ask your Admin for AI access; cancel for now.
+- **Connecting AI apps isn't set up on this server yet.** There is no connector link to copy. Tell Watchmen support through [**Help & Support**](/en/platform-intro/workflows/help-support).
+- **This request has expired. Please start connecting again from the app.** Start the connection again in your AI app.
+- **Something went wrong. Please try again.** Retry the connection.
+- **Your company has not shared any data with AI apps yet. The app can still connect, but will only find the Watchmen guide.** Ask your Admin to enable the needed data area.
+- Few tools or missing data: ask your Admin to check the area, individual items, your page and machine access, and the allowed actions. Check **Changes allowed** for missing change options. After an Admin changes settings, start a new chat in the AI app.
+
+<a id="related-pages" />
+
+## Related Pages
+
+- [User Profile: Connected apps](/en/platform-intro/pages/user-profile#connected-apps)
+- [AI assistant settings](/en/platform-intro/pages/admin-panel#ai-settings)
+- [AI Assistant & Chats](/en/platform-intro/pages/chat-history#connected-apps)
+- [AI Assistant FAQs](/en/help-center/faq/ai-assistant#connect)

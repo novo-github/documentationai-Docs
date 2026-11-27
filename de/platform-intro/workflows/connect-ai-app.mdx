@@ -1,0 +1,133 @@
+---
+title: "Eine KI-App verbinden"
+description: "Verbinde Claude, ChatGPT oder eine andere KI-App mit deinem Watchmen-Konto und entscheide, ob sie Änderungen vornehmen darf."
+---
+
+<a id="goal" />
+
+## Ziel
+
+Frage eine externe KI-App zu deinen Watchmen-Daten. Zum Beispiel fragt eine Produktionsleitung: „Welche Maschinen standen gestern am längsten still und warum?“ Die App kann anhand von Stillstandsdauer und Stillstandsgründen antworten.
+
+Ein Connector ist ein Link, den du in die KI-App einfügst. Damit kann sie in deinem Namen Daten bei Watchmen abfragen. Diese Apps sind vom Watchmen-Assistenten in der App getrennt. Dieser bleibt für das Unternehmen eingeschaltet; der **KI-Zugang** jeder Person gilt weiterhin.
+
+<a id="before-you-begin" />
+
+## Bevor du beginnst
+
+<Callout kind="info" title="Ablaufzugriff">
+Du brauchst dein eigenes Watchmen-Konto, **KI-Zugang** und einen Admin, der **KI-Apps** einschaltet. Admins haben immer KI-Zugang. Die App sieht nur, was deine Rolle sowie dein Seiten- und Maschinenzugriff erlauben.
+</Callout>
+
+<a id="preconditions" />
+
+### Voraussetzungen
+
+- Ein Admin öffnet **Admin-Panel → K.I. → KI-Assistent → Einstellungen**. Unter **Wer ihn nutzen kann** setzt er **KI-Apps** auf **An** und wählt **Speichern**.
+- Dein **KI-Zugang** muss eingeschaltet sein. Der Link neben **Watchmen-Assistent (in der App)** öffnet **Personen**. Dort kann ein Admin ihn prüfen. Der Link zeigt die Anzahl der Personen ohne KI-Zugang oder **Personen**, wenn niemand betroffen ist.
+- Für Firmendaten gibt ein Admin den passenden Bereich unter **Was die KI nutzen darf** frei: **Maschinen & Produktion**, **Planung (Aufträge und Warteschlangen)**, **Tickets** oder **Firmen-Wissensdatenbank**. Du brauchst außerdem Zugriff auf die passende Seite: Maschinen, Aufträge oder Zuweisungsplaner, Tickets oder Wissensdatenbank. **Anpassen** steuert einzelne Einträge. Die **Watchmen-Anleitung** ist immer verfügbar.
+
+<a id="steps" />
+
+## Schritte
+
+<Steps>
+  <Step title="Den Verbindungslink kopieren" icon="arrow-right" title-type="p">
+    Öffne dein Profil → **Verbundene Apps → So verbindest du eine App**. Besteht schon eine Verbindung, klappe **So verbindest du eine weitere App** auf. Wähle neben **Connector-URL** die Schaltfläche **Kopieren**. **Kopiert** bestätigt es. Admins finden denselben Link auch unter **KI-Apps** in der Karte **KI-Assistent**, wenn Apps eingeschaltet sind.
+  </Step>
+  <Step title="Watchmen in deiner KI-App hinzufügen" icon="arrow-right" title-type="p">
+    Folge unten der passenden Anleitung für **Claude**, **ChatGPT** oder **Andere Apps**. Verwende den gerade kopierten Link.
+  </Step>
+  <Step title="Die Freigabe in Watchmen prüfen" icon="arrow-right" title-type="p">
+    Melde dich bei Bedarf mit deinem eigenen Watchmen-Konto an. Die Seite nennt die App und zeigt ihre verifizierte Webadresse oder **Nicht verifiziert** sowie das Ziel der Rückkehr. Prüfe unter **Konto** deinen Namen, deine E-Mail-Adresse und deine Firma. Lies **Die App kann Folgendes lesen:** und nutze die Informationssymbole für Details. Es erscheinen nur freigegebene Bereiche, die du öffnen darfst.
+
+    Erscheint **Die App kann außerdem Folgendes ändern (sie fragt jedes Mal):**, prüfe die Liste. **Änderungen erlauben** ist voreingestellt angehakt. Entferne den Haken, wenn die Verbindung nur lesen soll. Mit **Erlauben** kehrst du zur App zurück. **Abbrechen** beendet den Vorgang.
+  </Step>
+  <Step title="Die erste Frage stellen" icon="arrow-right" title-type="p">
+    Wähle Watchmen in einem Chat im Werkzeug-Menü der App aus. In Claude schaltest du es dort ein. Nenne bei deiner Frage Maschine und Zeitraum, zum Beispiel: „Welche Maschine hatte letzte Woche die niedrigste OEE?“ Prüfe jede vorgeschlagene Änderung, bevor du sie bestätigst.
+  </Step>
+</Steps>
+
+<a id="claude" />
+
+### Claude
+
+1. Öffne **Einstellungen → Konnektoren → Benutzerdefinierten Konnektor hinzufügen**. Bei Team- oder Enterprise-Tarifen fügt ein Inhaber ihn einmal unter **Organisationseinstellungen → Konnektoren** hinzu. Danach klicken alle auf **Verbinden**.
+2. Nenne ihn „Watchmen“ und füge den Verbindungslink ein.
+3. Klicke auf **Verbinden** und folge dem Freigabeschritt oben.
+
+<a id="chatgpt" />
+
+### ChatGPT
+
+1. Öffne ChatGPT im Browser und gehe zu **Einstellungen → Apps → Erweiterte Einstellungen**. Schalte den **Entwicklermodus** ein. Das benötigt Plus, Pro, Business, Enterprise oder Edu. In einem Business-Arbeitsbereich muss dein Administrator ihn eventuell erst erlauben.
+2. Gehe zurück zu **Apps** und wähle **Erstellen**. Nenne die Verbindung „Watchmen“, füge den Verbindungslink ein und wähle **OAuth** zur Anmeldung.
+3. Folge dem Freigabeschritt oben. ChatGPT benennt diese Menüs gelegentlich um. Achte auf **Entwicklermodus** und **Erstellen**.
+
+<a id="other-apps" />
+
+### Andere Apps
+
+Im selben Kasten **So verbindest du eine App** beschreibt der Reiter **Andere Apps**, wie du einen **Remote-MCP-Server (HTTP)** mit Anmeldung (**OAuth**) hinzufügst. Füge dort den Verbindungslink ein. Melde dich bei der ersten Nutzung bei Watchmen an und folge dem Freigabeschritt oben. Nicht jede App funktioniert. Für Claude und ChatGPT gibt es eigene Schritte.
+
+<a id="decision-points" />
+
+## Entscheidungspunkte
+
+<a id="read" />
+
+### Wonach kann ich fragen?
+
+Das hängt von den freigegebenen Bereichen und deinem Zugriff ab:
+
+- Maschinen und Produktion: Status, OEE, Mengen, Energie, Stillstandsgründe, Schichten, Schichtpläne und zugeteilte Maschinenbediener. Du kannst einen Excel-Bericht für ausgewählte Maschinen über höchstens 366 Tage anfordern. Sobald er fertig ist, erhältst du einen Downloadlink.
+- Planung und Tickets: Aufträge mit Arbeitsgängen, Mengen, Maschinen und Stücklisten finden, Maschinenwarteschlangen einsehen sowie Tickets suchen und Kommentare lesen.
+- Dokumente und Personen: Firmendokumente durchsuchen und Abschnitte lesen, die Watchmen-Anleitung durchsuchen, dein eigenes Konto prüfen und Kollegen finden. Nur Admins sehen die E-Mail-Adressen von Kollegen. Admins können auch nach Hallen fragen und danach, wie weit Maschinen eingerichtet sind (welche Einrichtungsschritte erledigt sind oder fehlen).
+
+<a id="changes" />
+
+### Darf die App etwas ändern?
+
+Nur wenn deine Firma die Aktion einschaltet, der Bereich freigegeben ist, deine Rolle und dein Seitenzugriff es erlauben und **Änderungen erlaubt** für diese Verbindung an ist. Die App fragt vor jeder Änderung. Admins wählen für den Bereich **Lesen & handeln** und legen unter **Anpassen → Aktionen** die erlaubten Aktionen fest. Danach speichern sie ihre Einstellungen.
+
+- Tickets: Tickets erstellen, in deinem Namen kommentieren und den Status ändern.
+- Fertigung: Schichten planen oder entfernen und Maschinenbediener zuteilen, bis zu 50 Zeilen im Schichtplan auf einmal. Dafür brauchst du Zugriff auf den Schichtplaner. Stillstandsgründe für bis zu 20 Stillstände einer Maschine setzen oder entfernen. Der Grund muss für diese Maschine erlaubt sein.
+- Nur Admins, unter **Firmeneinstellungen**: Schichten anlegen oder bearbeiten, Stillstandsgründe anlegen und Personen als User oder Maschinenbediener einladen.
+
+Die App kann keine API-Schlüssel, Rollen, Seiten- oder Maschinenrechte, KI-Einstellungen, Passwörter, E-Mail-Adressen oder Anmeldeeinstellungen ändern. Sie kann keine Personen, Maschinen, Aufträge oder Firmendaten löschen.
+
+<a id="manage-access" />
+
+### Zugriff später ändern oder beenden
+
+Öffne dein Profil → **Verbundene Apps**. Prüfe **Verbunden seit** und **Zuletzt genutzt**. Mit **Änderungen erlaubt** steuerst du deine Verbindung. Nur du kannst Änderungen dafür einschalten. Nutze das Symbol zum Trennen und bestätige mit **Trennen**, um den Zugriff sofort zu beenden. Verbinde die App erneut, wenn du sie wieder nutzen möchtest.
+
+Admins öffnen alle Verbindungen über die Anzahl neben **KI-Apps**. Sie können Änderungen für fremde Verbindungen ausschalten oder die Verbindung trennen, aber keine Änderungen für diese Person einschalten. **KI-Apps → Aus** stoppt sofort die Nutzung aller verbundenen Apps.
+
+<a id="expected-result" />
+
+## Erwartetes Ergebnis
+
+Deine App steht unter **Verbundene Apps** und kann anhand der für dich freigegebenen Informationen antworten. Das Lesen verändert keine Daten. Sind keine Firmendaten freigegeben, kann sich die App trotzdem verbinden und nur die Watchmen-Anleitung nutzen.
+
+<a id="common-problems" />
+
+## Häufige Probleme und Sonderfälle
+
+- **Verbundene Apps** fehlt: Ohne KI-Zugang ist die Karte verborgen. Das gilt auch, wenn Apps ausgeschaltet sind und du keine Verbindungen hast. Bitte deinen Admin, beides zu prüfen.
+- **Deine Firma hat KI-Apps noch nicht erlaubt. Ein Administrator kann das im Admin-Panel unter „KI-Assistent“ einschalten.** Bitte deinen Admin, Apps einzuschalten. Admins können **Einstellungen öffnen** nutzen. Zum Verlassen gibt es nur **Abbrechen**.
+- **Dein Administrator hat den KI-Assistenten für dein Konto ausgeschaltet. Deshalb kannst du keine KI-Apps verbinden.** Bitte deinen Admin um KI-Zugang und brich vorerst ab.
+- **Das Verbinden von KI-Apps ist auf diesem Server noch nicht eingerichtet.** Es gibt keinen Verbindungslink zum Kopieren. Informiere den Watchmen-Support über [**Hilfe & Support**](/de/platform-intro/workflows/help-support).
+- **Diese Anfrage ist abgelaufen. Bitte starte die Verbindung erneut in der App.** Starte den Verbindungsaufbau erneut in deiner KI-App.
+- **Etwas ist schiefgelaufen. Bitte versuch es erneut.** Versuche die Verbindung erneut.
+- **Deine Firma hat noch keine Daten für KI-Apps freigegeben. Die App kann sich verbinden, findet aber nur die Watchmen-Anleitung.** Bitte deinen Admin, den benötigten Datenbereich freizugeben.
+- Wenige Werkzeuge oder fehlende Daten: Bitte deinen Admin, den Bereich, einzelne Einträge, deinen Seiten- und Maschinenzugriff sowie erlaubte Aktionen zu prüfen. Prüfe bei fehlenden Änderungsmöglichkeiten **Änderungen erlaubt**. Beginne nach geänderten Admin-Einstellungen einen neuen Chat in der KI-App.
+
+<a id="related-pages" />
+
+## Verwandte Seiten
+
+- [Benutzerprofil: Verbundene Apps](/de/platform-intro/pages/user-profile#connected-apps)
+- [Einstellungen des KI-Assistenten](/de/platform-intro/pages/admin-panel#ai-settings)
+- [KI-Assistent & Chats](/de/platform-intro/pages/chat-history#connected-apps)
+- [Fragen zum KI-Assistenten](/de/help-center/faq/ai-assistant#connect)
