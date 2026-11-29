@@ -7,7 +7,7 @@ toc: false
 ## Releases
 
 <Update label="2026-11-29" description="v1.5.212" tags={["improvement"]}>
-  {/* commits: ab5bb45d */}
+  {/* commits: ab5bb45d, 815b17d0 */}
 
   **Release date:** November 29, 2026
 
@@ -21,6 +21,11 @@ toc: false
   The end time is the machine’s last recorded cycle in that interval and never extends into the next order on the same machine. If no cycle was recorded, the end time is 30 days after the interval started. The operation goes on hold, as after **Stop**. Nothing is completed, and booked quantities stay unchanged. If work is still under way, start the operation again on the PDA page, which begins a new interval.
 
   The company’s Admins receive one email that morning listing the ended intervals, with the machine, order, operation, product, when each interval opened and when it ended. No email is sent if nothing was ended.
+
+  #### [The PDA page picks up new versions by itself](/en/platform-intro/pages/data-acquisition#overview)
+  {/* feature: pda-auto-reload */}
+
+  A tablet that keeps the PDA page open loads a new Watchmen version automatically within about 10 minutes and stays signed in. It waits if someone has touched the screen or typed in the last 2 minutes. An open dialog also delays the update, but only until the tablet has been left unused for 30 minutes.
 </Update>
 
 <Update label="2026-11-29" description="v1.5.211" tags={["improvement"]}>

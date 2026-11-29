@@ -7,7 +7,7 @@ toc: false
 ## Releases
 
 <Update label="2026-11-29" description="v1.5.212" tags={["Verbesserung"]}>
-  {/* commits: ab5bb45d */}
+  {/* commits: ab5bb45d, 815b17d0 */}
 
   **Release-Datum:** 29. November 2026
 
@@ -21,6 +21,11 @@ toc: false
   Als Endzeit gilt der letzte erfasste Zyklus der Maschine in diesem Intervall. Das Intervall reicht nie in den nächsten Auftrag auf derselben Maschine hinein. Wurde kein Zyklus erfasst, liegt die Endzeit 30 Tage nach dem Intervallstart. Der Arbeitsgang kommt wie nach **Stopp** in Wartestellung. Nichts wird abgeschlossen und gebuchte Mengen bleiben unverändert. Läuft die Arbeit noch, starten Sie den Arbeitsgang auf der BDE-Seite erneut; dabei beginnt ein neues Intervall.
 
   Die Admins des Unternehmens erhalten an diesem Morgen eine E-Mail mit den beendeten Intervallen. Sie nennt Maschine, Auftrag, Arbeitsgang, Produkt sowie Beginn und Ende jedes Intervalls. Wurde kein Intervall beendet, wird keine E-Mail versendet.
+
+  #### [Die BDE-Seite lädt neue Versionen selbstständig](/de/platform-intro/pages/data-acquisition#überblick)
+  {/* feature: pda-auto-reload */}
+
+  Ein Tablet, auf dem die BDE-Seite geöffnet bleibt, lädt eine neue Watchmen-Version innerhalb von etwa 10 Minuten automatisch und bleibt angemeldet. Die Seite wartet, wenn Sie in den letzten 2 Minuten den Bildschirm berührt oder etwas eingegeben haben. Ein geöffneter Dialog verzögert die Aktualisierung ebenfalls, aber nur, bis das Tablet 30 Minuten lang unbenutzt geblieben ist.
 </Update>
 
 <Update label="2026-11-29" description="v1.5.211" tags={["Verbesserung"]}>
