@@ -6,6 +6,23 @@ toc: false
 
 ## Releases
 
+<Update label="2026-11-29" description="v1.5.212" tags={["improvement"]}>
+  {/* commits: ab5bb45d */}
+
+  **Release date:** November 29, 2026
+
+  ### Improvements
+
+  #### [Order intervals left open are ended automatically](/en/platform-intro/pages/data-acquisition#production-quantities-scrap-and-completion)
+  {/* feature: auto-close-stale-intervals */}
+
+  Watchmen now ends order intervals that have been open for more than 30 days. It checks once a day at 06:00 German time. For example, this covers an interval left open because the tablet was switched off before the machine operator pressed **Stop**.
+
+  The end time is the machine’s last recorded cycle in that interval and never extends into the next order on the same machine. If no cycle was recorded, the end time is 30 days after the interval started. The operation goes on hold, as after **Stop**. Nothing is completed, and booked quantities stay unchanged. If work is still under way, start the operation again on the PDA page, which begins a new interval.
+
+  The company’s Admins receive one email that morning listing the ended intervals, with the machine, order, operation, product, when each interval opened and when it ended. No email is sent if nothing was ended.
+</Update>
+
 <Update label="2026-11-29" description="v1.5.211" tags={["improvement"]}>
   {/* commits: ce8e7d45 */}
 
