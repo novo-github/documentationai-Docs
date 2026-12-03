@@ -62,7 +62,15 @@ Auftragskarten zeigen **Übergeben** für den auf einer Maschine beendeten Antei
 
 Wählen Sie in den Anzeigeeinstellungen **Produktinformationen → An**. Hat das Produkt des aktiven Auftrags ein Bild, erscheinen Produktbild, Produktname und Arbeitsgangfolge (#) neben dem Maschinenbild. Auftragsnamen und Positionen helfen Ihnen, die Arbeit zuzuordnen.
 
-Wählen Sie **Aus**, um diese Produktanzeige auszublenden. Ist sie ausgeschaltet oder hat das Produkt kein Bild, erscheint die Arbeitsgangfolge stattdessen in der Auftragskarte. Auftrags- und Arbeitsgangpriorität stehen immer in der Auftragskarte. Folgen Sie [Hallenplandisplay einrichten](/de/platform-intro/workflows/hall-display-setup).
+Wähle **Aus**, um diese Produktanzeige auszublenden. Ist sie ausgeschaltet oder hat das Produkt kein Bild, erscheint die Arbeitsgangfolge stattdessen in der Auftragskarte. Wähle **Angaben auf der Auftragskarte → Arbeitsgang-Nr. und Prioritäten**, um die Arbeitsgangnummer und beide Prioritäten auf den Karten einzublenden. Folge [Hallenplandisplay einrichten](/de/platform-intro/workflows/hall-display-setup).
+
+<a id="order-card-details" />
+
+### Angaben auf Auftragskarten auswählen
+
+Admins können in **V2** oder **V3** die Anzeigeeinstellungen und **Angaben auf der Auftragskarte** öffnen. Wähle **Produkt**, **Status**, **Zeit**, **Arbeitsgang-Nr. und Prioritäten** sowie **Maschinenbediener**. Die Auswahl wird automatisch für diese Halle und Anzeigeversion gespeichert. Zunächst ist alles außer den Namen eingeblendet. Auftragsname und Punkt für laufende Arbeit bleiben auch dann sichtbar, wenn du alle Angaben ausblendest.
+
+**Zeit** zeigt die gearbeitete Zeit oder den geplanten Zeitraum. **Arbeitsgang-Nr. und Prioritäten** steuert die Arbeitsgangnummer und beide Prioritätskennzeichnungen. Namen erscheinen als graue Kennzeichnung hinter dem Produkt: bis zu zwei Namen, danach +n. Zeige darauf, um alle Namen zu lesen. Laufende Arbeitsgänge zeigen die aktuell daran arbeitenden Personen. Andere Arbeitsgänge zeigen die Personen, die im angezeigten Zeitraum daran gearbeitet haben. Ohne erfasste Namen erscheint keine Namensangabe. **V1** bietet keine Namensauswahl. Folge [Angaben auf Auftragskarten auswählen](/de/platform-intro/workflows/hall-display-setup#order-card-details).
 
 ### Aktive Schichten und Zustandsmuster erkennen
 
@@ -86,9 +94,11 @@ Admins können prüfen, ob ein verwaltetes Display aktiv oder offline ist und wa
 
 ### Arbeitsplätze und wartende Schichten lesen
 
-Arbeitsplätze zeigen laufende Aufträge statt Maschinenkennzahlen. Sie haben keine AVA und zählen nicht zu Maschinenzuständen. Siehe [Arbeitsplätze](/de/platform-intro/pages/work-centers).
+Arbeitsplätze zeigen laufende Aufträge statt Maschinenkennzahlen. In **V2** und **V3** passen durch kürzere Zeilen mehr Arbeitsplätze auf eine Seite; gemischte Hallen passen Maschinen- und Arbeitsplatzzeilen an den Bildschirm an. In **V1** zeigt jeder Arbeitsplatz bis zu drei laufende Arbeitsgänge, danach +n für weitere. Sie haben keine AVA und zählen nicht zu Maschinenzuständen. Siehe [Arbeitsplätze](/de/platform-intro/pages/work-centers).
 
 **Wartet auf die nächste aktive Schicht** oder **wartet auf Maschinenstart** bedeutet, dass die nächste Schicht noch nicht begonnen hat. Sie startet automatisch bei Leerlauf, Produktion oder Vorbereitung. Bis dahin werden geplante Schichten der zugewiesenen Schichtgruppe angezeigt. Diese Anzeige schaltet aktive Schichten nicht aus.
+
+Ohne Schichtgruppe zeigen **V2** und **V3** unter **Heute** die bearbeiteten und laufenden Arbeitsgänge von Mitternacht bis jetzt nach der Ortszeit des Unternehmens; **V2** zeigt statt einer vorherigen Schicht **Keine Schichtgruppe: heute wird angezeigt**.
 
 ## OEE, AVL, PRO und PCS auf Hallendisplays
 

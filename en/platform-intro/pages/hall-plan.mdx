@@ -62,7 +62,15 @@ Order cards show **Handed over** for the part finished on a machine when the res
 
 In the display settings, choose **Product information → On**. When the active order's product has an image, its product image, product name, and operation sequence (#) appear next to the machine image. Order names and positions help you identify the work.
 
-Choose **Off** to hide this product display. When it is off, or the product has no image, the operation sequence appears in the order card instead. Order and operation priority always appear in the order card. Follow [Set Up a Hall Plan Display](/en/platform-intro/workflows/hall-display-setup).
+Choose **Off** to hide this product display. When it is off, or the product has no image, the operation sequence appears in the order card instead. Select **Order card details → Operation number and priorities** to show the operation number and both priorities on cards. Follow [Set Up a Hall Plan Display](/en/platform-intro/workflows/hall-display-setup).
+
+<a id="order-card-details" />
+
+### Choose Order Card Details
+
+Admins can open the display settings in **V2** or **V3** and select **Order card details**. Choose **Product**, **Status**, **Time**, **Operation number and priorities** and **Operator names**. The choice is saved automatically for this hall and display version. All except names are shown by default. The order name and running dot stay visible even if you hide every detail.
+
+**Time** shows worked time or the planned window. **Operation number and priorities** controls the operation number and both priority badges. Names appear as a grey badge after the product: up to two names, then +n. Hover to read everyone. Running operations show the people working on them now; other operations show people who worked on them in the displayed period. No names appear if none were recorded. **V1** has no names choice. Follow [choose order card details](/en/platform-intro/workflows/hall-display-setup#order-card-details).
 
 ### Read Active Shifts and State Patterns
 
@@ -86,9 +94,11 @@ Admins can review whether a managed display is live or offline and when it last 
 
 ### Read Work Centers and Waiting Shifts
 
-Work centers show running orders instead of machine KPIs. They have no AVA and do not contribute to machine-state counters. See [Work Centers](/en/platform-intro/pages/work-centers).
+Work centers show running orders instead of machine KPIs. In **V2** and **V3**, their shorter rows let more work centers fit on a page; mixed halls fit machine and work-center rows to the screen. In **V1**, each work center shows up to three running operations, then +n for more. They have no AVA and do not contribute to machine-state counters. See [Work Centers](/en/platform-intro/pages/work-centers).
 
 **Waiting for the next active shift** or **waiting for machine start** means the next shift has not started yet. It starts automatically when the machine begins idle, production, or preparation. Until then, planned shifts from the assigned shift group are shown. This display does not switch off active shifts.
+
+Without a shift group, **V2** and **V3** show **Today** with worked and running operations from midnight to now in the company’s local day; **V2** shows **No shift group: today is shown** in place of a previous shift.
 
 ## OEE, AVL, PRO, and PCS on Wall Displays
 
