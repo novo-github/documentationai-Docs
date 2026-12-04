@@ -6,6 +6,48 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-04" description="v1.5.221" tags={["feature", "improvement", "fix"]}>
+  {/* commits: 81f64e2b, 15a0791a, f625dd23, f1a89d23, 224dfbd1, f76e4374, df973b86, adfcb3c5, 08ed49c0, 886784f4, 6ab109ec, 8eef0e87, 33774401 */}
+
+  **Release date:** December 4, 2026
+
+  ### New Features
+
+  #### [Find orders that need attention](/en/platform-intro/pages/chat-history#routines)
+  {/* feature: assistant-followups */}
+
+  With AI access, ask in chat or in a routine for orders at risk of missing delivery. The result includes orders forecast to finish late or just in time. For example, ask for a morning summary of orders with no time to spare. Follow [create and manage a routine](/en/platform-intro/workflows/assistant-routines).
+
+  ### Improvements
+
+  #### [Find assigned tickets in the bell](/en/platform-intro/pages/notifications)
+  {/* feature: ticket-assignment-notices */}
+
+  Tickets now notify their assignees wherever they are created, including when people are assigned later. Assigning a ticket again brings its notice back to the top of the bell. Open **Notifications** to follow your work; AI access is not required.
+
+  #### [Include more entries in routine summaries](/en/platform-intro/pages/chat-history#routines)
+  {/* feature: routine-list-coverage */}
+
+  Routines now continue through lists automatically, considering up to 200 items when preparing a summary or ranking. If a later part of the list takes too long, the items already read remain available for the result.
+
+  #### [Keep tickets and knowledge separate](/en/platform-intro/pages/kanban)
+  {/* feature: ticket-knowledge-separation */}
+
+  Tickets can no longer be created in or moved into the Knowledge Base. Save reusable information there as a note or document instead. Ticket numbers now follow one company-wide sequence and are never reused. See [upload, review and share a document](/en/platform-intro/workflows/knowledge-base).
+
+  ### Fixes
+
+  #### [A routine run that stops answering ends by itself after 5 minutes](/en/platform-intro/pages/chat-history#routines)
+  {/* feature: routine-silent-run */}
+
+  A routine run that stops answering now ends by itself after 5 minutes. That same run is not started again automatically.
+
+  #### [See each bell entry once](/en/platform-intro/pages/notifications)
+  {/* feature: bell-duplicates */}
+
+  An entry moved to the top no longer appears twice as you load older notifications. Alerts arriving together for the same rule also stay in one group.
+</Update>
+
 <Update label="2026-12-03" description="v1.5.219" tags={["feature", "improvement", "fix"]}>
   {/* commits: 5fd8b72a, 954bb0ab, 0df45858, 9ea03d3f, a46810d4, da21f8cb, e7cd8756, a1821d40, 59d9f867, 9bb56a9b, 11611b1e, 1dd24361, 4528f455, 2b5a6232, b514bc17, 8e298064, 3541479f, 590aee14, 2f26c2c2, a16974c5, 3d17a3cb, d30f5d3a, 2be524b0, 5e4e0604, 8b27182f, e5e585c8, cdac0704, 5b0055ea, 61b1e1a1, b1a7fa0e, 5c2968f0, 75c5c461, 208be94f, 915c915a, 24aaac7a, 5c96b739, b2f3dc56, e33ad768, b3edd35b, ff5e0f2a, e7e184f7, 26dd9ce2, b8887fbd, 1d2d8037, d894e824, afd441d1, 7252992b, 91354d67, 7a91da48, 9f12a9f0, 08301c9a, 1cf03f17, 2e391d89, 25f284b6, 94960c44, b9d95979, 9a064dea, 56894f1f, 858c8c45, 03d75f30, 80a5067f, 7c45d2a5, 48eaeab7, 4498f3f4, 1acb1d69, dc12380e, 3e4e1faf, 2edc1744, bbce7577, 09dbc80e, bd630ef7, 4028fcf8, 47f9f2b0, fad45f5c, 611bb829, 75a86cd0, da2df13f, 4f43180d, 4b408330, a35db75d, 72369e75, d269c4c9, ee135dac, fb3d772f, 16d76d21, f791bb2c, e3081238, b4198edc */}
 
