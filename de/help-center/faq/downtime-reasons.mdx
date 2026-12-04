@@ -30,6 +30,8 @@ description: "Gründe auswählen, Codes verstehen und Verfügbarkeit je Maschine
 | Was bedeutet „Keine Maschine“ neben einem Grund? | [Antwort](/de/help-center/faq/downtime-reasons#no-machines) |
 | Warum ist ein Stillstand gestreift oder als Geplant gekennzeichnet? | [Antwort](/de/help-center/faq/downtime-reasons#planned-stop-marks) |
 | Was bedeutet die Tasse am Rand der BDE-Seite? | [Antwort](/de/help-center/faq/downtime-reasons#break-cup) |
+| Warum fragt die BDE-Seite vor Schichtende nach Gründen? | [Antwort](/de/help-center/faq/downtime-reasons#shift-end-window) |
+| Was passiert, wenn ich bei fehlenden Gründen Später wähle? | [Antwort](/de/help-center/faq/downtime-reasons#shift-end-later) |
 
 <a id="manage" />
 
@@ -182,3 +184,15 @@ Die Maschine bietet diesen Grund nicht mehr an. Er bleibt als **auf dieser Masch
 ## Was bedeutet die Tasse am Rand der BDE-Seite?
 
 Sie zeigt die aktuelle geplante Pause, wenn die automatische Pausenkennzeichnung eingeschaltet ist und die Maschine den Grund anbietet. Tippen Sie auf die Tasse, um Pausenende und Grund zu lesen. Bei einem vorgemerkten Grund bestätigt der Hinweis dessen Vorrang. Er verschwindet am Pausenende und bestätigt nicht, dass ein laufender Stillstand bereits gekennzeichnet wurde. Siehe [Hinweis zur aktuellen Pause](/de/platform-intro/pages/data-acquisition#die-aktuelle-pause-lesen).
+
+<a id="shift-end-window" />
+
+## Warum fragt die BDE-Seite vor Schichtende nach Gründen?
+
+Ein Admin hat **Gründe vor Schichtende** für diese Maschine aktiviert. Prüfe Stillstände und Vorschläge, wähle oder ändere Gründe und speichere über die Schaltfläche mit der Anzahl. Vorschläge allein speichern nichts. [Mehr erfahren](/de/platform-intro/workflows/data-acquisition#shift-end-reasons).
+
+<a id="shift-end-later" />
+
+## Was passiert, wenn ich bei fehlenden Gründen Später wähle?
+
+Das Fenster schließt und fragt zum Schichtende einmal erneut. Danach bleiben unbeantwortete Stillstände in Berichten unbekannt. Zeitpunkt und Mindestdauer kann ein Admin unter BDE Assist in den Maschineneinstellungen ändern. [Mehr erfahren](/de/platform-intro/workflows/data-acquisition#shift-end-reasons).

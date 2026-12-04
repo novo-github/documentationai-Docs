@@ -198,7 +198,7 @@ Abgeschlossene oder stornierte Arbeitsgänge können nicht zurückgegeben werden
 
 ## Intervallzeiten und Zeitleistendarstellung
 
-Geplante Stillstände zeigen helle diagonale Streifen über ihrer Zustandsfarbe. Zeigen Sie auf den Stillstand, um unter dem Grund **Geplanter Stillstand** zu lesen. Die Kennzeichnung beschreibt den Grund und bleibt auch sichtbar, wenn geplante Stillstände in die OEE eingehen. Die Dauer bleibt unverändert.
+Geplante Stillstände zeigen helle diagonale Streifen über ihrer Zustandsfarbe. Der Hinweis zeigt **Geplanter Stillstand · zählt nicht in die OEE**, wenn geplante Stillstände ausgeschlossen sind, sonst **Geplanter Stillstand · zählt in die OEE (Pauseneinstellungen)**. Die Kennzeichnung beschreibt den Grund und bleibt auch sichtbar, wenn geplante Stillstände in die OEE eingehen. Die Dauer bleibt unverändert.
 
 Schaltet die Maschinenvorlage **Zeiten und Mengen von Intervallen korrigieren** aus, bleibt die Intervallliste nur lesbar. Die Bearbeitungssymbole sind gesperrt. Zeigen oder tippen Sie darauf, um **Für diese Maschine gesperrt (BDE-Vorlage).** zu lesen. Start- und Endzeiten bleiben reiner Text. Die folgenden Bearbeitungsschritte gelten, wenn Korrekturen erlaubt sind.
 
@@ -429,6 +429,14 @@ Wenn Ton erlaubt und für die Warnung aktiviert ist, spielt **Warnung** zwei Tö
 
 Ihr Admin kann den Ton auf aktive Schichten begrenzen. Das begrenzt den Ton, nicht die Warnungsanzeige. Die [Maschinenkonfiguration](/de/platform-intro/pages/machine-configuration) erklärt Verzögerungen, Schweregrad, Ton und das Kopieren von Einstellungen.
 
+<a id="shift-end-reasons" />
+
+## Gründe vor Schichtende prüfen
+
+Wenn ein Admin **Gründe vor Schichtende** für diese Maschine aktiviert, fragt die BDE-Seite nach beendeten Leerlaufstillständen dieser Schicht ohne Grund, die die gewählte Mindestdauer erreichen. Sie zeigt bis zu 20 Stillstände, älteste zuerst, und wartet bei einer anderen offenen BDE-Frage. Bereits als Pause gekennzeichnete Stillstände werden separat gezählt und benötigen keine erneute Auswahl.
+
+Prüfe Zeitspannen und vorausgewählte Vorschläge. Mit **Ändern** oder **Wählen** wählst du einen verfügbaren Grund. **Fertig** führt zurück. Speichere über die Schaltfläche mit der Anzahl zu speichernder Gründe. Vorschläge werden nicht von selbst gespeichert; Stillstände ohne Auswahl bleiben ohne Grund. **Später** schließt das Fenster und fragt zum Schichtende einmal erneut. Danach bleiben unbeantwortete Stillstände in Berichten unbekannt. Folge [fehlende Gründe der Schicht prüfen](/de/platform-intro/workflows/data-acquisition#shift-end-reasons).
+
 ## Hauptentitäten
 
 - Maschine
@@ -460,4 +468,3 @@ Ihr Admin kann den Ton auf aktive Schichten begrenzen. Das begrenzt den Ton, nic
 - [Betriebsdatenerfassung (BDE) durchführen](/de/platform-intro/workflows/data-acquisition)
 - [Maschine live überwachen](/de/platform-intro/workflows/live-machine-monitoring)
 - [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review)
-

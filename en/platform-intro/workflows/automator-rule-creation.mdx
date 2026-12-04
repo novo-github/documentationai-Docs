@@ -40,3 +40,10 @@ An enabled, saved rule checks its selected machines and raises alerts when its c
 If no alert appears, check the rule's status, machines, active days, shifts, required data, and minimum duration. A template alone is not a saved rule. If options fail to load, select **Retry**. If an alert appears without an email, check recipients; if escalation sends no email, check escalation recipients too.
 
 Acknowledging an event and resolving it are different actions. See [Automator](/en/platform-intro/pages/automator) for response times and event details, and [Data Acquisition](/en/platform-intro/pages/data-acquisition) for production entries.
+<a id="machine-no-data" />
+
+## Create a Rule for Missing Machine Data
+
+As an Admin, choose the **Machine sends no data** template or metric. The template starts at 15 minutes without data and runs every day. Review the machines, threshold, days and recipients, then save. With their own power, sensors are checked during a shift. With machine power, they are checked during a PDA booking. A machine that is simply switched off does not count. Work centers never trigger it. This live condition cannot be replayed in the past-data trial.
+
+Recipients receive alerts in the bell as well as by email. Follow [handle a notification](/en/platform-intro/workflows/handle-notifications) to acknowledge one or create a ticket.

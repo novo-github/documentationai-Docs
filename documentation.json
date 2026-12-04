@@ -175,6 +175,11 @@
                             "icon": "file-text"
                           },
                           {
+                            "title": "Notifications",
+                            "path": "en/platform-intro/pages/notifications",
+                            "icon": "bell"
+                          },
+                          {
                             "title": "Automator",
                             "path": "en/platform-intro/pages/automator",
                             "icon": "file-text"
@@ -496,6 +501,21 @@
                             "title": "Ask the AI Assistant About a File",
                             "path": "en/platform-intro/workflows/chat-attachments",
                             "icon": "play-circle"
+                          },
+                          {
+                            "title": "Import a List with the Assistant",
+                            "path": "en/platform-intro/workflows/assistant-import",
+                            "icon": "git-branch"
+                          },
+                          {
+                            "title": "Create and Manage an Assistant Routine",
+                            "path": "en/platform-intro/workflows/assistant-routines",
+                            "icon": "git-branch"
+                          },
+                          {
+                            "title": "Handle a Notification or Create a Ticket",
+                            "path": "en/platform-intro/workflows/handle-notifications",
+                            "icon": "git-branch"
                           },
                           {
                             "title": "Connect an AI App",
@@ -861,6 +881,11 @@
                             "icon": "file-text"
                           },
                           {
+                            "title": "Benachrichtigungen",
+                            "path": "de/platform-intro/pages/notifications",
+                            "icon": "bell"
+                          },
+                          {
                             "title": "Automator",
                             "path": "de/platform-intro/pages/automator",
                             "icon": "file-text"
@@ -1182,6 +1207,21 @@
                             "title": "Den KI-Assistenten zu einer Datei fragen",
                             "path": "de/platform-intro/workflows/chat-attachments",
                             "icon": "play-circle"
+                          },
+                          {
+                            "title": "Liste mit dem Assistenten importieren",
+                            "path": "de/platform-intro/workflows/assistant-import",
+                            "icon": "git-branch"
+                          },
+                          {
+                            "title": "Routine im Assistenten erstellen und verwalten",
+                            "path": "de/platform-intro/workflows/assistant-routines",
+                            "icon": "git-branch"
+                          },
+                          {
+                            "title": "Benachrichtigung bearbeiten oder Ticket erstellen",
+                            "path": "de/platform-intro/workflows/handle-notifications",
+                            "icon": "git-branch"
                           },
                           {
                             "title": "Eine KI-App verbinden",

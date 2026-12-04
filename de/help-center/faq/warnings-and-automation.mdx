@@ -41,6 +41,11 @@ description: "BDE Assist, Alarmton sowie Automator-Vorlagen und Benachrichtigung
 | Kann ich vor dem Speichern prüfen, wie oft eine Regel alarmieren würde? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-trial) |
 | Warum lässt der Test manche Bedingungen oder Maschinen aus? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-trial-partial) |
 | Warum kann ich eine Person nicht für Regel-E-Mails auswählen? | [Antwort](/de/help-center/faq/warnings-and-automation#rule-email-person) |
+| Warum stehen mehrere Maschinen in einer Benachrichtigung? | [Antwort](/de/help-center/faq/warnings-and-automation#bell-group) |
+| Sehen andere beim Lesen, dass ich mich um den Alarm kümmere? | [Antwort](/de/help-center/faq/warnings-and-automation#bell-read) |
+| Kann ich einen Alarm aus der Glocke mehreren Personen als Ticket zuweisen? | [Antwort](/de/help-center/faq/warnings-and-automation#bell-ticket) |
+| Stoppt das Ausschalten der Glockeneinträge auch meine Alarm-E-Mails? | [Antwort](/de/help-center/faq/warnings-and-automation#bell-hide) |
+| Kann ich erfahren, wenn eine gebuchte Maschine keine Daten mehr sendet? | [Antwort](/de/help-center/faq/warnings-and-automation#machine-no-data) |
 
 <a id="enable-warnings" />
 
@@ -264,3 +269,33 @@ Ja. Vervollständigen Sie den Entwurf und lesen Sie **Test: letzte 7 Tage** beim
 ## Warum kann ich eine Person nicht für Regel-E-Mails auswählen?
 
 Für E-Mail und Eskalation stehen nur Personen mit bestätigter E-Mail-Adresse zur Auswahl. Bitten Sie die Person, ihre Adresse zu bestätigen, und wählen Sie sie danach erneut. Das gilt auch beim Ausfüllen mit dem Assistenten. [Empfänger und Eskalation festlegen](/de/platform-intro/workflows/automator-rule-creation).
+
+<a id="bell-group" />
+
+## Warum stehen mehrere Maschinen in einer Benachrichtigung?
+
+Offene Alarme derselben Automator-Regel erscheinen zusammengefasst. Klappe die Maschinenliste für einzelne Alarme auf oder verwende nach der Prüfung **Alle bestätigen**. Die Zahl zählt ungelesene Einträge, keine Maschinen. [Mehr erfahren](/de/platform-intro/pages/notifications).
+
+<a id="bell-read" />
+
+## Sehen andere beim Lesen, dass ich mich um den Alarm kümmere?
+
+Nein. Lesen entfernt nur deine Ungelesen-Markierung. **Bestätigen** oder **Alle bestätigen** zeigt anderen Empfängern, dass du dich kümmerst. Bestätigen erledigt den Alarm nicht. [Mehr erfahren](/de/platform-intro/workflows/handle-notifications).
+
+<a id="bell-ticket" />
+
+## Kann ich einen Alarm aus der Glocke mehreren Personen als Ticket zuweisen?
+
+Ja. Wähle **Ticket erstellen**, markiere eine oder mehrere Personen und verwende die Schaltfläche mit deren Anzahl. Verknüpfte offene Alarme werden bestätigt. Lösen oder Schließen des Tickets erledigt sie. Erneutes Öffnen öffnet über dieses Ticket erledigte Alarme wieder. Ein anhaltendes Problem kann nach 30 Minuten Ruhezeit erneut einen Alarm auslösen. [Mehr erfahren](/de/platform-intro/workflows/handle-notifications).
+
+<a id="bell-hide" />
+
+## Stoppt das Ausschalten der Glockeneinträge auch meine Alarm-E-Mails?
+
+Nein. **Benachrichtigungen einstellen** steuert nur, welche Arten in deiner Glocke erscheinen und mitgezählt werden. Empfänger und E-Mails ändert ein Admin je Automator-Regel. Erneutes Einschalten zeigt jüngere Einträge wieder. [Mehr erfahren](/de/platform-intro/pages/notifications).
+
+<a id="machine-no-data" />
+
+## Kann ich erfahren, wenn eine gebuchte Maschine keine Daten mehr sendet?
+
+Bitte einen Admin um eine Automator-Regel mit **Maschine sendet keine Daten**. Sensoren mit eigener Stromversorgung werden während einer Schicht geprüft, Sensoren mit Maschinenstrom während einer BDE-Buchung. Eine lediglich ausgeschaltete Maschine zählt nicht. Die Vorlage beginnt bei 15 Minuten. [Mehr erfahren](/de/platform-intro/workflows/automator-rule-creation#machine-no-data).

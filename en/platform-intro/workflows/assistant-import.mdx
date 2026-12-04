@@ -1,0 +1,55 @@
+---
+title: "Import a List with the Assistant"
+description: "Import an existing list, review every change and undo it if needed."
+---
+
+## Goal
+
+Create or update a supported list from a file without entering each record yourself.
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+You need AI assistant access and the same rights as when managing the target list yourself. Most administration lists require an Admin.
+</Callout>
+
+### Preconditions
+
+Have an Excel or CSV file, or a photo of a paper list. Supported lists: downtime reasons, Machine operator accounts, shift groups with shifts, products, tags and priority levels. The file may contain at most 2,000 data rows and 30 columns.
+
+## Steps
+
+<Steps>
+  <Step title="Attach the file and say what to import" icon="arrow-right" title-type="p">
+    Open the assistant, attach the file with the paperclip and write, for example, “Import these downtime reasons.” If a file has several sheets, name the sheet you need. The assistant prepares a plan; the list stays unchanged.
+  </Step>
+  <Step title="Review the plan" icon="arrow-right" title-type="p">
+    Choose **Review**. Check **Columns** and the defaults for missing information, then **New**, **Changes**, **Skipped** and **Needs a fix**. A reason is not planned unless the file says so. Check every row read from a photo.
+  </Step>
+  <Step title="Match machines and fix rows" icon="arrow-right" title-type="p">
+    Where **Machines in the file** appears, match each file value once to the right machine, work center or hall. Choose **Not linked** to leave that link out. Correct highlighted values or use the offered value. **Skip row** leaves a row out; **Bring back** restores a row you skipped. Check any machine moves under **Changes**: a new shift group changes planned time and OEE from now on.
+  </Step>
+  <Step title="Import the ready rows" icon="arrow-right" title-type="p">
+    Read the footer counts and use the import button showing the row count. At least one row must be ready. Only ready rows are imported; faulty and skipped rows are left out. Check the completion counts. If a shift group has no linked machines, answer the follow-up or assign machines in their settings.
+  </Step>
+  <Step title="Undo if needed" icon="arrow-right" title-type="p">
+    Within 24 hours, choose **Undo** on the completed card. It removes what the import created and restores what it changed. Records changed since the import are kept and counted in the result.
+  </Step>
+</Steps>
+
+## Decision Points
+
+Choose **Cancel** to stop without changes. Leave uncertain rows out rather than guessing. Review shift-group moves before applying; they can move a machine away from its current group.
+
+## Expected Result
+
+The list contains the imported records and reviewed changes. The card reports what was imported and left out.
+
+## Common Problems and Edge Cases
+
+A waiting plan expires after 24 hours: ask the assistant to prepare it again. If it changed meanwhile, review it again. Lost list rights prevent importing. If no rows are ready, fix or bring back a row. Undo is unavailable after 24 hours and keeps records changed since the import.
+
+## Related Pages
+
+- [AI Assistant & Chats](/en/platform-intro/pages/chat-history)
+- [Notifications](/en/platform-intro/pages/notifications)

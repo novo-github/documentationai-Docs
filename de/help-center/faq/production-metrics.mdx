@@ -56,6 +56,7 @@ Stellen Sie sich eine Maschine vor, die über sieben Stunden betrachtet wird:
 | **Gesamt** | **Alle vier Zustände im ausgewählten Zeitraum** | **7 Stunden** |
 
 Die Maschine produziert **100 Teile**: **95 Gutteile** und **5 Ausschussteile**. Leerlauf und ausgeschaltete Zeit sind getrennte Zustände.
+| Warum zeigt eine vollständig geplante Stillstandsschicht 0 % und fehlt im Durchschnitt? | [Antwort](/de/help-center/faq/production-metrics#whole-shift-planned) |
 
 <a id="quality" />
 
@@ -332,3 +333,9 @@ Die automatische Pausenkennzeichnung gibt nur beendeten Stillständen ihren Grun
 ## Warum hat sich die OEE vergangener Tage geändert?
 
 Vergangene Tage folgen dem unternehmensweiten Schalter und der Einstufung **Geplanter Stillstand** am jeweiligen Grund. Änderungen am Unternehmensschalter sind sofort auch an vergangenen Tagen sichtbar. Das Ein- oder Ausschalten der Einstufung am Grund aktualisiert alle vergangenen Tage mit diesem Grund innerhalb weniger Minuten, die neuesten Tage zuerst. Bereits versendete Berichte bleiben unverändert. Siehe [Einstellungen für geplante Stillstände](/de/platform-intro/pages/break-settings#settings).
+
+<a id="whole-shift-planned" />
+
+## Warum zeigt eine vollständig geplante Stillstandsschicht 0 % und fehlt im Durchschnitt?
+
+Bei ausgeschlossenen geplanten Stillständen hat diese Schicht keine geplante Produktionszeit. Die Werte zeigen 0 % und sie fehlt in den Berichtsdurchschnitten. Admins steuern den Ausschluss in **Pauseneinstellungen**. [Mehr erfahren](/de/platform-intro/pages/break-settings#settings).

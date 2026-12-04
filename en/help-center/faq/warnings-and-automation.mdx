@@ -41,6 +41,11 @@ description: "Understand PDA Assist warnings, alarm sound, and Automator templat
 | Can I check how often a rule would alert before saving it? | [Answer](/en/help-center/faq/warnings-and-automation#rule-trial) |
 | Why does the trial leave out some conditions or machines? | [Answer](/en/help-center/faq/warnings-and-automation#rule-trial-partial) |
 | Why can’t I choose someone to receive rule emails? | [Answer](/en/help-center/faq/warnings-and-automation#rule-email-person) |
+| Why does one notification list several machines? | [Answer](/en/help-center/faq/warnings-and-automation#bell-group) |
+| Does reading a notification tell others I am handling the alert? | [Answer](/en/help-center/faq/warnings-and-automation#bell-read) |
+| Can I assign a bell alert to several people as a ticket? | [Answer](/en/help-center/faq/warnings-and-automation#bell-ticket) |
+| Will turning off the bell stop my alert emails? | [Answer](/en/help-center/faq/warnings-and-automation#bell-hide) |
+| Can I be told when a booked machine stops sending data? | [Answer](/en/help-center/faq/warnings-and-automation#machine-no-data) |
 
 <a id="enable-warnings" />
 
@@ -258,3 +263,33 @@ Yes. Complete the draft and read **Trial: last 7 days** in the Automator review 
 ## Why can’t I choose someone to receive rule emails?
 
 Email and escalation choices include only people with confirmed email addresses. Ask the person to confirm their address, then choose them again. This also applies when the assistant fills in a rule. [Set recipients and escalation](/en/platform-intro/workflows/automator-rule-creation).
+
+<a id="bell-group" />
+
+## Why does one notification list several machines?
+
+Open alerts from the same Automator rule are grouped together. Expand the machine list to inspect each alert, or use **Acknowledge all** after checking the group. The badge counts unread entries, not machines. [Learn more](/en/platform-intro/pages/notifications).
+
+<a id="bell-read" />
+
+## Does reading a notification tell others I am handling the alert?
+
+No. Reading only clears your unread mark. Choose **Acknowledge** or **Acknowledge all** to show the other recipients you are handling it. Acknowledging does not resolve it. [Learn more](/en/platform-intro/workflows/handle-notifications).
+
+<a id="bell-ticket" />
+
+## Can I assign a bell alert to several people as a ticket?
+
+Yes. Choose **Create ticket**, tick one or more people and use the create button showing their count. Linked open alerts are acknowledged. Resolving or closing the ticket resolves them; reopening it reopens alerts resolved through that ticket. A continuing problem can alert again after a 30-minute quiet period. [Learn more](/en/platform-intro/workflows/handle-notifications).
+
+<a id="bell-hide" />
+
+## Will turning off the bell stop my alert emails?
+
+No. **Notification settings** only controls which kinds appear and count in your bell. An Admin changes recipients and emails in each Automator rule. Turning a kind back on shows recent entries again. [Learn more](/en/platform-intro/pages/notifications).
+
+<a id="machine-no-data" />
+
+## Can I be told when a booked machine stops sending data?
+
+Ask an Admin to create an Automator rule with **Machine sends no data**. It checks during a shift for sensors with their own power, or during a PDA booking for sensors powered by the machine. A machine that is simply switched off does not count. The template starts at 15 minutes. [Learn more](/en/platform-intro/workflows/automator-rule-creation#machine-no-data).

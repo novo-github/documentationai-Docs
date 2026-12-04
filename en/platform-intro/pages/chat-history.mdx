@@ -215,6 +215,46 @@ Select a document source in an answer to open the [Knowledge Base preview](/en/p
 
 Only you can see and search your private documents, including when you ask the assistant. Admins cannot see other people's private documents. Company documents follow your machine access; you always see your own documents. Opening a source still requires access to the document and the Knowledge Base page.
 
+<a id="assistant-import" />
+
+## Import Lists with the Assistant
+
+You need AI access and the same rights as when managing the list yourself. Attach an Excel or CSV file, or a photo of a paper list, and say which list you want to import. Supported lists are downtime reasons, Machine operator accounts, shift groups with shifts, products, tags and priority levels. Importing machines and PDA access templates is not supported.
+
+The plan shows new, changed, skipped and faulty rows, matched columns and defaults for missing information. Nothing changes until you use the import button showing the row count. **Review** opens the review panel; a floating chat folds into a bar while you check it.
+
+| Review area | What to check |
+| --- | --- |
+| **Columns** | Match each file column to the right information, or select **Not used**. |
+| **Machines in the file** | Match each distinct machine value once for all its rows. You can choose a machine, work center or hall, or **Not linked** to leave that link out. Choices used in the import are remembered for later imports. |
+| **New** / **Changes** | Check new records and old-to-new values. Shift-group imports can move machines from another group; this changes planned time and OEE from now on. |
+| **Skipped** | Read **Why**. For a row you skipped yourself, **Bring back** returns it for review. |
+| **Needs a fix** | Correct the highlighted value, use the offered value or choose **Skip row**. Unfixed rows are left out. |
+
+A downtime reason is not a planned stop unless the file says so. For photos, check every row. At least one row must be ready before you can import. A file can contain at most 2,000 data rows and 30 columns; a waiting plan expires after 24 hours. Only you can review or apply your plan.
+
+**Undo** is available for 24 hours after importing. It removes created records and restores changed ones, but keeps anything changed since the import. **Cancel** leaves the list unchanged. If a shift group has no linked machines, the assistant asks which machines should use it; review any later proposed moves before confirming. Follow [import a list](/en/platform-intro/workflows/assistant-import).
+
+<a id="routines" />
+
+## Let a Routine Check for You
+
+With AI access, ask for a recurring task in chat, such as a handover summary 30 minutes before the early shift ends. The assistant proposes **When**, **What**, **Sends to**, **Only when changed**, **Answer mode** and **Costs**. **Keep** saves it; **Change something** lets you adjust the request first.
+
+Find saved routines under **Routines** on the AI chats page, above the ordinary chats. They do not also appear in the recent-chat list. Each has its own chat. Runs keep working while the page is closed, follow your access and only read information. They cannot change records or search the web. Results appear in that chat and in [Notifications](/en/platform-intro/pages/notifications); email is optional.
+
+Schedules use the company’s time zone, selected weekdays, fixed times or a time relative to a shift. A day without that shift is skipped. Change checks can watch late orders, stops without reasons, tickets or Automator alerts, at least an hour apart during shifts. Ticket checks follow tickets assigned to you or created by you by default, including those in progress. Automator checks follow alerts you received by default. Ask for a different scope if needed; your access still applies.
+
+Open the routine to pause or resume it, **Show details**, **Edit in chat** or **Run now**. Changes proposed in chat need **Keep** again. **Run now** shows live progress and reports the current open items even if nothing changed; it also tells you when nothing is open. It adds no bell entry. Wait for a running check to finish before starting another.
+
+Scheduled checks with nothing new send no notification. Consecutive quiet checks share one line with a start time and count. The bell keeps the newest result for each routine. **This month** shows the routine’s runs and checks.
+
+You can have up to 10 active or paused routines. Runs stop while your account or company is inactive or you lack AI access; demo companies do not run routines. Deleting a routine deletes its runs; its chat stays. Follow [create and manage a routine](/en/platform-intro/workflows/assistant-routines).
+
+## Manage Conversation Titles and Stars
+
+Chat rows show a title and time. Open the row’s three-dot menu for **Star**, **Remove star**, **Rename** or **Delete**. Choose **Rename** and edit the title in the box that opens.
+
 ## Main Entities
 
 - Chat Conversation

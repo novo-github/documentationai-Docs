@@ -40,3 +40,10 @@ Eine aktivierte, gespeicherte Regel prüft die gewählten Maschinen und erzeugt 
 Erscheint kein Alarm, prüfen Sie Regelstatus, Maschinen, aktive Tage, Schichten, benötigte Daten und Mindestdauer. Eine Vorlage allein ist keine gespeicherte Regel. Werden Optionen nicht geladen, wählen Sie **Erneut versuchen**. Erscheint ein Alarm ohne E-Mail, prüfen Sie die Empfänger. Bleibt die Eskalationsmail aus, prüfen Sie auch die Eskalationsempfänger.
 
 Ein Ereignis zu bestätigen und es zu lösen sind unterschiedliche Aktionen. [Automator](/de/platform-intro/pages/automator) erklärt Reaktionszeiten und Ereignisdetails. Die [Betriebsdatenerfassung](/de/platform-intro/pages/data-acquisition) erklärt Produktionsmeldungen.
+<a id="machine-no-data" />
+
+## Eine Regel für fehlende Maschinendaten erstellen
+
+Wähle als Admin die Vorlage oder Kennzahl **Maschine sendet keine Daten**. Die Vorlage beginnt bei 15 Minuten ohne Daten und läuft täglich. Prüfe Maschinen, Grenzwert, Tage und Empfänger und speichere. Bei eigener Stromversorgung werden Sensoren während einer Schicht geprüft, bei Stromversorgung durch die Maschine während einer BDE-Buchung. Eine lediglich ausgeschaltete Maschine zählt nicht. Arbeitsplätze lösen nie aus. Diese Live-Bedingung lässt sich im Test mit vergangenen Daten nicht nachstellen.
+
+Empfänger erhalten Alarme in der Glocke und per E-Mail. Folge [Benachrichtigung bearbeiten](/de/platform-intro/workflows/handle-notifications), um einen Alarm zu bestätigen oder ein Ticket zu erstellen.

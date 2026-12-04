@@ -198,7 +198,7 @@ Finished or cancelled operations cannot be sent back. Without a hall, the button
 
 ## Interval Times and Timeline Display
 
-Planned stops have light diagonal stripes over their machine-state colour. Hover over the stop to read **Planned stop** beneath its reason. The mark describes the reason and remains visible even if planned stops are counted in OEE. Durations stay unchanged.
+Planned stops have light diagonal stripes over their machine-state colour. The stop’s tooltip shows **Planned stop · not counted in OEE** when planned stops are excluded, or **Planned stop · counted in OEE (Break settings)** when they count. The mark describes the reason and remains visible even if planned stops are counted in OEE. Durations stay unchanged.
 
 If the machine’s template switches off **Correct interval times and quantities**, the interval list is readable only and the edit icons are disabled. Hover over or tap an icon to read **Locked for this machine (PDA template).** Start and end times stay plain text. The editing steps below apply when corrections are allowed.
 
@@ -428,6 +428,14 @@ You can snooze one warning or choose **Snooze all**. Snoozing hides the warning 
 If sound is allowed and enabled for that warning, **Warning** plays two beeps and **Critical** three alternating high and low beeps. The alarm repeats while the warning is active and not snoozed. **Info** is always silent. Select **Enable sound** to turn sound on or **Mute** to silence it on your device. The browser needs a tap on the page before sound can start.
 
 Your Admin can limit sound to active shifts. This limits sound, not the warning display. See [Machine Configuration](/en/platform-intro/pages/machine-configuration) for delays, severity, sound, and copying settings.
+
+<a id="shift-end-reasons" />
+
+## Review Reasons Before the Shift Ends
+
+If an Admin enables **Reasons before the shift ends** for this machine, the PDA page asks about finished idle stops in this shift that still have no reason and meet the chosen minimum length. It shows up to 20 stops, oldest first, and waits while another PDA question is open. Stops already labelled as breaks are counted separately and do not need another choice.
+
+Check each time range and preselected suggestion. Use **Change** or **Choose** to select an available reason, then **Done** to return. Save with the button showing how many reasons will be saved. Suggestions are not saved on their own; unselected stops remain without a reason. **Later** closes the window and asks once more at shift end. After that, unanswered stops remain unknown in reports. Follow [review the shift’s missing reasons](/en/platform-intro/workflows/data-acquisition#shift-end-reasons).
 
 ## Main Entities
 

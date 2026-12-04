@@ -6,6 +6,74 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-03" description="v1.5.219" tags={["feature", "improvement", "fix"]}>
+  {/* commits: 5fd8b72a, 954bb0ab, 0df45858, 9ea03d3f, a46810d4, da21f8cb, e7cd8756, a1821d40, 59d9f867, 9bb56a9b, 11611b1e, 1dd24361, 4528f455, 2b5a6232, b514bc17, 8e298064, 3541479f, 590aee14, 2f26c2c2, a16974c5, 3d17a3cb, d30f5d3a, 2be524b0, 5e4e0604, 8b27182f, e5e585c8, cdac0704, 5b0055ea, 61b1e1a1, b1a7fa0e, 5c2968f0, 75c5c461, 208be94f, 915c915a, 24aaac7a, 5c96b739, b2f3dc56, e33ad768, b3edd35b, ff5e0f2a, e7e184f7, 26dd9ce2, b8887fbd, 1d2d8037, d894e824, afd441d1, 7252992b, 91354d67, 7a91da48, 9f12a9f0, 08301c9a, 1cf03f17, 2e391d89, 25f284b6, 94960c44, b9d95979, 9a064dea, 56894f1f, 858c8c45, 03d75f30, 80a5067f, 7c45d2a5, 48eaeab7, 4498f3f4, 1acb1d69, dc12380e, 3e4e1faf, 2edc1744, bbce7577, 09dbc80e, bd630ef7, 4028fcf8, 47f9f2b0, fad45f5c, 611bb829, 75a86cd0, da2df13f, 4f43180d, 4b408330, a35db75d, 72369e75, d269c4c9, ee135dac, fb3d772f, 16d76d21, f791bb2c, e3081238, b4198edc */}
+
+  **Release period:** November 28–December 3, 2026
+
+  ### New Features
+
+  #### [Let the assistant learn from your chats](/en/platform-intro/pages/user-profile#ai-memory)
+  {/* feature: assistant-foundation */}
+
+  **Learn from my chats** is on by default when memory is on. The assistant learns lasting work preferences from your new chat messages. Open your profile’s memory area to review **Saved**, **Learned** and **Work profile**. Only you can see these notes. You can stop learning without deleting them.
+
+  #### [Import a list and check it before saving](/en/platform-intro/pages/chat-history#assistant-import)
+  {/* feature: assistant-import */}
+
+  With AI access and permission to manage the list, attach an Excel or CSV file, or a photo of a paper list, in the assistant. It prepares downtime reasons, Machine operator accounts, shift groups, products, tags or priority levels for review. Choose **Review**, correct or skip rows, then use the import button showing the row count. Nothing changes before your click.
+
+  **Undo** is available for 24 hours; items changed since the import are kept. Follow [import a list with the assistant](/en/platform-intro/workflows/assistant-import).
+
+  #### [Receive recurring summaries without asking again](/en/platform-intro/pages/chat-history#routines)
+  {/* feature: assistant-routines */}
+
+  With AI access, ask for a recurring summary or a check for changes. Review its schedule and delivery, then choose **Keep**. Find it under **Routines** on the AI chats page. Runs only read information and can continue while the page is closed.
+
+  **Run now** shows progress in the routine’s chat. Scheduled checks with nothing new are grouped into a quiet line. Follow [create and manage a routine](/en/platform-intro/workflows/assistant-routines).
+
+  #### [Handle alerts and create tickets from the bell](/en/platform-intro/pages/notifications)
+  {/* feature: assistant-bell */}
+
+  Open the bell’s **Notifications**; on a phone, use the top bar’s three-dot menu. Automator alerts for one rule are grouped together. Use **Acknowledge all**, or expand the machines and handle individual alerts. Reading an entry does not acknowledge it. Routine results and tickets assigned to you also appear here.
+
+  Choose **Create ticket**, select one or more people and confirm with the button showing their count. Creating a ticket acknowledges linked alerts. Resolving or closing the ticket resolves them; reopening it reopens them. If the problem continues after closing, a new alert can appear after 30 minutes. Follow [handle a notification](/en/platform-intro/workflows/handle-notifications).
+
+  #### [Catch a machine that should be sending data](/en/platform-intro/pages/automator#machine-no-data)
+  {/* feature: machine-no-data */}
+
+  Admins can choose **Machine sends no data** in Automator. It checks during shifts for sensors with their own power, or during a PDA booking for sensors powered by the machine. A machine that is simply switched off does not count. The template starts at 15 minutes and runs every day; review and save it before it can alert.
+
+  #### [Add missing downtime reasons before leaving the shift](/en/platform-intro/pages/data-acquisition#shift-end-reasons)
+  {/* feature: shift-end-reasons */}
+
+  Admins can enable **Reasons before the shift ends** in **Machine Settings → PDA Assist**. It is off by default. The PDA page then lists qualifying stops without reasons shortly before the shift ends. Check the suggestions and save the selected reasons. **Later** asks once more at shift end; unanswered stops remain unknown in reports. Follow [review reasons before shift end](/en/platform-intro/workflows/data-acquisition#shift-end-reasons).
+
+  ### Improvements
+
+  #### [Create Machine operator accounts without email](/en/platform-intro/pages/admin-panel)
+  {/* feature: operator-email */}
+
+  Admins can now leave email empty for Machine operator accounts. They sign in on the PDA page with their username and PIN. Email is still required for Admin and User accounts. Follow [manage Machine operator accounts](/en/platform-intro/workflows/operator-management).
+
+  #### [Find chat actions in one menu](/en/platform-intro/pages/chat-history)
+  {/* feature: chat-list-menu */}
+
+  Open a conversation’s three-dot menu for **Star**, **Rename** and **Delete**. Rows show the title and time.
+
+  #### [Understand how planned stops change your figures](/en/platform-intro/pages/break-settings)
+  {/* feature: planned-stop-explanations */}
+
+  Planned-stop help and report notes explain when the time is excluded from availability and OEE. Timeline tooltips now say whether a planned stop counts under the current company setting. For example, 6 hours producing in an 8-hour shift with a 30-minute planned break gives 80% availability when excluded, or 75% when counted. A fully planned-stop shift shows 0% and is left out of report averages.
+
+  ### Fixes
+
+  #### [Read numbers and names in chat tables](/en/platform-intro/pages/chat-history)
+  {/* feature: chat-table-wrapping */}
+
+  Chat tables now wrap text between words, so narrow columns no longer split numbers and short names.
+</Update>
+
 <Update label="2026-12-03" description="v1.5.218" tags={["feature", "improvement", "fix"]}>
   {/* commits: 1c4488b9, dbcbe95e, 45a57f0c, b352e947, fd19bcab, 0989a176, 4f1a5b94, d07b7b7f, ee4aafe3, 87d2e7ac, 5a3f9fdc, 714c0ed6, f974dbe3, bc0e9247, b38b6e10, b2c5f386, b8136dd2, 558717a2, 26314e3f, 14ea853e, cc3ebe5b, 566e9498, 1b5f5784, c9d5ddd0, 07533925, 14e572a3, 25ada6ef, 5e374431, dcb7b5ab, f80c769d */}
 

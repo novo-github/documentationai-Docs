@@ -56,6 +56,7 @@ Imagine a machine observed over seven hours:
 | **Total** | **All four states in the selected period** | **7 hours** |
 
 The machine produces **100 units**: **95 good units** and **5 scrap units**. Preparation is also called setup; idle time and switched-off time are separate states.
+| Why does a fully planned-stop shift show 0% and disappear from averages? | [Answer](/en/help-center/faq/production-metrics#whole-shift-planned) |
 
 <a id="quality" />
 
@@ -332,3 +333,9 @@ Automatic break labelling only gives finished stops their reason. The running st
 ## Why did OEE change for past days?
 
 Past days follow the company’s planned-stop setting and each reason’s **Planned stop** setting. Changing the company switch shows on past days at once. Marking or unmarking a reason updates all past days that used it within minutes, newest days first. Reports already sent stay unchanged. See [planned-stop settings](/en/platform-intro/pages/break-settings#settings).
+
+<a id="whole-shift-planned" />
+
+## Why does a fully planned-stop shift show 0% and disappear from averages?
+
+With planned stops excluded, that shift has no planned production time. Its figures show 0% and report averages leave it out. Admins control exclusion in **Break settings**. [Learn more](/en/platform-intro/pages/break-settings#settings).

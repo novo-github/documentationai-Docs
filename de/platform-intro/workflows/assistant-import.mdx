@@ -1,0 +1,55 @@
+---
+title: "Liste mit dem Assistenten importieren"
+description: "Eine vorhandene Liste importieren, Änderungen prüfen und bei Bedarf zurücknehmen."
+---
+
+## Ziel
+
+Eine unterstützte Liste aus einer Datei anlegen oder aktualisieren, ohne jeden Eintrag einzeln einzugeben.
+
+## Bevor du beginnst
+
+<Callout kind="info" title="Zugriff für diesen Ablauf">
+Du benötigst KI-Zugang und dieselben Rechte wie beim eigenen Verwalten der Zielliste. Die meisten Verwaltungslisten benötigen einen Admin.
+</Callout>
+
+### Voraussetzungen
+
+Halte eine Excel- oder CSV-Datei oder ein Foto einer Papierliste bereit. Unterstützt: Stillstandsgründe, Konten für Maschinenbediener, Schichtgruppen mit Schichten, Produkte, Tags und Prioritätsstufen. Höchstens 2.000 Datenzeilen und 30 Spalten sind erlaubt.
+
+## Schritte
+
+<Steps>
+  <Step title="Datei anhängen und Importwunsch nennen" icon="arrow-right" title-type="p">
+    Öffne den Assistenten, hänge die Datei mit der Büroklammer an und schreibe etwa „Diese Stillstandsgründe importieren“. Nenne bei mehreren Blättern das gewünschte Blatt. Der Assistent bereitet einen Plan vor. Die Liste bleibt unverändert.
+  </Step>
+  <Step title="Plan prüfen" icon="arrow-right" title-type="p">
+    Wähle **Prüfen**. Kontrolliere **Spalten** und Vorgaben für fehlende Angaben, dann **Neu**, **Änderungen**, **Übersprungen** und **Zu korrigieren**. Ein Grund ist nur geplant, wenn die Datei dies angibt. Prüfe bei Fotos jede Zeile.
+  </Step>
+  <Step title="Maschinen zuordnen und Zeilen korrigieren" icon="arrow-right" title-type="p">
+    Ordne unter **Maschinen in der Datei** jeden Dateiwert einmal der richtigen Maschine, dem Arbeitsplatz oder der Halle zu. **Nicht verknüpfen** lässt die Zuordnung weg. Korrigiere markierte Werte oder übernimm den angebotenen Wert. **Zeile überspringen** lässt eine Zeile aus; **Zurückholen** holt selbst übersprungene Zeilen zurück. Prüfe Maschinenverschiebungen unter **Änderungen**: Eine neue Schichtgruppe ändert ab jetzt geplante Zeit und OEE.
+  </Step>
+  <Step title="Bereite Zeilen importieren" icon="arrow-right" title-type="p">
+    Lies die Anzahlen unten und verwende die Schaltfläche zum Importieren mit der Zeilenanzahl. Mindestens eine Zeile muss bereit sein. Nur bereite Zeilen werden importiert. Fehlerhafte und übersprungene bleiben aus. Prüfe die Abschlusszahlen. Beantworte bei Schichtgruppen ohne Maschinen die Nachfrage oder ordne Maschinen in deren Einstellungen zu.
+  </Step>
+  <Step title="Bei Bedarf rückgängig machen" icon="arrow-right" title-type="p">
+    Wähle innerhalb von 24 Stunden **Rückgängig** auf der abgeschlossenen Karte. Es entfernt angelegte Einträge und stellt geänderte wieder her. Seit dem Import erneut geänderte Einträge bleiben erhalten und werden im Ergebnis gezählt.
+  </Step>
+</Steps>
+
+## Entscheidungspunkte
+
+**Abbrechen** beendet den Vorgang ohne Änderungen. Lass unsichere Zeilen aus. Prüfe Schichtgruppenwechsel vor der Übernahme: Du kannst eine Maschine aus ihrer bisherigen Gruppe verschieben.
+
+## Erwartetes Ergebnis
+
+Die Liste enthält importierte Einträge und geprüfte Änderungen. Die Karte nennt importierte und ausgelassene Zeilen.
+
+## Häufige Probleme und Sonderfälle
+
+Ein wartender Plan läuft nach 24 Stunden ab. Bitte um einen neuen Plan. Hat er sich inzwischen geändert, prüfe ihn erneut. Fehlende Listenrechte verhindern den Import. Ist keine Zeile bereit, korrigiere eine Zeile oder hole eine zurück. Nach 24 Stunden ist Rückgängig nicht mehr verfügbar. Seit dem Import geänderte Einträge bleiben erhalten.
+
+## Verwandte Seiten
+
+- [KI-Assistent und Chats](/de/platform-intro/pages/chat-history)
+- [Benachrichtigungen](/de/platform-intro/pages/notifications)

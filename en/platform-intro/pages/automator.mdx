@@ -122,6 +122,18 @@ Follow [Create an Automator Rule](/en/platform-intro/workflows/automator-rule-cr
 
 If rule options fail to load, select **Retry**. If a rule no longer exists, return to the list and select an available rule.
 
+<a id="machine-no-data" />
+
+## Check Whether a Machine Should Be Sending Data
+
+Admins can choose **Machine sends no data**. The value is minutes without data, compared as at least the threshold. Sensors with their own power are checked during a shift. Sensors powered by the machine are checked while work is booked on the PDA page; silence before that booking does not count. A machine that is simply switched off, a work center or a machine without a sensor does not trigger this check. New data clears the condition.
+
+The **Machine sends no data** template starts at 15 minutes and runs every day. Review its scope, days, threshold and recipients before saving. A past-data trial cannot replay this live check. Follow [create a no-data rule](/en/platform-intro/workflows/automator-rule-creation#machine-no-data).
+
+## Receive and Handle Alerts in the Bell
+
+Selected recipients and escalation recipients also receive alerts in [Notifications](/en/platform-intro/pages/notifications), alongside email. Open alerts from the same rule are grouped together. Reading a notice does not acknowledge the alert. **Acknowledge** tells other recipients it is being handled. A ticket created from the entry acknowledges linked alerts, and its later resolution, closure or reopening updates those alerts.
+
 ## Related References
 
 - [Data Acquisition and PDA Assistant](/en/platform-intro/pages/data-acquisition)

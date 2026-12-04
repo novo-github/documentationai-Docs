@@ -276,6 +276,26 @@ An Admin must enable warnings for this machine first. Anyone with access to its 
   </Step>
 </Steps>
 
+<a id="shift-end-reasons" />
+
+## Review Reasons Before Shift End
+
+An Admin must enable **Reasons before the shift ends** in the machine’s **PDA Assist** settings first. Anyone with access to this machine’s PDA page can then review the window. It includes finished idle stops in this shift without reasons that reach the configured minimum duration.
+
+<Steps>
+  <Step title="Read the missing stops" icon="arrow-right" title-type="p">
+    When the window opens before shift end, check the times and lengths. It shows up to 20 stops, oldest first. Stops already labelled as breaks are counted separately.
+  </Step>
+  <Step title="Check suggestions and choose reasons" icon="arrow-right" title-type="p">
+    Check each preselected reason against what happened. Use **Change** or **Choose**, select one of this machine’s reasons, then **Done**. A suggestion alone saves nothing.
+  </Step>
+  <Step title="Save or answer later" icon="arrow-right" title-type="p">
+    Use the save button showing the number of selected reasons. The result confirms how many were saved. Unselected stops stay without a reason. **Later** closes the window and asks once more at shift end. Afterwards, unanswered stops remain unknown in reports.
+  </Step>
+</Steps>
+
+The window waits for other PDA questions to close. If another person already labelled a stop, it is left unchanged. If saving fails, try again. Ask an Admin to change the timing, minimum length or suggestion settings in [Machine Configuration](/en/platform-intro/pages/machine-configuration#shift-end-reasons).
+
 ## Decision Points
 
 - Whether the reason is for the current downtime or upcoming stops.

@@ -6,6 +6,74 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-03" description="v1.5.219" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
+  {/* commits: 5fd8b72a, 954bb0ab, 0df45858, 9ea03d3f, a46810d4, da21f8cb, e7cd8756, a1821d40, 59d9f867, 9bb56a9b, 11611b1e, 1dd24361, 4528f455, 2b5a6232, b514bc17, 8e298064, 3541479f, 590aee14, 2f26c2c2, a16974c5, 3d17a3cb, d30f5d3a, 2be524b0, 5e4e0604, 8b27182f, e5e585c8, cdac0704, 5b0055ea, 61b1e1a1, b1a7fa0e, 5c2968f0, 75c5c461, 208be94f, 915c915a, 24aaac7a, 5c96b739, b2f3dc56, e33ad768, b3edd35b, ff5e0f2a, e7e184f7, 26dd9ce2, b8887fbd, 1d2d8037, d894e824, afd441d1, 7252992b, 91354d67, 7a91da48, 9f12a9f0, 08301c9a, 1cf03f17, 2e391d89, 25f284b6, 94960c44, b9d95979, 9a064dea, 56894f1f, 858c8c45, 03d75f30, 80a5067f, 7c45d2a5, 48eaeab7, 4498f3f4, 1acb1d69, dc12380e, 3e4e1faf, 2edc1744, bbce7577, 09dbc80e, bd630ef7, 4028fcf8, 47f9f2b0, fad45f5c, 611bb829, 75a86cd0, da2df13f, 4f43180d, 4b408330, a35db75d, 72369e75, d269c4c9, ee135dac, fb3d772f, 16d76d21, f791bb2c, e3081238, b4198edc */}
+
+  **Release-Zeitraum:** 28. November–3. Dezember 2026
+
+  ### Neue Funktionen
+
+  #### [Der Assistent lernt aus deinen Chats](/de/platform-intro/pages/user-profile#ai-memory)
+  {/* feature: assistant-foundation */}
+
+  **Aus meinen Chats lernen** ist bei eingeschaltetem Gedächtnis standardmäßig an. Der Assistent lernt dauerhafte Arbeitsvorlieben aus deinen neuen Chatnachrichten. Prüfe im Gedächtnisbereich deines Profils **Gespeichert**, **Gelernt** und **Arbeitsprofil**. Nur du siehst diese Einträge. Du kannst das Lernen beenden, ohne sie zu löschen.
+
+  #### [Listen importieren und vor dem Speichern prüfen](/de/platform-intro/pages/chat-history#assistant-import)
+  {/* feature: assistant-import */}
+
+  Mit KI-Zugang und den Rechten zum Verwalten der Liste hänge im Assistenten eine Excel- oder CSV-Datei oder ein Foto einer Papierliste an. Er bereitet Stillstandsgründe, Konten für Maschinenbediener, Schichtgruppen, Produkte, Tags oder Prioritätsstufen zur Prüfung vor. Wähle **Prüfen**, korrigiere oder überspringe Zeilen und verwende die Schaltfläche zum Importieren mit der Zeilenanzahl. Erst dein Klick ändert etwas.
+
+  **Rückgängig** ist 24 Stunden verfügbar. Seitdem geänderte Einträge bleiben erhalten. Folge [Liste mit dem Assistenten importieren](/de/platform-intro/workflows/assistant-import).
+
+  #### [Wiederkehrende Zusammenfassungen erhalten](/de/platform-intro/pages/chat-history#routines)
+  {/* feature: assistant-routines */}
+
+  Bitte den Assistenten mit KI-Zugang um eine regelmäßige Zusammenfassung oder eine Prüfung auf Änderungen. Prüfe Zeitplan und Zustellung und wähle **Behalten**. Du findest die Routine unter **Routinen** auf der KI-Chatseite. Läufe lesen nur Informationen und laufen auch bei geschlossener Seite weiter.
+
+  **Jetzt ausführen** zeigt den Fortschritt im Chat der Routine. Geplante Prüfungen ohne Neuigkeiten erscheinen zusammengefasst in einer ruhigen Zeile. Folge [Routine erstellen und verwalten](/de/platform-intro/workflows/assistant-routines).
+
+  #### [Alarme in der Glocke bearbeiten und Tickets erstellen](/de/platform-intro/pages/notifications)
+  {/* feature: assistant-bell */}
+
+  Öffne über die Glocke **Benachrichtigungen**, auf einem Smartphone über das Dreipunktmenü der Kopfleiste. Automator-Alarme einer Regel erscheinen zusammengefasst. Wähle **Alle bestätigen** oder klappe die Maschinen auf und bearbeite einzelne Alarme. Lesen bestätigt keinen Alarm. Auch Ergebnisse deiner Routinen und dir zugewiesene Tickets erscheinen hier.
+
+  Wähle **Ticket erstellen**, markiere eine oder mehrere Personen und bestätige über die Schaltfläche mit deren Anzahl. Das Ticket bestätigt verknüpfte Alarme. Wenn du es löst oder schließt, werden diese erledigt; erneutes Öffnen öffnet sie wieder. Besteht das Problem weiter, kann nach 30 Minuten ein neuer Alarm erscheinen. Folge [Benachrichtigung bearbeiten](/de/platform-intro/workflows/handle-notifications).
+
+  #### [Fehlende Maschinendaten rechtzeitig bemerken](/de/platform-intro/pages/automator#machine-no-data)
+  {/* feature: machine-no-data */}
+
+  Admins können im Automator **Maschine sendet keine Daten** wählen. Bei Sensoren mit eigener Stromversorgung prüft die Regel während einer Schicht, bei Stromversorgung durch die Maschine während einer BDE-Buchung. Eine lediglich ausgeschaltete Maschine zählt nicht. Die Vorlage beginnt bei 15 Minuten und läuft täglich. Prüfe und speichere sie vor der Nutzung.
+
+  #### [Fehlende Stillstandsgründe vor Schichtende ergänzen](/de/platform-intro/pages/data-acquisition#shift-end-reasons)
+  {/* feature: shift-end-reasons */}
+
+  Admins können **Gründe vor Schichtende** unter **Maschineneinstellungen → BDE Assist** aktivieren. Voreingestellt ist die Funktion aus. Die BDE-Seite zeigt dann kurz vor Schichtende passende Stillstände ohne Grund. Prüfe Vorschläge und speichere die gewählten Gründe. **Später** fragt zum Schichtende noch einmal; unbeantwortete Stillstände bleiben in Berichten unbekannt. Folge [Gründe vor Schichtende prüfen](/de/platform-intro/workflows/data-acquisition#shift-end-reasons).
+
+  ### Verbesserungen
+
+  #### [Konten für Maschinenbediener ohne E-Mail anlegen](/de/platform-intro/pages/admin-panel)
+  {/* feature: operator-email */}
+
+  Admins können die E-Mail-Adresse bei Konten für Maschinenbediener leer lassen. Die Anmeldung auf der BDE-Seite erfolgt mit Benutzername und PIN. Für Admin und User bleibt eine E-Mail-Adresse erforderlich. Folge [Konten für Maschinenbediener verwalten](/de/platform-intro/workflows/operator-management).
+
+  #### [Chataktionen in einem Menü finden](/de/platform-intro/pages/chat-history)
+  {/* feature: chat-list-menu */}
+
+  Öffne das Dreipunktmenü eines Chats für **Markieren**, **Umbenennen** und **Löschen**. Die Zeilen zeigen Titel und Zeit.
+
+  #### [Die Wirkung geplanter Stillstände verstehen](/de/platform-intro/pages/break-settings)
+  {/* feature: planned-stop-explanations */}
+
+  Hilfe und Berichtshinweise erklären, wann geplante Stillstände aus Verfügbarkeit und OEE ausgeschlossen werden. Hinweise an der Zeitachse nennen jetzt, ob ein geplanter Stillstand mit der aktuellen Unternehmenseinstellung mitzählt. Beispiel: 6 Stunden Produktion in einer 8-Stunden-Schicht mit 30 Minuten geplanter Pause ergeben mit Ausschluss 80 % Verfügbarkeit, sonst 75 %. Eine vollständig geplante Stillstandsschicht zeigt 0 % und fehlt in Berichtsdurchschnitten.
+
+  ### Fehlerbehebungen
+
+  #### [Zahlen und Namen in Chattabellen lesen](/de/platform-intro/pages/chat-history)
+  {/* feature: chat-table-wrapping */}
+
+  Chattabellen brechen Text jetzt zwischen Wörtern um. Schmale Spalten teilen dadurch keine Zahlen und kurzen Namen mehr.
+</Update>
+
 <Update label="2026-12-03" description="v1.5.218" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
   {/* commits: 1c4488b9, dbcbe95e, 45a57f0c, b352e947, fd19bcab, 0989a176, 4f1a5b94, d07b7b7f, ee4aafe3, 87d2e7ac, 5a3f9fdc, 714c0ed6, f974dbe3, bc0e9247, b38b6e10, b2c5f386, b8136dd2, 558717a2, 26314e3f, 14ea853e, cc3ebe5b, 566e9498, 1b5f5784, c9d5ddd0, 07533925, 14e572a3, 25ada6ef, 5e374431, dcb7b5ab, f80c769d */}
 

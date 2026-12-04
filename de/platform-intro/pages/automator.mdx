@@ -122,6 +122,18 @@ Folgen Sie [Automator-Regel erstellen](/de/platform-intro/workflows/automator-ru
 
 Werden die Regeloptionen nicht geladen, wählen Sie **Erneut versuchen**. Existiert eine Regel nicht mehr, kehren Sie zur Liste zurück und wählen Sie eine verfügbare Regel.
 
+<a id="machine-no-data" />
+
+## Prüfen, ob eine Maschine Daten senden sollte
+
+Admins können **Maschine sendet keine Daten** wählen. Der Wert zählt Minuten ohne Daten und vergleicht sie mit mindestens dem Grenzwert. Sensoren mit eigener Stromversorgung werden während einer Schicht geprüft. Sensoren mit Stromversorgung durch die Maschine werden während einer BDE-Buchung geprüft; die stille Zeit vor Buchungsbeginn zählt nicht. Eine lediglich ausgeschaltete Maschine, ein Arbeitsplatz oder eine Maschine ohne Sensor löst diese Prüfung nicht aus. Neue Daten beenden die Bedingung.
+
+Die Vorlage **Maschine sendet keine Daten** beginnt bei 15 Minuten und läuft täglich. Prüfe vor dem Speichern Umfang, Tage, Grenzwert und Empfänger. Ein Test mit vergangenen Daten kann diese Live-Prüfung nicht nachstellen. Folge [Regel für fehlende Daten erstellen](/de/platform-intro/workflows/automator-rule-creation#machine-no-data).
+
+## Alarme in der Glocke empfangen und bearbeiten
+
+Gewählte Empfänger und Eskalationsempfänger erhalten Alarme zusätzlich zur E-Mail in [Benachrichtigungen](/de/platform-intro/pages/notifications). Offene Alarme derselben Regel erscheinen zusammengefasst. Lesen bestätigt keinen Alarm. **Bestätigen** zeigt anderen Empfängern, dass du dich kümmerst. Ein aus dem Eintrag erstelltes Ticket bestätigt verknüpfte Alarme. Lösen, Schließen oder erneutes Öffnen des Tickets aktualisiert auch diese Alarme.
+
 ## Verwandte Referenzen
 
 - [Betriebsdatenerfassung und BDE-Assistent](/de/platform-intro/pages/data-acquisition)

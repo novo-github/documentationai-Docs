@@ -1,0 +1,55 @@
+---
+title: "Create and Manage an Assistant Routine"
+description: "Schedule summaries or checks and review their results in a dedicated chat."
+---
+
+## Goal
+
+Receive a recurring summary or notice of changes without asking each time.
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+You need AI assistant access. You can manage only your own routines; runs follow your access to company information.
+</Callout>
+
+### Preconditions
+
+Know what the assistant should check, the machines or hall, and when. For shift-relative schedules, the shift and shift group must exist. You can have up to 10 active or paused routines.
+
+## Steps
+
+<Steps>
+  <Step title="Ask for a recurring task" icon="arrow-right" title-type="p">
+    In a chat, ask for a task with its schedule, such as “Every working day, 30 minutes before the early shift ends, summarize this hall for handover.” For change checks, say what should change, such as new tickets or orders expected to miss delivery.
+  </Step>
+  <Step title="Review and keep the routine" icon="arrow-right" title-type="p">
+    Check **When**, **What**, **Sends to**, **Only when changed**, **Answer mode** and **Costs**. Ask for optional email if needed. Choose **Change something** to adjust the request, or **Keep** to save. Nothing runs from an unsaved proposal.
+  </Step>
+  <Step title="Open the routine’s chat" icon="arrow-right" title-type="p">
+    On the AI chats page, open **Routines** and select its name. Read the next run and **Show details** for the schedule. Results collect here even when you leave the page. A scheduled result also appears in the bell; quiet checks share a line and send no notice.
+  </Step>
+  <Step title="Try it and adjust it" icon="arrow-right" title-type="p">
+    Choose **Run now** to see progress and the current result. It reports all current open items for a change check, even without a new change. It adds no bell notice. **Edit in chat** starts a change request; check the new card and choose **Keep**.
+  </Step>
+  <Step title="Pause or remove the routine" icon="arrow-right" title-type="p">
+    Use the routine’s on/off control to pause or resume it. To remove it, choose the delete action and confirm. Its runs are deleted with it; the chat stays.
+  </Step>
+</Steps>
+
+## Decision Points
+
+Use a fixed time or a time relative to a shift. Schedules use company time; days without the chosen shift are skipped. A change check runs at least an hour apart during shifts. Ticket and Automator checks follow your own items by default; ask for the intended scope explicitly.
+
+## Expected Result
+
+A saved routine has its own chat, next run and results. Its runs only read information and never apply changes or search the web.
+
+## Common Problems and Edge Cases
+
+A missing shift can pause a routine; change its schedule. Inactive accounts or companies and accounts without AI access do not run routines. Demo companies are skipped. A failed run leaves a message and waits for the next scheduled time.
+
+## Related Pages
+
+- [AI Assistant & Chats](/en/platform-intro/pages/chat-history)
+- [Notifications](/en/platform-intro/pages/notifications)

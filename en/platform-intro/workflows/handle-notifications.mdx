@@ -1,0 +1,55 @@
+---
+title: "Handle a Notification or Create a Ticket"
+description: "Review alerts, acknowledge responsibility and assign follow-up work from the bell."
+---
+
+## Goal
+
+Handle a notification and, when needed, turn it into a ticket for one or more people.
+
+## Before You Begin
+
+<Callout kind="info" title="Workflow access">
+Admin, User and Machine operator can use their own bell entries. Opening linked pages follows your existing access. AI access is not required for the bell.
+</Callout>
+
+### Preconditions
+
+Have an Automator alert naming you as a recipient, a routine result or a ticket assigned to you.
+
+## Steps
+
+<Steps>
+  <Step title="Open your notifications" icon="arrow-right" title-type="p">
+    Open the bell in the top bar. On a phone, choose **Notifications** from its three-dot menu. Choose **All** or **Unread**, and read the entry. In its three-dot menu, **Why am I seeing this?** explains the source.
+  </Step>
+  <Step title="Check machines and acknowledge" icon="arrow-right" title-type="p">
+    For a grouped Automator entry, expand the machine list and read each alert. Use its **Acknowledge** action, or **Acknowledge all** for the entry. Other recipients see the acknowledgement. Marking it read alone does not acknowledge it.
+  </Step>
+  <Step title="Create and assign follow-up work" icon="arrow-right" title-type="p">
+    If a ticket is needed and **Create ticket** is offered, select it. Search and tick one or more people, then choose the create button showing the count. The ticket takes its title and details from the entry. Closing the picker leaves it uncreated.
+  </Step>
+  <Step title="Follow the linked ticket" icon="arrow-right" title-type="p">
+    Choose **View** beside the ticket line. Resolve or close the ticket when the work is finished; linked alerts resolve immediately. Reopening the ticket reopens alerts resolved through it. If the problem persists after closing, another alert can appear after 30 minutes.
+  </Step>
+  <Step title="Adjust what appears in your bell" icon="arrow-right" title-type="p">
+    Open **Notification settings**. Use **Show in the bell** for each kind. Turning it off hides entries and removes them from the unread count; email delivery and the underlying rules or routines continue.
+  </Step>
+</Steps>
+
+## Decision Points
+
+Acknowledge when you take responsibility; it is not resolution. Create a ticket when work needs people and tracking. Read the individual machine details before acknowledging a whole group.
+
+## Expected Result
+
+Other recipients see the alert’s current handling state. If created, the ticket shows its number, people and status in the entry.
+
+## Common Problems and Edge Cases
+
+Another person may already have handled an alert; refresh and read its current state. Only one linked ticket can remain open for an entry at a time. Routine tickets have no alerts to synchronize. The bell is hidden in full-screen PDA mode and on public hall displays. New alerts in an existing group make it unread again. Entries expire after 30 days.
+
+## Related Pages
+
+- [AI Assistant & Chats](/en/platform-intro/pages/chat-history)
+- [Notifications](/en/platform-intro/pages/notifications)

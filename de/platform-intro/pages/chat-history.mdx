@@ -215,6 +215,46 @@ Wählen Sie eine Dokumentquelle in einer Antwort, um die [Vorschau in der Wissen
 
 Nur Sie können Ihre privaten Dokumente sehen und durchsuchen, auch wenn Sie den Assistenten fragen. Admins sehen keine privaten Dokumente anderer Personen. Für Firmendokumente gelten Ihre Maschinenrechte; Ihre eigenen Dokumente sehen Sie immer. Zum Öffnen einer Quelle benötigen Sie weiterhin Zugriff auf das Dokument und die Wissensdatenbank.
 
+<a id="assistant-import" />
+
+## Listen mit dem Assistenten importieren
+
+Du benötigst KI-Zugang und dieselben Rechte wie beim eigenen Verwalten der Liste. Hänge eine Excel- oder CSV-Datei oder ein Foto einer Papierliste an und nenne die gewünschte Liste. Unterstützt werden Stillstandsgründe, Konten für Maschinenbediener, Schichtgruppen mit Schichten, Produkte, Tags und Prioritätsstufen. Maschinen und BDE-Zugriffsvorlagen kannst du so nicht importieren.
+
+Der Plan zeigt neue, geänderte, übersprungene und fehlerhafte Zeilen, zugeordnete Spalten und Vorgaben für fehlende Angaben. Erst die Schaltfläche zum Importieren mit der Zeilenanzahl ändert etwas. **Prüfen** öffnet die Prüfung. Ein schwebender Chat verkleinert sich dabei zu einer Leiste.
+
+| Prüfbereich | Was du prüfst |
+| --- | --- |
+| **Spalten** | Ordne jeder Dateispalte die richtige Angabe zu oder wähle **Nicht verwendet**. |
+| **Maschinen in der Datei** | Ordne jeden unterschiedlichen Maschinenwert einmal für alle zugehörigen Zeilen zu. Wähle Maschine, Arbeitsplatz oder Halle oder lass mit **Nicht verknüpfen** die Zuordnung weg. Im Import verwendete Entscheidungen werden für spätere Importe gemerkt. |
+| **Neu** / **Änderungen** | Prüfe neue Einträge und alte und neue Werte. Ein Schichtgruppenimport kann Maschinen aus einer anderen Gruppe verschieben. Das ändert ab jetzt geplante Zeit und OEE. |
+| **Übersprungen** | Lies **Warum**. Mit **Zurückholen** nimmst du selbst übersprungene Zeilen wieder in die Prüfung auf. |
+| **Zu korrigieren** | Korrigiere markierte Werte, übernimm den angebotenen Wert oder wähle **Zeile überspringen**. Fehlerhafte Zeilen werden ausgelassen. |
+
+Ein Stillstandsgrund ist nur dann geplant, wenn die Datei dies angibt. Prüfe bei Fotos jede Zeile. Mindestens eine Zeile muss zum Importieren bereit sein. Eine Datei darf höchstens 2.000 Datenzeilen und 30 Spalten enthalten. Ein wartender Plan läuft nach 24 Stunden ab. Nur du kannst deinen Plan prüfen oder anwenden.
+
+**Rückgängig** ist nach dem Import 24 Stunden verfügbar. Es entfernt angelegte Einträge und stellt geänderte wieder her; seitdem erneut geänderte Einträge bleiben erhalten. **Abbrechen** lässt die Liste unverändert. Fehlen einer Schichtgruppe Maschinen, fragt der Assistent nach der Zuordnung. Prüfe spätere vorgeschlagene Verschiebungen vor dem Bestätigen. Folge [Liste importieren](/de/platform-intro/workflows/assistant-import).
+
+<a id="routines" />
+
+## Eine Routine für dich prüfen lassen
+
+Bitte den Assistenten mit KI-Zugang im Chat um eine wiederkehrende Aufgabe, etwa eine Übergabe 30 Minuten vor Ende der Frühschicht. Die Karte nennt **Wann**, **Was**, **Geht an**, **Nur bei Änderung**, **Antwortmodus** und **Kosten**. **Behalten** speichert sie. Mit **Etwas ändern** passt du zuerst den Wunsch an.
+
+Gespeicherte Routinen stehen unter **Routinen** auf der KI-Chatseite über den gewöhnlichen Chats. Sie erscheinen nicht zusätzlich in der Liste der letzten Chats. Jede hat einen eigenen Chat. Läufe arbeiten bei geschlossener Seite weiter, beachten deinen Zugriff und lesen nur Informationen. Sie ändern keine Einträge und suchen nicht im Internet. Ergebnisse stehen im Chat und in [Benachrichtigungen](/de/platform-intro/pages/notifications). E-Mail ist optional.
+
+Zeitpläne verwenden die Zeitzone des Unternehmens, gewählte Wochentage, feste Uhrzeiten oder einen Zeitpunkt relativ zur Schicht. Tage ohne diese Schicht werden übersprungen. Prüfungen auf Änderungen können verspätete Aufträge, Stillstände ohne Grund, Tickets oder Automator-Alarme verfolgen, während Schichten mit mindestens einer Stunde Abstand. Ticketprüfungen folgen standardmäßig deinen erstellten oder dir zugewiesenen Tickets, auch in Bearbeitung. Automator-Prüfungen folgen standardmäßig den von dir empfangenen Alarmen. Bitte bei Bedarf um einen anderen Umfang; dein Zugriff gilt weiterhin.
+
+Öffne die Routine zum Pausieren oder Fortsetzen, für **Details anzeigen**, **Im Chat ändern** oder **Jetzt ausführen**. Im Chat vorgeschlagene Änderungen benötigen erneut **Behalten**. **Jetzt ausführen** zeigt den Fortschritt und meldet aktuell offene Einträge auch ohne Änderung. Es meldet auch, wenn nichts offen ist. Der Lauf erzeugt keinen Glockeneintrag. Warte auf das Ende einer laufenden Prüfung, bevor du erneut startest.
+
+Geplante Prüfungen ohne Neuigkeiten senden keine Benachrichtigung. Aufeinanderfolgende ruhige Prüfungen teilen sich eine Zeile mit Beginn und Anzahl. Die Glocke behält das neueste Ergebnis je Routine. **Diesen Monat** zeigt die Läufe und Prüfungen der Routine.
+
+Du kannst bis zu 10 aktive oder pausierte Routinen haben. Bei inaktivem Konto oder Unternehmen oder fehlendem KI-Zugang laufen sie nicht. Demounternehmen führen keine Routinen aus. Löschen entfernt die Routine und ihre Läufe; der Chat bleibt. Folge [Routine erstellen und verwalten](/de/platform-intro/workflows/assistant-routines).
+
+## Chattitel und Markierungen verwalten
+
+Chatzeilen zeigen Titel und Zeit. Im Dreipunktmenü findest du **Markieren**, **Markierung entfernen**, **Umbenennen** und **Löschen**. Wähle **Umbenennen** und bearbeite den Titel im geöffneten Eingabefeld.
+
 ## Hauptentitäten
 
 - Chat-Konversation
@@ -240,4 +280,3 @@ Nur Sie können Ihre privaten Dokumente sehen und durchsuchen, auch wenn Sie den
 - [Den KI-Assistenten zu einer Datei fragen](/de/platform-intro/workflows/chat-attachments)
 
 - [Kanban-Tickets verwalten](/de/platform-intro/workflows/kanban-ticket-management)
-
