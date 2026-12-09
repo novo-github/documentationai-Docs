@@ -1,13 +1,13 @@
 ---
 title: "Trend Analysis"
-description: "A report page for tracking how machine-related metrics change across a broader date range."
+description: "Understand the typical machine run lengths for each hour across the chosen days."
 ---
 
 ## Overview
 
 **Access:** Admin or Page Access `reports_trend`, with relevant Machine Access. [Roles and access](/en/platform-intro/concepts/roles-and-access).
 
-Reveal whether performance is improving, worsening, or staying stable over time.
+See the typical pattern for each hour across the chosen days; compare two periods to see change over time.
 
 Users open it from the Reports section in the main navigation.
 
@@ -36,9 +36,19 @@ In the machine picker, choose **Select all** in the first row or use a hall’s 
 - Use **Filter out 0 values** to leave zero values out of each hourly average.
 - Use the page to support continuous-improvement or investigation work.
 
+## Read the trend chart
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841058743-tuvqpckpm0k-docs-chart-help-reports-trend-chart-en-56246d82.png" alt="Five days of runs and the five levels of one hourly box" width={344} height={266} />
+
+A run is an uninterrupted stretch that ends at each stop and at the full hour; the chart groups runs from all chosen days by hour of day.
+From top to bottom, the five levels are **Longest (max)**, **3 of 4 shorter than (Q3)**, **Typical (median)**, **1 of 4 shorter than (Q1)** and **Shortest (min)**; the line is the typical run and the box holds the middle half of runs.
+A low line means production keeps breaking off in that hour; a tall box means the hour varies from day to day.
+Compare hours around shift starts, breaks and handovers to find where to look first.
+During working hours, aim for a line near 60 minutes and a small box, so the machine runs through consistently.
+
 ## Trends and Report Archive
 
-Trend Analysis examines KPIs across days; Timeline Analysis examines states within a period. Compare the same machines, date range, and **All Day / Planned** scope. **AVL** is Availability and **PRO** Performance, using Watchmen's definitions in [calculations](/en/platform-intro/concepts/calculations).
+Trend Analysis shows typical run lengths per hour across the chosen days, rather than a sequence of dates; compare two periods to see change. Timeline Analysis examines states within a period. Compare the same machines, date range, and **All Day / Planned** scope. **AVL** is Availability and **PRO** Performance, using Watchmen's definitions in [calculations](/en/platform-intro/concepts/calculations).
 
 Admins can open **Report archive** with the archive button next to the **Timeline** / **Trend** switch at the top of the page to find, download, or rebuild weekly, monthly, and export reports. If an export takes longer than usual, it appears in the archive when ready. Other users do not see the archive and should try the export again later. See [Report Archive](/en/platform-intro/pages/report-archive) for status meanings, filters, and email information.
 
@@ -55,7 +65,7 @@ Reports marked **Version 2** in the archive use the new workbook with targets, s
 ## Outcomes and Limits
 
 ### Common Outcomes
-- Users identify whether a problem is recent, recurring, or getting worse.
+- You find hours with repeated interruptions and compare periods to check improvements.
 
 ### Limits and Empty States
 - Very short date windows reduce the value of a trend page.

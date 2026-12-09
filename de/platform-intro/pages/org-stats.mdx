@@ -28,6 +28,48 @@ User öffnen diese Seite über die Hauptnavigation, wenn ihre Rolle es zulässt.
 
 Beschriftungen, Einheiten, Zahlen und Beträge folgen Ihrer Oberflächensprache, und sowohl **Umsatz zurückgewonnen** als auch Stundenbeträge im Formular zum Bearbeiten des Unternehmens auf dieser Seite verwenden die Unternehmenswährung.
 
+**Live-Auslastung** ist der Anteil jetzt produzierender Maschinen, kein Zeitraumdurchschnitt. Arbeitsplätze sind aus Sensoranalysen ausgeschlossen. **OEE**, **AVL** und **PRO** verwenden Watchmen-Definitionen; PRO bedeutet Leistung.
+
+## Diagramme lesen
+
+Jedes Diagramm hat ein ⓘ neben seinem Titel mit einem Beispiel und einem Ziel, das du anstreben kannst.
+
+**Analyse der Stillstandszeiten (gelabelt)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841130436-eb6e1h7mhuo-docs-chart-help-reports-timeline-chart-reasons-de-7b496db6.png" alt="Zeit und Anzahl je Stillstandsgrund" width={344} height={120} />
+
+Die Balken zeigen die Zeit je Stillstandsgrund, die Anzahlen zeigen Fälle und der Ring zeigt Anteile. Verringere den größten vermeidbaren Grund von Monat zu Monat.
+
+**Live-Status**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841137681-plxvow4zcup-docs-chart-help-org-stats-chart-live-de-51a6b10e.png" alt="Drei von vier Maschinen produzieren" width={344} height={120} />
+
+Die Anzeige zeigt den Anteil produzierender Maschinen; unbekannte Zustände zählen zur Gesamtzahl. Dein Ziel ist, dass für Produktion eingeplante Maschinen nach der Übergabe laufen.
+
+**Wirkung in diesem Zeitraum**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841145149-uucudem4wc-docs-chart-help-org-stats-chart-impact-de-b20e1017.png" alt="Leerlauf über dem Ziel und sein geschätzter Wert" width={344} height={120} />
+
+**Ausfallzeit reduziert** ist Leerlauf über den Maschinenzielen aus **Bewertungen**; **Umsatz zurückgewonnen** bewertet diese Stunden mit dem Stundenerlös aus dem Firmenprofil, während **noch erreichbar** und **Workflow-Zeit gespart** Schätzungen sind. Halte Material vor dem Start der nächsten Charge bereit.
+
+**Verbrauchsbewertung** / **Verlustbewertung**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841152410-7gsidnlly06-docs-chart-help-org-stats-chart-consumption-rating-de-7d4792d7.png" alt="Energie im Vergleich zu den Zielwerten" width={344} height={120} />
+
+Die Werte vergleichen Verbrauch und Leerlaufenergie mit den Maschinenzielen für erfasste Stunden einschließlich Auszeit: Bis 100 % sind sie grün, darüber rot. Halte den Verbrauch innerhalb realistischer Ziele für die geleistete Arbeit.
+
+**Werks-OEE**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841159477-yqqztqnud8-docs-chart-help-org-stats-chart-plant-oee-de-1aa001d4.png" alt="OEE des Werks je Zeitraum" width={344} height={120} />
+
+Die Balken zeigen Maschinenmittel je Tag, Woche oder Monat; OEE multipliziert Verfügbarkeit und Leistung mit einer Qualität von 95 %. Prüfe Spannmittel vor dem Start, damit weniger Korrekturstopps die nächste Charge unterbrechen.
+
+**CO2-Emissionen in Tonnen**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841166876-v2mk679whj-docs-chart-help-org-stats-chart-co2-trend-de-9a5298fa.png" alt="Geschätzte CO₂-Emissionen je Zeitraum" width={344} height={120} />
+
+Jeder Balken zeigt geschätzte CO₂-Tonnen je Tag, Woche oder Monat für die gewählten Schichten. Schalte ungenutzte Verbraucher ab, um die Emissionen bei vergleichbarer Arbeit zu senken.
+
 ## Was Sie tun können
 
 - Vergleichen Sie die Produktionsleistung über den ausgewählten Zeitraum oder die ausgewählte Schicht.
@@ -37,17 +79,9 @@ Beschriftungen, Einheiten, Zahlen und Beträge folgen Ihrer Oberflächensprache,
 
 ## Momentaufnahme, Rückgewinnung und Potenzial verstehen
 
-**Live-Auslastung** ist der Anteil jetzt produzierender Maschinen, kein Zeitraumdurchschnitt. Arbeitsplätze sind aus Sensoranalysen ausgeschlossen. **OEE**, **AVL** und **PRO** verwenden Watchmen-Definitionen; PRO bedeutet Leistung.
+**Ausfallzeit reduziert** ist Leerlauf über den Leerlaufzielen aus Maschineneinstellungen → **Bewertungen**. **Umsatz zurückgewonnen** bewertet diese Stunden mit dem Stundenerlös aus dem Firmenprofil. **noch erreichbar** und **Workflow-Zeit gespart** sind Schätzungen. Nutze die bebilderte Erklärung oben, um diese Werte zu prüfen.
 
-| Bezeichnung | Bedeutung |
-| --- | --- |
-| **Ausfallzeit reduziert** | Verringerter Leerlauf über der maschineneigenen Referenz der besten Tage, basierend auf den niedrigsten 25 % Leerlaufrate; nicht der gesamte Leerlauf. |
-| **Umsatz zurückgewonnen** | Verringerte Leerlaufstunden × **Geschätzter Stundenumsatz**. Bereits erzielter Wert, keine Prognose. |
-| **noch erreichbar** | Aktuelle Kosten verschwendeter Energie plus Wert der Rückgewinnung der Hälfte der übrigen Leerlaufstunden. Ein Teil des Leerlaufs ist unvermeidbar. |
-| **Produktionsschichten gewonnen** | Zurückgewonnene Zeit in Schichten zu 8 Stunden. |
-| **Workflow-Zeit gespart** | Wirkungskennzahl mit hier nicht belegter genauer Formel. |
-
-**Beispiel:** 4 zurückgewonnene Stunden × 100 €/h ergeben 400 € zurückgewonnenen Wert und eine halbe 8-Stunden-Schicht. Nicht jede Leerlaufstunde ist vermeidbarer Verlust. [Berechnungen](/de/platform-intro/concepts/calculations#organization-impact) erklärt die Kennzahlen gemeinsam.
+Unter [Berechnungen](/de/platform-intro/concepts/calculations#organization-impact) findest du Erklärungen zu den Wirkungskennzahlen.
 
 ## Energie, Nachhaltigkeit und Zielwerte
 

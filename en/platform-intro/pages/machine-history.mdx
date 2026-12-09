@@ -28,6 +28,42 @@ Users usually reach it from the Machine Details page.
 
 When the sensor sends no signal for more than 20 minutes, the last state counts only until the last signal. For a [sensor powered by the machine](/en/platform-intro/pages/machine-configuration), that silent time counts as **Off**.
 
+## Read the charts
+
+Every chart has an ⓘ beside its title with an example and what to aim for.
+
+**OEE, Availability, and Performance Analysis by Day/Shift**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841066500-ju6inpqhefj-docs-chart-help-machine-history-chart-metrics-en-b4fb2a53.png" alt="Daily availability, performance and OEE" width={344} height={120} />
+
+Compare availability, performance and OEE for each day and chosen shift. Aim for OEE at or above the target in machine settings → **Ratings** on most days.
+
+**Total Production, Idle, and Stop Time by Day/Shift**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841077869-dzdtfwacw3-docs-chart-help-reports-timeline-chart-times-en-2ba8ecb7.png" alt="Production, idle and off hours" width={344} height={120} />
+
+Each bar adds production, idle and off hours for a day or chosen shift: green is production, orange idle and red off. Aim for little idle or off time during working hours.
+
+**Energy Consumption and Waste Analysis by Day/Shift**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841085858-omwmap4lyeo-docs-chart-help-reports-timeline-chart-energy-en-329cc7e4.png" alt="Consumption includes idle energy" width={344} height={120} />
+
+Consumption estimates energy used during production, preparation and idle time; wastage is the idle energy already included in that total. Aim to reduce idle energy by switching unused machines off outside shifts.
+
+**Orders**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841094932-v07e6bg26t-docs-chart-help-machine-history-chart-orders-en-cfe9df83.png" alt="Booked intervals and the machine-state strip" width={344} height={120} />
+
+Each bar is a booked interval of an operation; wider bars mean longer intervals, including pauses. Aim to complete operations within the planned time without extra intervals to catch up.
+
+**Machine states**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841102520-qdr2mtuf8pj-docs-chart-help-machine-history-chart-states-en-3846df14.png" alt="Machine states over time" width={344} height={120} />
+
+The strip shows production in green, idle in orange and off in red. Aim for longer green stretches during work, with fewer interruptions.
+
+For the hourly trend chart at the bottom of the page, see [read the trend chart](/en/platform-intro/pages/trend-analysis#read-the-trend-chart).
+
 ## What You Can Do
 
 - Change the review period; the charts follow your latest selection even if you change it while data is loading.

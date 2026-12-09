@@ -28,6 +28,48 @@ Users open it from the main navigation when the role allows it.
 
 Labels, units, numbers and amounts follow your interface language, and both **Revenue Recovered** and hourly amounts in the form for editing the company on this page use the company’s currency.
 
+**Live Utilization** is the share of machines producing right now, not an average for the period. Work centers are excluded from sensor analytics. **OEE**, **AVL**, and **PRO** use Watchmen's definitions; PRO means Performance.
+
+## Read the charts
+
+Every chart has an ⓘ beside its title with an example and what to aim for.
+
+**Downtime Analysis (labeled)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841126592-smvzdxbjang-docs-chart-help-reports-timeline-chart-reasons-en-b6f77d7f.png" alt="Time and occurrences by downtime reason" width={344} height={120} />
+
+Bars show time by downtime reason, counts show occurrences, and the ring shows shares. Aim to reduce the biggest avoidable reason month by month.
+
+**Live Status**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841134275-0n95oyd44ok-docs-chart-help-org-stats-chart-live-en-800fb875.png" alt="Three of four machines producing" width={344} height={120} />
+
+The gauge shows the producing share of machines, including unknown states in the total. Aim for machines scheduled to produce to be running after the handover.
+
+**Impact This Period**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841141570-rl1cn6gncx-docs-chart-help-org-stats-chart-impact-en-0cf3e8cb.png" alt="Idle time above target and its estimated value" width={344} height={120} />
+
+**Downtime Reduced** is idle time above the machines’ idle targets in **Ratings**, and **Revenue Recovered** values those hours at the hourly revenue from the company profile; **still reachable** and **Workflow Time Saved** are estimates. Aim to have material ready before the next batch starts.
+
+**Consumption Rating** / **Wastage Rating**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841148697-jfqrr2awqqo-docs-chart-help-org-stats-chart-consumption-rating-en-d59dd700.png" alt="Energy use compared with targets" width={344} height={120} />
+
+These compare consumption and idle energy with the machines’ targets for recorded hours, including off time: at or below 100% is green, above is red. Aim to stay within realistic targets for the work being done.
+
+**Production Plant OEE**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841155952-3t51l8hynzf-docs-chart-help-org-stats-chart-plant-oee-en-3804bcf8.png" alt="Plant OEE by period" width={344} height={120} />
+
+The bars show machine averages per day, week or month; OEE multiplies availability and performance by a quality of 95 %. Aim to check fixtures before production so fewer adjustment stops interrupt the next batch.
+
+**CO2 Emissions in tons**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841163152-pc6rdwlwyc-docs-chart-help-org-stats-chart-co2-trend-en-a46a3ff5.png" alt="Estimated CO₂ emissions by period" width={344} height={120} />
+
+Each bar shows estimated CO₂ tonnes per day, week or month for the chosen shifts. Aim to remove unused loads so emissions fall for comparable work.
+
 ## What You Can Do
 
 - Compare production performance across the selected period or shift.
@@ -37,17 +79,9 @@ Labels, units, numbers and amounts follow your interface language, and both **Re
 
 ## Understand Snapshot, Recovery, and Remaining Potential
 
-**Live Utilization** is the share of machines producing right now, not an average for the period. Work centers are excluded from sensor analytics. **OEE**, **AVL**, and **PRO** use Watchmen's definitions; PRO means Performance.
+**Downtime Reduced** is idle time above the machines’ idle targets in machine settings → **Ratings**. **Revenue Recovered** values those hours at the hourly revenue from the company profile. **still reachable** and **Workflow Time Saved** are estimates. Use the illustrated explanation above to review these figures.
 
-| Label | Meaning |
-| --- | --- |
-| **Downtime Reduced** | Idle time reduced above each machine's best-days baseline, based on the lowest 25% idle rate; not all idle time. |
-| **Revenue Recovered** | Reduced idle hours × Hourly Revenue. Already recovered value, not a forecast. |
-| **Still reachable** | Current wasted-energy cost plus value of recovering half the remaining idle hours. Some idle time is unavoidable. |
-| **Production shifts recovered** | Recovered time in shifts of 8 hours. |
-| **Workflow Time Saved** | Impact indicator whose exact formula is not established here. |
-
-**Example:** 4 recovered hours × €100/h gives €400 recovered value and half an 8-hour shift. Do not interpret every idle hour as avoidable loss. [Calculations](/en/platform-intro/concepts/calculations#organization-impact) explains the figures together.
+[Calculations](/en/platform-intro/concepts/calculations#organization-impact) explains the impact figures.
 
 ## Energy, Sustainability, and Targets
 

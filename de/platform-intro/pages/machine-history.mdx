@@ -28,6 +28,42 @@ Die **Maschinenhistorie** zählt jetzt die Zeit seit dem letzten Zustandswechsel
 
 Sendet der Sensor länger als 20 Minuten kein Signal, zählt der letzte Zustand nur bis zum letzten Signal. Bei einem [Sensor mit Stromversorgung über die Maschine](/de/platform-intro/pages/machine-configuration) zählt diese Zeit ohne Signal als **Aus**.
 
+## Diagramme lesen
+
+Jedes Diagramm hat ein ⓘ neben seinem Titel mit einem Beispiel und einem Ziel, das du anstreben kannst.
+
+**OEE, Verfügbarkeit und Leistungsanalyse je Tag/Schicht**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841071626-lfk46cg545-docs-chart-help-machine-history-chart-metrics-de-6d584b21.png" alt="Tägliche Verfügbarkeit, Leistung und OEE" width={344} height={120} />
+
+Vergleiche Verfügbarkeit, Leistung und OEE je Tag und gewählter Schicht. Dein Ziel ist eine OEE meist am oder über dem Sollwert aus Maschineneinstellungen → **Bewertungen**.
+
+**Gesamtproduktions-, Leerlauf- und Stillstandszeit je Tag/Schicht**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841082067-n3j8p6g5oqm-docs-chart-help-reports-timeline-chart-times-de-b5bb69aa.png" alt="Produktions-, Leerlauf- und Ausstunden" width={344} height={120} />
+
+Jeder Balken summiert Produktions-, Leerlauf- und Ausstunden je Tag oder gewählter Schicht: Grün bedeutet Produktion, Orange Leerlauf und Rot Aus. Halte Leerlauf und Auszeit während der Arbeit möglichst klein.
+
+**Energieverbrauchs- und -verschwendungsanalyse je Tag/Schicht**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841090277-6ugeaip5o0h-docs-chart-help-reports-timeline-chart-energy-de-90811219.png" alt="Verbrauch einschließlich Leerlaufenergie" width={344} height={120} />
+
+Der Verbrauch schätzt die Energie für Produktion, Vorbereitung und Leerlauf; die Verschwendung ist die darin bereits enthaltene Leerlaufenergie. Schalte ungenutzte Maschinen außerhalb der Schichten ab, damit die Leerlaufenergie sinkt.
+
+**Aufträge**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841098773-8k5k7835w7o-docs-chart-help-machine-history-chart-orders-de-0041fb08.png" alt="Gebuchte Intervalle und Maschinenzustände" width={344} height={120} />
+
+Jeder Balken ist ein gebuchtes Intervall eines Arbeitsgangs; breiter bedeutet länger, einschließlich Pausen. Schließe Arbeitsgänge in der geplanten Zeit ab, ohne zusätzliche Intervalle zum Aufholen.
+
+**Maschinenzustände**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841107592-d79i1a1weom-docs-chart-help-machine-history-chart-states-de-d399f6ab.png" alt="Maschinenzustände im Zeitverlauf" width={344} height={120} />
+
+Der Streifen zeigt Produktion in Grün, Leerlauf in Orange und Aus in Rot. Strebe längere grüne Abschnitte während der Arbeit mit weniger Unterbrechungen an.
+
+Zum stündlichen Trend-Diagramm unten auf der Seite findest du eine Erklärung unter [Trend-Diagramm lesen](/de/platform-intro/pages/trend-analysis#trend-diagramm-lesen).
+
 ## Was Sie tun können
 
 - Ändern Sie den Betrachtungszeitraum; die Diagramme folgen Ihrer letzten Auswahl, auch wenn Sie diese während des Ladens ändern.

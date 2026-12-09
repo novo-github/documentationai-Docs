@@ -30,6 +30,40 @@ Der Bericht zur Zeitleistenanalyse unter **Berichte** zählt über mehrere Tage 
 
 Wählen Sie in der ersten Zeile der Maschinenauswahl **Alle auswählen** oder mit dem Kästchen einer Halle deren Maschinen. Sie können Maschinen auch einzeln anhaken. Die Auswahl bleibt in einer Zeile und zeigt höchstens zwei Maschinenkennzeichnungen und +N für den Rest.
 
+## Diagramme lesen
+
+Jedes Diagramm hat ein ⓘ neben seinem Titel mit einem Beispiel und einem Ziel, das du anstreben kannst.
+
+**Zeitanalyse (Prod/Leerlauf/Stopp)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841082067-n3j8p6g5oqm-docs-chart-help-reports-timeline-chart-times-de-b5bb69aa.png" alt="Produktions-, Leerlauf- und Ausstunden" width={344} height={120} />
+
+Jeder Balken summiert Produktions-, Leerlauf- und Ausstunden je Tag oder gewählter Schicht: Grün bedeutet Produktion, Orange Leerlauf und Rot Aus. Halte Leerlauf und Auszeit während der Arbeit möglichst klein.
+
+**Täglicher Energieverbrauch & -verschwendung**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841090277-6ugeaip5o0h-docs-chart-help-reports-timeline-chart-energy-de-90811219.png" alt="Verbrauch einschließlich Leerlaufenergie" width={344} height={120} />
+
+Der Verbrauch schätzt die Energie für Produktion, Vorbereitung und Leerlauf; die Verschwendung ist die darin bereits enthaltene Leerlaufenergie. Schalte ungenutzte Maschinen außerhalb der Schichten ab, damit die Leerlaufenergie sinkt.
+
+**AVL / PRO / OEE**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841114885-a9jrm92ux3o-docs-chart-help-reports-timeline-chart-summary-de-4208d5d6.png" alt="Ringe mit Tagesdurchschnitten" width={344} height={120} />
+
+Die Ringe zeigen Tagesdurchschnitte für Verfügbarkeit, Leistung und OEE. Dein Ziel ist eine OEE im gewählten Zeitraum am oder über dem Maschinenziel.
+
+**Tägliche OEE, Leistung und Verfügbarkeit**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841122751-cv0n6834cs6-docs-chart-help-reports-timeline-chart-metrics-de-67619635.png" alt="Tägliche Mittelwerte der Maschinen" width={344} height={120} />
+
+Die Balken zeigen tägliche Maschinenmittel für OEE, Leistung und Verfügbarkeit. Dein Ziel ist eine OEE an den meisten Tagen am oder über dem Maschinenziel.
+
+**Analyse der Stillstandszeiten (gelabelt)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841130436-eb6e1h7mhuo-docs-chart-help-reports-timeline-chart-reasons-de-7b496db6.png" alt="Zeit und Anzahl je Stillstandsgrund" width={344} height={120} />
+
+Die Balken zeigen die Zeit je Stillstandsgrund, die Anzahlen zeigen Fälle und der Ring zeigt Anteile. Verringere den größten vermeidbaren Grund von Monat zu Monat.
+
 ## Was Sie tun können
 
 - Die Analyse auf bestimmte Maschinen und Daten eingrenzen.
@@ -66,7 +100,7 @@ Ihre Auswahl gilt nur für diesen Export. Version 2 enthält Zyklen, Stillstands
 
 ## Zustände, Gründe und Dauerklassen
 
-**Zeitleisten-Analyse** untersucht die Zustandszeitleiste eines Zeitraums; **Trend-Analyse** vergleicht Kennzahlentrends über Tage. Wechseln Sie zwischen den Berichtsansichten und gleichen Sie Maschinen-, Datums- und Schichtumfang ab.
+**Trend-Analyse** zeigt typische Lauflängen je Tagesstunde über die gewählten Tage.
 
 Stillstand bedeutet Leerlauf (orange) oder Aus (rot). **Analyse der Stillstandszeiten (gelabelt)** gruppiert ihn nach Gründen. Eine unbeschriftete Warnung zeigt fehlende Gründe. **Zeitspannen** sind Dauerklassen, etwa 1–5 oder 5–30 Minuten, für **Verteilung der Stillstandszeiten (Ganztägige Daten)**. **Fokusmodus umschalten** vergrößert die Analyse durch Ausblenden umliegender Bedienung.
 

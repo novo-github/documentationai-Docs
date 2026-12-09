@@ -30,6 +30,40 @@ In **Reports → Timeline**, a period of several days now includes time since th
 
 In the machine picker, choose **Select all** in the first row or use a hall’s checkbox to select that hall’s machines. You can also tick machines individually. The picker stays on one line and shows up to two machine chips and +N for the rest.
 
+## Read the charts
+
+Every chart has an ⓘ beside its title with an example and what to aim for.
+
+**Time Analysis (Prod/Idle/Stop)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841077869-dzdtfwacw3-docs-chart-help-reports-timeline-chart-times-en-2ba8ecb7.png" alt="Production, idle and off hours" width={344} height={120} />
+
+Each bar adds production, idle and off hours for a day or chosen shift: green is production, orange idle and red off. Aim for little idle or off time during working hours.
+
+**Daily Energy Consumption & Waste**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841085858-omwmap4lyeo-docs-chart-help-reports-timeline-chart-energy-en-329cc7e4.png" alt="Consumption includes idle energy" width={344} height={120} />
+
+Consumption estimates energy used during production, preparation and idle time; wastage is the idle energy already included in that total. Aim to reduce idle energy by switching unused machines off outside shifts.
+
+**AVL / PRO / OEE**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841111297-59149ivfp5d-docs-chart-help-reports-timeline-chart-summary-en-dec9961d.png" alt="Rings showing daily averages" width={344} height={120} />
+
+The rings show daily averages for availability, performance and OEE. Aim for OEE at or above the machine target over the chosen period.
+
+**Daily OEE, Performance & Availability**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841118640-3sk4kfha16y-docs-chart-help-reports-timeline-chart-metrics-en-43fec5d6.png" alt="Daily machine-average percentages" width={344} height={120} />
+
+The bars show daily machine averages for OEE, performance and availability. Aim for OEE at or above the machine target on most days.
+
+**Downtime Analysis (labeled)**
+
+<Image src="https://blob-cdn.documentation.ai/org-29d2be8c-cb7e-41f6-b034-2d24e627c4fa/doc-fa04d5db-e293-4657-aed3-4555437c770c/1796841126592-smvzdxbjang-docs-chart-help-reports-timeline-chart-reasons-en-b6f77d7f.png" alt="Time and occurrences by downtime reason" width={344} height={120} />
+
+Bars show time by downtime reason, counts show occurrences, and the ring shows shares. Aim to reduce the biggest avoidable reason month by month.
+
 ## What You Can Do
 
 - Narrow the analysis to specific machines and dates.
@@ -66,7 +100,7 @@ Your choice applies to this export only. Version 2 includes cycles, downtime rea
 
 ## States, Reasons, and Duration Buckets
 
-**Timeline Analysis** examines the state timeline of a period; **Trend Analysis** compares KPI trends across days. Switch between the Reports views and match their machine, date, and shift scope.
+**Trend Analysis** shows typical run lengths per hour across the chosen days.
 
 Downtime is Idle (orange) or Off (red). **Downtime Analysis (labeled)** groups it by assigned reason. An unlabeled warning means a reason is still missing. **Timeline ranges / Time range** are duration buckets, such as 1–5 or 5–30 minutes, used in **Idletime Distribution**. **Focus Mode** enlarges the analysis by hiding surrounding controls.
 
