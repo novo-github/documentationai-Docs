@@ -32,7 +32,8 @@ Admins can ask the assistant to create or edit a template in the chat. Describe 
 | Setting | Effect on Data Acquisition V3 |
 | --- | --- |
 | **Always shown** | Lists fields grouped like **Card Display Settings**. Adds fields to each person’s visible fields. These fields stay ticked and locked in **Card Display Settings**. Other fields remain optional. The order itself always stays visible. |
-| **Always highlighted** | Offers eight fields: **Order Date**, **Delivery Date**, **Order Notes**, **Work Order Notes**, **Product Description**, **Operation Description**, **Operation Notes**, and **Assignment Notes**. Adds highlights when those fields are shown. It does not make a hidden field visible. People can add other highlights but cannot remove these. |
+| **Always highlighted** | Keeps important visible card details highlighted for everyone, including planned dates, quantities, durations and scrap. People can add their own highlights. |
+| **Card layout** | Choose **Classic** or **Grid** for the selected machines, or **Personal choice** to let each person choose. |
 | **Use a fixed auto-refresh** | Refreshes orders and data every 1, 3, 5, or 10 minutes. Nobody can change that interval on the PDA page. |
 | **Use a fixed sorting** | Replaces personal sorting on these machines. Choose queue position or at least one sorting rule. With queue-position sorting, choose **Running and on-hold orders** (**Keep in place** / **At the top**) and **Orders waiting on a previous operation** (**Keep in place** / **At the bottom**). The PDA page shows the sorting for review only. |
 
@@ -52,8 +53,9 @@ Under **Allowed on the PDA page**, an on switch allows the action. All actions s
 
 | Switch | What switching it off changes |
 | --- | --- |
+| **Book material scrap** / **Book work scrap** | Switch off unused scrap types to simplify quantity booking, interval lists and cards. |
 | **Change the order status** | The status stays visible, but its menu cannot be opened. After **Stop**, **Complete** and **Keep on hold** still work when the planned quantity is reached. Reopening completed operations has its own switch. |
-| **Reopen completed operations** | Disables **Set on hold** in **Recently completed**. Handed-over parts still have no reopening button. The completed cards remain readable. This is allowed by default, including in existing templates. |
+| **Reopen completed operations** | Disables **Reopen (on hold)** in **Recently completed**. Handed-over parts still have no reopening button. The completed cards remain readable. This is allowed by default, including in existing templates. |
 | **Correct interval times and quantities** | The interval list stays readable. Edit icons stay visible but disabled; start and end times remain plain text. |
 | **Edit notes and order details** | You can read the order’s side panel but cannot edit its notes or details. **Save** stays visible and disabled, even when nothing has changed. |
 | **Tick off parts in the parts list** | Keeps the list visible, but prevents ticking or reopening parts on the PDA page. **Tick all** is unavailable there. Ticking in the Planner and order details stays possible. |
@@ -72,7 +74,7 @@ Admins choose the AI options under **AI on the PDA page**. Both switches are off
 | Switch | What switching it on allows |
 | --- | --- |
 | **Ask AI in the knowledge base tab** | Questions to the AI assistant inside **Knowledge Base**, for people with AI assistant access. |
-| **Fill in tickets with AI** | Shows the microphone on the **Add Ticket** card in the PDA page’s **Tickets** tab for people with AI assistant access who may create tickets. They speak, check the filled-in ticket and create it themselves. [Follow the steps](/en/platform-intro/workflows/pda-ticket-voice). |
+| **Fill in tickets with AI** | Allows people with AI access to prepare ticket details using the PDA toolbar microphone. [Voice entry](/en/platform-intro/workflows/pda-ticket-voice). |
 
 Machines without a template have no AI in these places. With Knowledge Base access, you can still save notes, photos and files when AI is off. These switches do not change other pages. See [knowledge on the PDA page](/en/platform-intro/pages/data-acquisition#knowledge).
 

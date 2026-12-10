@@ -1,5 +1,5 @@
 ---
-title: "Manage Kanban Tickets"
+title: "Manage Tickets"
 description: "Track operational tickets through open, in-progress, resolved, and closed states."
 ---
 
@@ -10,13 +10,13 @@ Create, review, update, and move support tickets through their working states.
 ## Before You Begin
 
 <Callout kind="info" title="Workflow access">
-- Required access: Admin or Page Access `tickets`.
-- Entry points: `/ticket-kanban`
+- Required access: Admins and Users with ticket-page access; Machine operators with **Ticket board** enabled on their account.
+- Entry points: **Ticket board**
 </Callout>
 
 With AI access, ask in the chat to create a ticket or change a named ticket’s details and add a comment. The chat stays beside the ticket panel. Check the values before **Save for me**. Follow [fill in a form with the assistant](/en/platform-intro/workflows/ai-guided-forms).
 
-Begin on the [Kanban page](/en/platform-intro/pages/kanban).
+Begin on the [Ticket board page](/en/platform-intro/pages/kanban).
 
 ### Preconditions
 - The user can view ticket data.
@@ -24,17 +24,17 @@ Begin on the [Kanban page](/en/platform-intro/pages/kanban).
 ## Steps
 
 <Steps>
-  <Step title="Open the kanban board" icon="arrow-right" title-type="p">
-    Open the kanban board.
+  <Step title="Open the ticket board" icon="arrow-right" title-type="p">
+    Open the ticket board.
   </Step>
   <Step title="Search or filter to find the right ticket set" icon="arrow-right" title-type="p">
     Search or filter to find the right ticket set.
   </Step>
   <Step title="Create a new ticket when a new issue needs tracking" icon="arrow-right" title-type="p">
-    Open a new ticket and enter its name and details. Use the microphones in the name and description fields if you prefer to speak. To link **Orders**, type at least 2 characters of the order number and choose the right order. Check the details and press **Create Ticket**. To describe a whole ticket at the machine, follow [create a ticket by voice](/en/platform-intro/workflows/pda-ticket-voice).
+    Enter the ticket’s title and details, link the relevant **Order** and choose **Create Ticket**.
   </Step>
   <Step title="Open a ticket card to review details" icon="arrow-right" title-type="p">
-    Open a ticket card to review details such as description, assignee, tags, and due date. Assign people when creating the ticket or later. They receive a bell notice wherever the ticket was created; assigning it again brings the notice back to the top.
+    Open a card and tap the detail you want to change. Changes save as you edit; use **History** to read the conversation and add a comment.
   </Step>
   <Step title="Move the ticket to the next status as the work" icon="arrow-right" title-type="p">
     Move the ticket to the next status as the work progresses.
@@ -42,14 +42,20 @@ Begin on the [Kanban page](/en/platform-intro/pages/kanban).
   <Step title="Revisit resolved or closed tickets when follow-up" icon="arrow-right" title-type="p">
     Revisit resolved or closed tickets when follow-up is needed.
   </Step>
-  <Step title="Save or discard changes before leaving" icon="arrow-right" title-type="p">
-    If you leave with unsaved input, choose **Create ticket** for a new ticket or **Save** for an existing one. **Discard** removes the unsaved input; **Keep editing** returns you to it. Creating and saving wait for a running dictation to finish.
+  <Step title="Check the ticket before leaving" icon="arrow-right" title-type="p">
+    Check your changes before leaving the ticket.
   </Step>
 </Steps>
 
 ## Start from a Notification
 
 In the bell, select **Create ticket** on an Automator alert or routine result. Tick one or more people and use the create button showing the count. The ticket includes the entry’s details. Creating it acknowledges linked open alerts. Resolve or close the ticket after the work is finished to resolve those alerts. Reopening it, including from the archive, reopens alerts resolved through that ticket. Follow [handle a notification](/en/platform-intro/workflows/handle-notifications).
+
+<a id="handover-notes" />
+
+## Leave and Handle a Handover Note
+
+On the PDA page, choose **Tickets → Handover note**, describe the task and save. The next person finds open notes at the bottom of the content area. Choose **Mark in progress** to handle the task or **Mark resolved** when it is finished. Machine operators can use these notes without access to the full **Ticket board**.
 
 ## Decision Points
 
@@ -67,6 +73,6 @@ Tickets stay visible, prioritized, and organized by current working state.
 
 ## Related Pages
 
-- [Kanban](/en/platform-intro/pages/kanban)
+- [Ticket board](/en/platform-intro/pages/kanban)
 - [Knowledge Base](/en/platform-intro/pages/knowledge-base)
 - [Chat History](/en/platform-intro/pages/chat-history)

@@ -113,7 +113,7 @@ Bei **Dieser Arbeitsgang wurde inzwischen geändert. Die Liste wurde aktualisier
 3. Zum Korrigieren einer bestehenden Zuordnung öffnen Sie die Grundauswahl des Zeitraums. Wählen Sie einen verfügbaren Grund oder **Grund entfernen** zum Aufheben der Zuordnung.
 4. Wird der Grund wegen geänderter Verfügbarkeit abgelehnt, prüfen Sie die aktualisierte Liste und wählen Sie erneut. Fehlt der benötigte Grund, fragen Sie einen Admin. Die Maschine kann bewusst keine Gründe anbieten. Sie können erst einen wählen, wenn ein Admin diese Auswahl ändert. Siehe [Fragen zu Stillstandsgründen](/de/help-center/faq/downtime-reasons).
 
-Wählt der Maschinenbediener nach dem Ende des Stillstands einen Grund, ersetzt dieser den Pausengrund für den gesamten Stillstand. Das gilt auch, wenn der Stillstand um die Pause herum in Abschnitte aufgeteilt wurde. Abschnitte, deren Grund jemand von Hand gesetzt oder entfernt hat, behalten diese Auswahl. Das Setzen oder Entfernen eines Grundes von Hand schützt diese Auswahl vor automatischer Kennzeichnung.
+Hatte ein Stillstand mehrere Gründe, folge [Stillstand aufteilen](/de/platform-intro/workflows/data-acquisition#split-downtime).
 
 Ein vom Maschinenbediener gewählter oder von Hand gesetzter Grund hat Vorrang. Ist die [automatische Pausenkennzeichnung](/de/platform-intro/pages/break-settings) eingeschaltet, folgt der Grund einer passenden Pause. **Regeln für Stillstandsgründe** gelten für die übrige Zeit in Leerlauf oder Aus. Ohne passenden Grund bleibt die Zeit unbeschriftet. Siehe [automatische Regeln](/de/platform-intro/workflows/timeline-reason-creation#automatische-regeln).
 
@@ -230,20 +230,20 @@ Sie benötigen Zugriff auf die BDE-Seite dieser Maschine. Ihre Vorlage muss **Ab
 
 <Steps>
   <Step title="Finden Sie den abgeschlossenen Arbeitsgang" icon="arrow-right" title-type="p">
-    Wählen Sie die vierte Ansicht **Zuletzt abgeschlossen**. Prüfen Sie Auftrag, Arbeitsgangnummer, Produkt, Abschlusszeitpunkt und Mengen. Diese Karten sind nur lesbar. Wählen Sie auf der passenden Karte **Auf Wartestellung setzen**.
+    Wähle die vierte Ansicht **Zuletzt abgeschlossen**. Prüfe Auftrag, Arbeitsgangnummer, Produkt, Abschlusszeitpunkt und Mengen. Diese Karten sind nur lesbar. Wähle auf der passenden Karte **Wieder öffnen (Wartestellung)**.
   </Step>
   <Step title="Wählen Sie die Einreihung" icon="arrow-right" title-type="p">
     Wählen Sie unter **Einreihen** zwischen **Nach Firmensortierung**, **Ganz oben** und **Ganz unten**. Bei Firmensortierung lesen Sie die Regeln unter der Auswahl. Ohne gespeicherte Firmensortierung ist diese Möglichkeit nicht verfügbar. Ihre letzte erfolgreiche Auswahl bleibt gespeichert. Andernfalls ist die Firmensortierung vorausgewählt, falls vorhanden, sonst der Anfang. Prioritäten und Termine bleiben erhalten.
   </Step>
   <Step title="Bestätigen Sie das Wiederöffnen" icon="arrow-right" title-type="p">
-    Prüfen Sie den Arbeitsgang und wählen Sie **Auf Wartestellung setzen**. Soll er abgeschlossen bleiben, tippen Sie außerhalb der Bestätigung. Nach erfolgreichem Wiederöffnen verschwindet die Karte aus der abgeschlossenen Liste.
+    Prüfe den Arbeitsgang und wähle **Wieder öffnen (Wartestellung)**. Soll er abgeschlossen bleiben, tippe außerhalb der Bestätigung. Nach erfolgreichem Wiederöffnen verschwindet die Karte aus der abgeschlossenen Liste.
   </Step>
   <Step title="Zeigen Sie den wieder geöffneten Arbeitsgang an" icon="arrow-right" title-type="p">
     Wählen Sie in der Meldung **Anzeigen**. **Alle Offen** öffnet sich mit dem ausgewählten Arbeitsgang in Wartestellung. Sie können weitere Teile buchen. Die Kennzeichnung **Wieder geöffnet** und ihre Erklärung auf der BDE- oder Planerkarte zeigen Person, Zeitpunkt und Einreihung.
   </Step>
 </Steps>
 
-Ist der Arbeitsgang älter als die letzten fünf, suchen Sie ihn unter **Zeitfenster + Alle Status** und bitten Sie Ihre Planung um Hilfe beim Wiederöffnen. Ist **Auf Wartestellung setzen** gesperrt, lassen Sie die Vorlage von einem Admin prüfen. Bei übergebenen Anteilen benötigen Sie Ihre Planung. Unter [Zuletzt abgeschlossen](/de/platform-intro/pages/data-acquisition#recently-completed) finden Sie Einreihungsregeln und Anzeigegrenzen.
+Ist der Arbeitsgang älter als die letzten fünf, suche ihn unter **Zeitfenster + Alle Status** und bitte deine Planung um Hilfe beim Wiederöffnen. Ist **Wieder öffnen (Wartestellung)** gesperrt, lass die Vorlage von einem Admin prüfen. Bei übergebenen Anteilen brauchst du deine Planung. Unter [Zuletzt abgeschlossen](/de/platform-intro/pages/data-acquisition#recently-completed) findest du Einreihungsregeln und Anzeigegrenzen.
 
 ## Arbeit übernehmen, während des Laufs buchen und abschließen
 
@@ -295,6 +295,34 @@ Ein Admin muss **Gründe vor Schichtende** in den Einstellungen unter **BDE Assi
 </Steps>
 
 Das Fenster wartet auf das Schließen anderer BDE-Fragen. Hat jemand einen Stillstand bereits gekennzeichnet, bleibt er unverändert. Versuche bei fehlgeschlagenem Speichern erneut zu speichern. Bitte einen Admin um Änderungen an Zeitpunkt, Mindestdauer oder Vorschlägen in [Maschineneinstellungen](/de/platform-intro/pages/machine-configuration#shift-end-reasons).
+
+<a id="operator-change" />
+
+## Arbeit beim Personenwechsel fortführen
+
+Wähle **Stoppen und abmelden**, um die Arbeit zu beenden, oder **Abmelden, ohne das Intervall zu stoppen**, um es weiterlaufen zu lassen. Mit einer angebotenen Zeit wie **Ab 14:00 starten** erfasst du beim erneuten Start weitergeführte Arbeit lückenlos.
+
+<a id="split-downtime" />
+
+## Einen beendeten Stillstand aufteilen
+
+Nutze dies, wenn Teile eines Stillstands verschiedene Gründe hatten.
+
+<Steps>
+  <Step title="Den Stillstand öffnen" icon="arrow-right" title-type="p">
+    Tippe auf der BDE-Seite oder Maschinenseite auf den beendeten Stillstand und wähle **Stillstand aufteilen**.
+  </Step>
+  <Step title="Die Teile festlegen" icon="arrow-right" title-type="p">
+    Verschiebe die Griffe an die Zeiten, zu denen sich der Grund änderte; **+ Teil** ergänzt einen dritten Teil.
+  </Step>
+  <Step title="Gründe wählen und speichern" icon="arrow-right" title-type="p">
+    Wähle jeden Teil und seinen Grund, prüfe die Zeiten und wähle **Speichern**.
+  </Step>
+</Steps>
+
+## Das Layout der Arbeitsgangkarten wählen
+
+Wähle unter **Kartenanzeige-Einstellungen → Kartenlayout** zwischen **Klassisch** und **Raster** und speichere; frage einen Admin, wenn eine Vorlage die Auswahl festlegt.
 
 ## Entscheidungspunkte
 

@@ -21,8 +21,8 @@ This reference separates definitions visible in the platform from calculations t
 | --- | --- |
 | **AVL — Availability** | Production time / (production + preparation + idle + off time − excluded planned-stop time) × 100. |
 | **PRO — Performance** | (Production + preparation time) / (production + preparation + idle time − excluded planned idle time) × 100. Off time is excluded. |
-| **Quality** | The dashboard tooltip states **95%** and directs you to an admin to change it. The setting location and any automatic quantity-based replacement are not confirmed by the frontend reference. |
-| **OEE — Overall Equipment Effectiveness** | Availability ratio × Performance ratio × 0.95 × 100. Quality remains 95%. |
+| **Quality** | The machine’s quality value, 95% by default. Admins set **Basic Information → OEE calculation → Quality for OEE** in [machine settings](/en/platform-intro/pages/machine-configuration#oee-quality). |
+| **OEE — Overall Equipment Effectiveness** | Availability ratio × Performance ratio × configured quality ratio × 100. For 95% quality, the quality ratio is 0.95. |
 
 **Leave planned stops out of OEE** is on by default in [Break Settings](/en/platform-intro/pages/break-settings). With it on, idle and off time carrying a **Planned stop** reason is removed from the time used for availability and OEE; planned idle time is also removed from the time used for performance. Turn it off to include that time again. The settings apply to past days too. Recorded state times and downtime reason totals stay unchanged. Production and preparation during a break still count as running time. With no remaining time for a ratio, its value is zero.
 

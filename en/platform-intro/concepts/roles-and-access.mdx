@@ -22,11 +22,11 @@ Your role sets the outer limit of your access. **Page Access** and **Machine Acc
 | Access class | Pages |
 | --- | --- |
 | **Admin only** | Admin Panel, Organization Statistics / Org Stats, Leaderboard, Automator, Peak Optimizer, Machine Configuration. These cannot be granted to a User or Machine operator. |
-| **Grantable page access** | Orders & Products (`orders`), Alert Rules (`alert_rules`), Shift Planner (`scheduler`), Assignment Planner and Assignment Gantt (`assignment_planner`), ERP Uploads (`erp_uploads`), Kanban (`tickets`), Knowledge Base (`knowledge_base`), AI Chats / Chat History (`ai_chats`), Versus (`versus`), Timeline Analysis (`reports_timeline`), Trend Analysis (`reports_trend`). |
+| **Grantable page access** | Orders & Products, Alert Rules, Shift Planner, Assignment Planner and Assignment Gantt, ERP Uploads, Ticket board, Knowledge Base, AI Chats / Chat History, Versus, Timeline Analysis, Trend Analysis. |
 | **Available to Admin and User** | Machines and Hall Plan. Machine visibility still depends on Machine Access. |
 | **Personal and feedback pages** | User Profile, Feedback, and Roadmap are available to all roles. |
 
-A Machine operator cannot receive Orders & Products, Alert Rules, or Hall Plan even if a grantable-page list would otherwise include them. **Full Access** includes all grantable pages within the role; an empty selected-page list includes none. It does not turn a User into an Admin.
+Machine operators cannot open Hall Plan, Orders & Products, Alert Rules, planning pages, ERP uploads or the full Knowledge Base page. Admins separately allow **Ticket board** and **AI chats** on the Machine operator account. Machine-level tickets and knowledge stay available on the PDA page. [Manage access](/en/platform-intro/workflows/operator-management). **Full Access** includes all grantable pages within the role; an empty selected-page list includes none. It does not turn a User into an Admin.
 
 The Leaderboard may not appear in the sidebar for everyone. Ask an Admin if you cannot reach it.
 
@@ -38,7 +38,7 @@ Machine Access is independent of Page Access. An admin may grant all machines or
 
 **Example:** A planner with Assignment Planner access and only Machine A access can use the planning page for their permitted machine. Page access alone does not grant Machine B.
 
-**No machine access — contact admin** means your account has no accessible machines. Opening a page you are not permitted to use leads to **Access Restricted**.
+**No machine access — contact admin** means your account has no accessible machines. Machine operators return to the machine list when opening a blocked page. Other roles see **Access Restricted**.
 
 ## How Do I Get the Access I Need?
 

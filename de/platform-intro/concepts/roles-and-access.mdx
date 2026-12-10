@@ -22,11 +22,11 @@ Ihre Rolle setzt die grundsätzliche Zugriffsgrenze. **Seitenzugriff** und **Mas
 | Zugriffsklasse | Seiten |
 | --- | --- |
 | **Nur Admin** | Administrationsbereich, Organisationsstatistiken / Org Stats, Bestenliste, Automator, Peak Optimizer, Maschinenkonfiguration. Diese Seiten können Personen mit der Rolle User oder Maschinenbediener nicht freigegeben werden. |
-| **Freigebbarer Seitenzugriff** | Aufträge & Produkte (`orders`), Alarmregeln (`alert_rules`), Schichtplaner (`scheduler`), Zuweisungsplaner einschließlich Assignment Gantt (`assignment_planner`), ERP Uploads (`erp_uploads`), Kanban (`tickets`), Wissensdatenbank (`knowledge_base`), AI Chats / Chatverlauf (`ai_chats`), Versus (`versus`), Zeitleistenanalyse (`reports_timeline`), Trendanalyse (`reports_trend`). |
+| **Freigebbarer Seitenzugriff** | Aufträge & Produkte, Alarmregeln, Schichtplaner, Zuweisungsplaner einschließlich Assignment Gantt, ERP Uploads, Ticket-Board, Wissensdatenbank, AI Chats / Chatverlauf, Versus, Zeitleistenanalyse, Trendanalyse. |
 | **Für Admin und User verfügbar** | Maschinen und Hallenplan. Die sichtbaren Maschinen hängen weiterhin vom Maschinenzugriff ab. |
 | **Persönliche und Feedbackseiten** | Benutzerprofil, Feedback und Roadmap sind für alle Rollen verfügbar. |
 
-Ein Maschinenbediener erhält nie Aufträge & Produkte, Alarmregeln oder Hallenplan, auch wenn eine Liste freigebbarer Seiten sie sonst enthalten würde. **Full Access** umfasst alle innerhalb der Rolle freigebbaren Seiten; eine leere Auswahlliste umfasst keine. Ein User wird dadurch nicht zum Admin.
+Maschinenbediener können Hallenplan, Aufträge & Produkte, Alarmregeln, Planungsseiten, ERP-Uploads und die vollständige Wissensdatenbank nicht öffnen. Admins geben **Ticket-Board** und **KI-Chats** im Maschinenbedienerkonto getrennt frei. Maschineneigene Tickets und Wissen bleiben auf der BDE-Seite verfügbar. [Zugriff verwalten](/de/platform-intro/workflows/operator-management). **Full Access** umfasst alle innerhalb der Rolle freigebbaren Seiten; eine leere Auswahlliste umfasst keine. Ein User wird dadurch nicht zum Admin.
 
 Die Bestenliste erscheint möglicherweise nicht bei allen Personen in der Seitenleiste. Fragen Sie einen Admin, wenn Sie die Seite nicht erreichen können.
 
@@ -38,7 +38,7 @@ Maschinenzugriff ist unabhängig vom Seitenzugriff. Ein Admin kann alle Maschine
 
 **Beispiel:** Ein Planer mit Zugriff auf den Zuweisungsplaner und nur auf Maschine A kann die Planungsseite für seine freigegebene Maschine nutzen. Seitenzugriff allein gibt Maschine B nicht frei.
 
-**Kein Maschinenzugriff** bedeutet, dass Ihrem Konto keine erreichbaren Maschinen zugewiesen sind. Beim Öffnen einer nicht freigegebenen Seite erscheint **Zugriff eingeschränkt**.
+**Kein Maschinenzugriff** bedeutet, dass deinem Konto keine erreichbaren Maschinen zugewiesen sind. Maschinenbediener kehren beim Öffnen einer gesperrten Seite zur Maschinenliste zurück. Andere Rollen sehen **Zugriff eingeschränkt**.
 
 ## Wie erhalte ich den benötigten Zugriff?
 

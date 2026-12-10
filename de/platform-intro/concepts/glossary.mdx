@@ -354,6 +354,10 @@ PDA und BDE bezeichnen dieselbe Bedienseite zum Starten von Arbeit und Buchen vo
 
 ## C
 
+### Kartenlayout
+
+Wähle in den **Kartenanzeige-Einstellungen** **Klassisch** für die vertraute Anordnung oder **Raster** für gruppierte Werte und Mengenfortschritt. [Kartenlayouts](/de/platform-intro/pages/data-acquisition#card-layout).
+
 ### Darf verschoben werden / Einplanen
 
 Entfernen Sie **Darf verschoben werden**, damit ein vorhandener Arbeitsgang im Vorschlag seinen genauen Warteschlangenplatz behält. Pool-Arbeitsgänge verwenden **Einplanen**. Entfernen Sie dies, bleibt der Arbeitsgang im Pool. Feste Regeln in **Plan verbessern** bieten keine Auswahl **Darf verschoben werden**.
@@ -443,6 +447,8 @@ Erkannte Zyklen ohne zugehöriges erfasstes Arbeitsintervall; helfen, Zählunter
 ### Cycles Per Product / Press per Product / Zyklen / Presshübe pro Produkt
 
 Anzahl der Maschinenzyklen für ein fertiges Produkt, unter **Presshübe pro Produkt** in [Aufträge & Produkte](/de/platform-intro/pages/orders-products). Beim [ERP-Import](/de/platform-intro/pages/erp-upload-planner#cycle-import) rechnet **Zyklen pro Produkt** Zyklusmengen und Zeiten in Produktmengen und Zeiten um, etwa bei 162 Blechen je Paket.
+
+Du kannst diesen Wert jetzt am Arbeitsgang festhalten; 0,5 bedeutet zwei Produkte je Hub.
 
 ## D
 
@@ -737,6 +743,10 @@ Ein Funkel-Symbol bedeutet, dass der Assistent das Feld oder den Bereich ausgef�
 
 ## H
 
+### Übergabe-Notiz
+
+Eine Aufgabe für die nächste Person an der Maschine, angelegt unter **Tickets → Übergabe-Notiz**. [Übergabe-Notizen](/de/platform-intro/pages/data-acquisition#handover-notes).
+
 ### Heute
 
 Im Hallenplan **V2** und **V3** zeigt **Heute** ohne zugewiesene Schichtgruppe die bearbeiteten und laufenden Arbeitsgänge von Mitternacht bis jetzt nach der Ortszeit des Unternehmens. **Keine Schichtgruppe: heute wird angezeigt** erklärt die fehlende vorherige Schicht in **V2**.
@@ -890,9 +900,9 @@ Gemeinsam an der Maschine angezeigte Notizen aus Auftrag, Arbeitsauftrag, Arbeit
 
 ## K
 
-### Kanban / Tickets
+### Ticket-Board / Tickets
 
-Ticketboard mit **Offen**, **In Bearbeitung**, **Gelöst**, **Geschlossen** und **Archiviert**. Tickets können mit Maschinen verknüpft, aber nicht in die Wissensdatenbank verschoben werden. Ticketnummern folgen einer gemeinsamen Nummernfolge je Unternehmen und werden nie erneut vergeben.
+Ticket-Board mit **Offen**, **In Bearbeitung**, **Gelöst**, **Geschlossen** und **Archiviert**. Tickets können mit Maschinen verknüpft, aber nicht in die Wissensdatenbank verschoben werden. Ticketnummern folgen einer gemeinsamen Nummernfolge je Unternehmen und werden nie erneut vergeben.
 
 [Mehr erfahren](/de/platform-intro/pages/kanban).
 
@@ -1255,7 +1265,7 @@ Die Importauswahl für Mengen und Zeiten als Text. **Automatisch** schätzt jede
 
 ### OEE / Overall Equipment Effectiveness / Gesamtanlageneffektivität
 
-Verfügbarkeitsverhältnis × Leistungsverhältnis × 95 % Qualität. Die Einstellungen für geplante Stillstände beeinflussen die Zeit für diese Verhältnisse. Die Watchmen-Zeitdefinitionen weichen von üblichen OEE-Definitionen ab.
+Verfügbarkeitsverhältnis × Leistungsverhältnis × eingestellte Qualität (standardmäßig 95 %). Die Einstellungen für geplante Stillstände beeinflussen die Zeit für diese Verhältnisse. Die Watchmen-Zeitdefinitionen weichen von üblichen OEE-Definitionen ab.
 
 [Mehr erfahren](/de/platform-intro/concepts/calculations#oee).
 
@@ -1580,9 +1590,7 @@ Anzahl von Einheiten. Unterscheiden Sie geplante, eingegebene, gezählte, gute u
 
 ### Quality / Qualität
 
-Der Dashboard-Tooltip nennt 95 % und verweist für Änderungen auf einen Admin. Automatische Ersetzung aus Mengen und der Einstellungsort sind unbestätigt.
-
-[Mehr erfahren](/de/platform-intro/concepts/calculations#oee).
+Der für die OEE verwendete Qualitätswert, standardmäßig 95 %. Admins stellen ihn unter **Grundinformationen → OEE-Berechnung → Qualität für OEE** ein. [Maschineneinstellungen](/de/platform-intro/pages/machine-configuration#oee-quality).
 
 ### Reihenfolge und Arbeitsgang-Priorität bleiben im Einklang
 
@@ -1886,6 +1894,10 @@ KI-Vorschläge für Importspalten, Maschinenzuordnungen und Einstellungen. **Sic
 [Mehr erfahren](/de/platform-intro/pages/erp-upload-planner#suggest-mapping).
 
 ## T
+
+### Soll-Hübe/Min.
+
+Die vorgesehene Pressengeschwindigkeit für einen Arbeitsgang. Trage **Soll-Hübe/Min.** neben den geplanten Zeiten ein oder importiere den Wert mit der Arbeit. [Arbeitsgangdetails](/de/platform-intro/pages/order-detail).
 
 <a id="rule-trial" />
 

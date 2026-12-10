@@ -6,6 +6,74 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-10" description="v1.5.232" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
+  {/* commits: c0d36aa5, e4e0e022, 676e030f, 372e8830, 0d9285e7, ed24b2bb, fed091c6, 151d8f6a, 98d9c34c, 333fd9ca, 7cd3c810, b9d15120, 268d46af, 0d63af6f, a6b4226a, 07385be7, 348f4e10, 1dbc1790, 53f05bc2, e060d2d4, cbd06a9a, c6f262d8, aec4a16e, 7ccfaf0a, bcfa7247, 5af52305, 6929d567, cab58a23, d7a5e656, c56184d9, 50f260a9, 73820b79, a301bba1, f2db1850, 7c5b615d, a9194018, 2f699073, 3dcfd2ed, facc532c, baad009c, 9bf4a4ba, aedc3cd4, 0c627e08, 4ac62486, 22fdaf06, dfcb48dd, 42a22fcd, 1043dc23, e26967f0, ec700969, a1659bb8, aab430bd, 261989c7, b0f8e1af, a295f6ac, b3f013f4, a557251f, ba2e14ff, ce8c64e2, cc37e028, fbff4a8a, fdce3140, c12091aa, 067fb39f, c6baa346, 361bdccd, 2a38dfd3, ebba11c0, 250fbd63, 11042fb9, 1243a4d9, cc740802, 4307f22a, d26b0442, 4734fa4a, bb92bc01, 1e0f1e0a, 9937f527, e75a2072, f56993f2, 836a9d95, f336ef06, 74e44e9d, 4b38fa47, ed7a0bc9, 5dcfcbea, c66f168a, 25e6c715, 1330713d, e46313dc, 8095e930, f235050f, e76b948d, 108ad928, 8325b287, 8a1e9064 */}
+
+  **Release-Zeitraum:** 8.–10. Dezember 2026
+
+  ### Neue Funktionen
+
+  #### [Arbeit beim Personenwechsel klar fortführen](/de/platform-intro/pages/data-acquisition#operator-change)
+  {/* feature: bde-operator-flow */}
+
+  Maschinenbediener können beim Wechsel **Stoppen und abmelden** oder **Abmelden, ohne das Intervall zu stoppen** wählen. Wird zum Beispiel **Ab 14:00 starten** angeboten, kannst du weitergeführte Arbeit lückenlos erfassen.
+
+  #### [Der nächsten Person eine klare Aufgabe hinterlassen](/de/platform-intro/pages/data-acquisition#handover-notes)
+  {/* feature: handover-notes */}
+
+  Hinterlasse auf der BDE-Seite über **Tickets → Übergabe-Notiz** eine Aufgabe für die nächste Person. **In Bearbeitung nehmen** zeigt, wer sich kümmert; **Als gelöst markieren** schließt die Aufgabe ab.
+
+  #### [Einen langen Stillstand mit mehreren Gründen erklären](/de/platform-intro/pages/data-acquisition#split-downtime)
+  {/* feature: downtime-split */}
+
+  Gib Teilen eines Stillstands eigene Gründe, damit die Aufzeichnung den tatsächlichen Ablauf zeigt. Tippe auf der BDE-Seite oder Maschinenseite auf einen beendeten Stillstand und wähle **Stillstand aufteilen**.
+
+  #### [Pressenvorgaben bei der Arbeit behalten](/de/platform-intro/pages/order-detail)
+  {/* feature: operation-target-strokes */}
+
+  Halte **Soll-Hübe/Min.** und **Zyklen pro Produkt** am Arbeitsgang fest, damit Planung und Schichtleitung die vorgesehene Pressengeschwindigkeit sehen. Beide Werte lassen sich auch über den ERP-Upload-Planer importieren.
+
+  #### [Die OEE-Qualität je Maschine einstellen](/de/platform-intro/pages/machine-configuration#oee-quality)
+  {/* feature: machine-quality-factor */}
+
+  Admins können die Qualität jeder Maschine unter **Grundinformationen → OEE-Berechnung → Qualität für OEE** einstellen. Der Standardwert ist 95 %.
+
+  #### [Arbeitsgangkarten leichter lesen](/de/platform-intro/pages/data-acquisition#card-layout)
+  {/* feature: bde-card-layout */}
+
+  Wähle in den **Kartenanzeige-Einstellungen** unter **Kartenlayout** die Option **Raster** für übersichtlich gruppierte Werte und sichtbaren Mengenfortschritt. Mit **Klassisch** behältst du die vertraute Anordnung.
+
+  ### Verbesserungen
+
+  #### [Tickets leichter finden und bearbeiten](/de/platform-intro/pages/kanban)
+  {/* feature: ticket-drawer */}
+
+  **Ticket-Board** (bisher **Ticket-Kanban**) und BDE-Seite zeigen übersichtlichere Karten, damit du Aufgaben und zuständige Personen leichter findest. Bearbeite Ticketangaben direkt oder sag „Ticket“ oder „Übergabe“ in das Mikrofon der BDE-Werkzeugleiste, um eine Aufgabe vorzubereiten.
+
+  #### [Maschinenbedienern den passenden Zugriff geben](/de/platform-intro/pages/admin-panel)
+  {/* feature: bde-operator-access */}
+
+  Admins können Maschinenbedienern mit **Maschine öffnet die BDE-Seite** den direkten Weg von der Maschinenliste zur BDE ermöglichen. **Ticket-Board** und **KI-Chats** lassen sich je Person getrennt freigeben.
+
+  #### [BDE-Buchungen und Karten übersichtlich halten](/de/platform-intro/pages/bde-access-templates)
+  {/* feature: bde-small-updates */}
+
+  Admins können ungenutzte Ausschussarten über **Materialausschuss buchen** und **Arbeitsausschuss buchen** in einer Vorlage ausblenden. Gespeicherte Hervorhebungen bleiben erhalten, damit wichtige Kartenangaben sofort auffallen.
+
+  #### [Bequemer auf der BDE-Seite arbeiten](/de/platform-intro/pages/data-acquisition)
+  {/* feature: pda-small-improvements */}
+
+  **Wieder öffnen (Wartestellung)** erklärt die Rückkehr abgeschlossener Arbeit klarer, und das ⓘ der Seite erläutert die vier Ansichten. Die obere Leiste bietet größere Schaltflächen und verzichtet auf die Glocke; bei vielen Arbeitsgängen lädt die BDE-Seite schneller.
+
+  ### Fehlerbehebungen
+
+  #### [Mehrere Teile je Hub richtig vergleichen](/de/platform-intro/pages/orders-products)
+  {/* feature: cycle-deviation-per-piece */}
+
+  Ein Hub mit mehreren Teilen lässt den Arbeitsgang nicht mehr langsamer als geplant erscheinen, weil die Zyklusabweichung jetzt Zeiten je Teil vergleicht.
+
+</Update>
+
 <Update label="2026-12-09" description="v1.5.229" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
   {/* commits: 4ca93ec2, 64673bd9, 006bc21b, 19657f5e, 0a070691, 39f5c679, f21339ef, ca7d0100, 57534c90, b0edc2ca, 60e03e1a, 8a0ffc69, 243dc7af, cbcde646, b80f465a, 4d700498, 7c514127, ac5512d7, 3b1ad609, c6049aca, 36ccbe54, b9d4eb7a, f11c1168, 7595a8db */}
 

@@ -160,7 +160,7 @@
                         "icon": "folder",
                         "pages": [
                           {
-                            "title": "Kanban",
+                            "title": "Ticket board",
                             "path": "en/platform-intro/pages/kanban",
                             "icon": "file-text"
                           },
@@ -473,12 +473,12 @@
                         "icon": "folder",
                         "pages": [
                           {
-                            "title": "Manage Kanban Tickets",
+                            "title": "Manage Tickets",
                             "path": "en/platform-intro/workflows/kanban-ticket-management",
                             "icon": "play-circle"
                           },
                           {
-                            "title": "Create a Ticket by Voice on the PDA Page",
+                            "title": "Create a Ticket or Handover Note by Voice on the PDA Page",
                             "path": "en/platform-intro/workflows/pda-ticket-voice",
                             "icon": "play-circle"
                           },
@@ -866,7 +866,7 @@
                         "icon": "folder",
                         "pages": [
                           {
-                            "title": "Kanban",
+                            "title": "Ticket-Board",
                             "path": "de/platform-intro/pages/kanban",
                             "icon": "file-text"
                           },
@@ -1179,12 +1179,12 @@
                         "icon": "folder",
                         "pages": [
                           {
-                            "title": "Kanban-Tickets verwalten",
+                            "title": "Tickets verwalten",
                             "path": "de/platform-intro/workflows/kanban-ticket-management",
                             "icon": "play-circle"
                           },
                           {
-                            "title": "Ein Ticket per Sprache auf der BDE-Seite erstellen",
+                            "title": "Ein Ticket oder eine Übergabe-Notiz per Sprache auf der BDE-Seite erstellen",
                             "path": "de/platform-intro/workflows/pda-ticket-voice",
                             "icon": "play-circle"
                           },

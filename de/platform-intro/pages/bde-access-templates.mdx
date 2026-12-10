@@ -32,7 +32,8 @@ Admins können den Assistenten im Chat bitten, eine Vorlage anzulegen oder zu be
 | Einstellung | Wirkung in der Betriebsdatenerfassung V3 |
 | --- | --- |
 | **Immer angezeigt** | Listet Felder in denselben Gruppen wie die **Kartenanzeige-Einstellungen**. Ergänzt die persönliche Auswahl sichtbarer Felder. Diese Felder bleiben in den **Kartenanzeige-Einstellungen** angehakt und gesperrt. Andere Felder bleiben frei wählbar. Der Auftrag selbst bleibt immer sichtbar. |
-| **Immer hervorgehoben** | Bietet acht Felder: **Auftragsdatum**, **Liefertermin**, **Auftragsnotizen**, **Arbeitsauftragsnotizen**, **Produktbeschreibung**, **Arbeitsgangbeschreibung**, **Notizen zum Arbeitsgang** und **Zuweisungsnotizen**. Hebt diese Felder hervor, wenn sie angezeigt werden. Ein ausgeblendetes Feld wird dadurch nicht sichtbar. Jede Person kann weitere Hervorhebungen ergänzen, diese aber nicht entfernen. |
+| **Immer hervorgehoben** | Hebt wichtige sichtbare Kartenangaben für alle hervor, auch geplante Termine, Mengen, Dauern und Ausschuss. Jede Person kann eigene Hervorhebungen ergänzen. |
+| **Kartenlayout** | Wähle **Klassisch** oder **Raster** für die zugeordneten Maschinen oder erlaube mit **Persönliche Wahl** die eigene Auswahl. |
 | **Feste automatische Aktualisierung verwenden** | Aktualisiert Aufträge und Daten alle 1, 3, 5 oder 10 Minuten. Auf der BDE-Seite kann niemand diesen Abstand ändern. |
 | **Feste Sortierung verwenden** | Ersetzt die persönliche Sortierung auf diesen Maschinen. Wählen Sie die Warteschlangenposition oder mindestens eine Sortierregel. Bei Sortierung nach Warteschlangenposition wählen Sie **Laufende Aufträge und Aufträge in Wartestellung** (**Position beibehalten** / **Ganz oben**) und **Aufträge, die auf einen vorherigen Arbeitsgang warten** (**Position beibehalten** / **Ganz unten**). Auf der BDE-Seite ist die Sortierung nur einsehbar. |
 
@@ -52,8 +53,9 @@ Unter **Auf der BDE-Seite erlaubt** bedeutet ein eingeschalteter Schalter, dass 
 
 | Schalter | Wirkung beim Ausschalten |
 | --- | --- |
+| **Materialausschuss buchen** / **Arbeitsausschuss buchen** | Schalte ungenutzte Ausschussarten aus, um Mengenbuchung, Intervalllisten und Karten übersichtlich zu halten. |
 | **Auftragsstatus ändern** | Der Status bleibt sichtbar, sein Menü lässt sich aber nicht öffnen. Nach **Stopp** bleiben **Abschließen** und **In Wartestellung lassen** bei erreichter Planmenge verfügbar. Für das Wiederöffnen gibt es einen eigenen Schalter. |
-| **Abgeschlossene Arbeitsgänge wieder öffnen** | Sperrt **Auf Wartestellung setzen** unter **Zuletzt abgeschlossen**. Übergebene Anteile haben weiterhin keine Schaltfläche zum Wiederöffnen. Die abgeschlossenen Karten bleiben lesbar. Das Wiederöffnen ist standardmäßig erlaubt, auch in bestehenden Vorlagen. |
+| **Abgeschlossene Arbeitsgänge wieder öffnen** | Sperrt **Wieder öffnen (Wartestellung)** unter **Zuletzt abgeschlossen**. Übergebene Anteile haben weiterhin keine Schaltfläche zum Wiederöffnen. Die abgeschlossenen Karten bleiben lesbar. Das Wiederöffnen ist standardmäßig erlaubt, auch in bestehenden Vorlagen. |
 | **Zeiten und Mengen von Intervallen korrigieren** | Die Intervallliste bleibt lesbar. Bearbeitungssymbole bleiben sichtbar, sind aber gesperrt. Start- und Endzeiten bleiben reiner Text. |
 | **Notizen und Auftragsdetails bearbeiten** | Die Seitenleiste des Auftrags bleibt lesbar. Notizen und Details lassen sich dort nicht ändern. **Speichern** bleibt sichtbar und gesperrt, auch ohne Änderungen. |
 | **Teile der Stückliste abhaken** | Lässt die Liste sichtbar, verhindert aber das Abhaken und Wiederöffnen von Teilen auf der BDE-Seite. **Alle abhaken** ist dort nicht verfügbar. Im Planer und in den Auftragsdetails bleibt das Abhaken möglich. |
@@ -72,7 +74,7 @@ Admins wählen die KI-Optionen unter **KI auf der BDE-Seite**. Beide Schalter si
 | Schalter | Wirkung beim Einschalten |
 | --- | --- |
 | **KI fragen im Tab Wissensdatenbank** | Fragen an den KI-Assistenten im Tab **Wissensdatenbank**, für Personen mit Zugriff auf den KI-Assistenten. |
-| **Tickets mit KI ausfüllen** | Zeigt das Mikrofon auf der Karte **Ticket Erstellen** im Tab **Tickets** der BDE-Seite für Personen mit Zugriff auf den KI-Assistenten, die Tickets anlegen dürfen. Sie sprechen, prüfen das ausgefüllte Ticket und legen es selbst an. [Zum Ablauf](/de/platform-intro/workflows/pda-ticket-voice). |
+| **Tickets mit KI ausfüllen** | Erlaubt Personen mit KI-Zugriff, Ticketangaben über das Mikrofon in der BDE-Werkzeugleiste vorzubereiten. [Spracheingabe](/de/platform-intro/workflows/pda-ticket-voice). |
 
 Maschinen ohne Vorlage bieten an diesen Stellen keine KI. Mit Zugriff auf die Wissensdatenbank können Sie auch bei ausgeschalteter KI Notizen, Fotos und Dateien speichern. Diese Schalter ändern andere Seiten nicht. Siehe [Wissen auf der BDE-Seite](/de/platform-intro/pages/data-acquisition#knowledge).
 

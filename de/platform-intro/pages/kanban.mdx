@@ -1,11 +1,11 @@
 ---
-title: "Kanban"
+title: "Ticket-Board"
 description: "Ein Ticket-Board zur Verwaltung von Arbeitselementen nach Status."
 ---
 
 ## Überblick
 
-**Zugriff:** Admin oder Seitenfreigabe `tickets`. [Rollen und Zugriff](/de/platform-intro/concepts/roles-and-access).
+**Zugriff:** Admins und User mit Seitenzugriff auf Tickets. Maschinenbediener benötigen **Ticket-Board** in ihrem Konto. [Rollen und Zugriff](/de/platform-intro/concepts/roles-and-access).
 
 Geben Sie Usern ein gemeinsames Board für operative Tickets und Support-Arbeit.
 
@@ -15,7 +15,8 @@ User öffnen diese Seite über den Bereich **Arbeitsbereich** in der Hauptnaviga
 
 <Callout kind="info" title="Zugriffsdetails">
 - Sichtbarkeit: Geschützt
-- Primäre Routen: `/ticket-kanban`
+
+Öffne **Ticket-Board** in der Hauptnavigation. Vorhandene Ticketlinks öffnen weiterhin dasselbe Ticket.
 </Callout>
 
 ## Was Sie sehen können
@@ -35,13 +36,7 @@ User öffnen diese Seite über den Bereich **Arbeitsbereich** in der Hauptnaviga
 
 ### Ein Ticket ausfüllen und bearbeiten
 
-Verknüpfen Sie in einem neuen Ticket über **Aufträge** die betroffene Arbeit. Geben Sie mindestens 2 Zeichen der Auftragsnummer ein und wählen Sie einen passenden Auftrag. Dieses Feld erscheint beim Anlegen, nicht beim Bearbeiten eines bestehenden Tickets.
-
-Diktieren Sie über das Mikrofon im Feld für Name oder Beschreibung in das jeweilige Feld. Die Worte werden am Ende ergänzt. Der Name wird über mehrere Zeilen umgebrochen, bleibt aber ein Absatz. Die Person, die das Ticket angelegt hat, kann auch beim Bearbeiten von Name und Beschreibung diktieren. In der Seitenleiste kann nur ein Diktat gleichzeitig laufen. Das Anlegen und Speichern wartet, bis es abgeschlossen ist. Jede Aufnahme endet nach 2 Minuten; das Gesagte bleibt als Text erhalten. Der Timer warnt Sie in den letzten 15 Sekunden.
-
-Der KI-Assistent kann ein neues Ticket mit ausgefülltem Namen, Beschreibung, Personen, Maschinen, Aufträgen, Tags und Fälligkeitsdatum öffnen. Prüfen Sie die Angaben und wählen Sie **Ticket Erstellen**. Um ein ganzes Ticket per Sprache zu beschreiben, nutzen Sie das Mikrofon auf der Karte **Ticket Erstellen** der BDE-Seite. Folgen Sie [ein Ticket per Sprache erstellen](/de/platform-intro/workflows/pda-ticket-voice).
-
-Wählen Sie in einem bestehenden Ticket den Status über die Tabs **Offen**, **In Bearbeitung**, **Gelöst** oder **Geschlossen**. Die Auswahl speichert den Status. Während des Speicherns warten die Tabs.
+**Ticket-Board** (bisher **Ticket-Kanban**) zeigt Aufgaben nach Status mit übersichtlichen Angaben zu Personen, Fälligkeit und Kommentaren. Öffne eine Karte und tippe auf eine Angabe zum Ändern; Änderungen werden beim Bearbeiten gespeichert. Über **Auftrag** verknüpfst du einen Auftrag mit einem neuen oder bestehenden Ticket. Prüfe bei einem neuen Ticket die Angaben und wähle **Ticket Erstellen**.
 
 <a id="unsaved-changes" />
 
@@ -49,20 +44,13 @@ Mit Ticket- und KI-Zugang können Sie den Assistenten bitten, ein Ticket anzuleg
 
 ### Ein Ticket mit ungespeicherten Eingaben schließen
 
-Wenn Sie die Seitenleiste schließen, den Chat öffnen oder zu einem anderen Ticket wechseln, fragt die Watchmen-Plattform bei ungespeicherten Eingaben nach:
-
-- **Dieses Ticket erstellen?** bei einem neuen Ticket: **Ticket erstellen** legt es an, **Verwerfen** entfernt Ihre Eingaben und **Weiter bearbeiten** bringt Sie zurück zum Ticket.
-- **Änderungen speichern?** bei einem bestehenden Ticket: **Speichern** übernimmt Ihre Änderungen, **Verwerfen** stellt die gespeicherten Werte wieder her und **Weiter bearbeiten** setzt die Bearbeitung fort.
-
-Schließen Sie die Rückfrage mit ×, Esc oder einem Klick daneben, bearbeiten Sie weiter. Ohne Änderungen schließt sich die Seitenleiste ohne Rückfrage. Während eines Diktats wartet das Anlegen und Speichern. **Verwerfen** beendet die Aufnahme und entfernt die ungespeicherten Eingaben. Verworfene Eingaben lassen sich über diese Rückfrage nicht wiederherstellen.
-
-Fehlt einem neuen Ticket der Name, erscheint **Bitte gib dem Ticket einen Namen.** und die Seitenleiste bleibt offen. Geben Sie einen Namen ein und legen Sie das Ticket erneut an.
+Fragt die Watchmen-Plattform beim Verlassen eines Tickets nach übrigen Eingaben, wähle, ob du diese speichern oder weiterbearbeiten möchtest.
 
 ## Ticketarten und Zustände
 
 Ticketzustände sind **Offen**, **In Bearbeitung**, **Gelöst**, **Geschlossen** und **Archiviert**. Tickets können mit Maschinen verknüpft werden. Tickets lassen sich nicht in der Wissensdatenbank anlegen oder dorthin verschieben. Speichere wiederverwendbares Wissen stattdessen als Notiz oder Dokument. Ticketnummern folgen einer gemeinsamen Nummernfolge je Unternehmen und werden nie erneut vergeben. Zugewiesene Personen erhalten einen Glockeneintrag, unabhängig vom Ort der Erstellung und auch bei späterer Zuweisung. Eine erneute Zuweisung bringt ihn wieder nach oben.
 
-Das Ticketboard ist getrennt von [Feedback an Novo AI](/de/platform-intro/pages/feedback) mit eigenen Gesprächszuständen. [Kanban-Tickets verwalten](/de/platform-intro/workflows/kanban-ticket-management) erklärt die Boardarbeit.
+Das Ticket-Board ist getrennt von [Feedback an Novo AI](/de/platform-intro/pages/feedback) mit eigenen Gesprächszuständen. [Tickets verwalten](/de/platform-intro/workflows/kanban-ticket-management) erklärt die Boardarbeit.
 
 ## Mit Benachrichtigungen verknüpfte Tickets
 
@@ -92,4 +80,4 @@ Du kannst aus einem Automator-Alarm oder Routineergebnis in [Benachrichtigungen]
 
 ## Verwandte Abläufe
 
-- [Kanban-Tickets verwalten](/de/platform-intro/workflows/kanban-ticket-management)
+- [Tickets verwalten](/de/platform-intro/workflows/kanban-ticket-management)

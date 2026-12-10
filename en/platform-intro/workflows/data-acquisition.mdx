@@ -113,7 +113,7 @@ If **This operation was changed in the meantime. The list has been refreshed.** 
 3. To correct an existing timeline label, open the period’s reason picker and choose an available reason, or **Remove label** to clear it.
 4. If the reason is rejected because availability changed, review the updated list and choose again. Ask an Admin if the required reason is missing. The machine may intentionally offer no reasons; you cannot choose one until an Admin changes that selection. See [Downtime Reasons FAQs](/en/help-center/faq/downtime-reasons).
 
-If the machine operator chooses a reason after the downtime ended, that reason replaces the break label for the whole downtime, also when the downtime had been split into parts around the break. Parts whose reason someone set or cleared by hand keep that choice. Setting or clearing a label by hand protects that choice from automatic labelling.
+For several reasons in one stop, follow [split a downtime](/en/platform-intro/workflows/data-acquisition#split-downtime).
 
 A reason chosen by the machine operator or set by hand takes priority. When [automatic break labels](/en/platform-intro/pages/break-settings) are enabled, an eligible break's reason comes next. **Downtime reason rules** apply to the remaining idle or off time; without a matching reason, the time stays unlabelled. See [automatic rules](/en/platform-intro/workflows/timeline-reason-creation#automatic-rules).
 
@@ -230,20 +230,20 @@ You need access to this machine’s PDA page. Its template must allow **Reopen c
 
 <Steps>
   <Step title="Find the completed operation" icon="arrow-right" title-type="p">
-    Choose the fourth view mode, **Recently completed**. Check the order, operation sequence, product, completion time, and quantities. These cards are read-only; choose **Set on hold** on the required card.
+    Choose the fourth view mode, **Recently completed**. Check the order, operation sequence, product, completion time, and quantities. These cards are read-only; choose **Reopen (on hold)** on the required card.
   </Step>
   <Step title="Choose where it returns" icon="arrow-right" title-type="p">
     Under **Put in queue**, choose **By company sorting**, **At the top**, or **At the bottom**. With company sorting, read the rules beneath the choices. Without saved company sorting, that option is unavailable. Your last successful choice is remembered. Otherwise, company sorting is preselected when available, and the top when it is not. Priorities and dates stay unchanged.
   </Step>
   <Step title="Confirm reopening" icon="arrow-right" title-type="p">
-    Check the operation and choose **Set on hold**. To leave it completed, tap outside the confirmation. After success, the card leaves the completed list.
+    Check the operation and choose **Reopen (on hold)**. To leave it completed, tap outside the confirmation. After success, the card leaves the completed list.
   </Step>
   <Step title="Show the reopened operation" icon="arrow-right" title-type="p">
     Choose **Show** in the notice. **All Open** opens with the operation selected and on hold. You can book more parts. Check the **Reopened** badge and its explanation on the PDA or Planner card for who reopened it, when, and its placement.
   </Step>
 </Steps>
 
-If the operation is older than the last five, use **Time Window + All Statuses** to find it and ask your planner for help reopening it. If **Set on hold** is disabled, ask an Admin to check the template; handed-over parts need your planner’s help. See [Recently Completed](/en/platform-intro/pages/data-acquisition#recently-completed) for placement rules and display limits.
+If the operation is older than the last five, use **Time Window + All Statuses** to find it and ask your planner for help reopening it. If **Reopen (on hold)** is disabled, ask an Admin to check the template; handed-over parts need your planner’s help. See [Recently Completed](/en/platform-intro/pages/data-acquisition#recently-completed) for placement rules and display limits.
 
 ## Claim Work, Book During a Run, and Finish Safely
 
@@ -295,6 +295,34 @@ An Admin must enable **Reasons before the shift ends** in the machine’s **PDA 
 </Steps>
 
 The window waits for other PDA questions to close. If another person already labelled a stop, it is left unchanged. If saving fails, try again. Ask an Admin to change the timing, minimum length or suggestion settings in [Machine Configuration](/en/platform-intro/pages/machine-configuration#shift-end-reasons).
+
+<a id="operator-change" />
+
+## Continue Work When People Change
+
+Choose **Stop and sign out** to finish work or **Sign out without stopping the interval** to leave it running. An offered time such as **Start from 14:00** lets you restart continued work without a gap.
+
+<a id="split-downtime" />
+
+## Split a Finished Downtime
+
+Use this when different parts of a stop had different reasons.
+
+<Steps>
+  <Step title="Open the downtime" icon="arrow-right" title-type="p">
+    On the PDA page or machine page, tap the finished downtime and choose **Split downtime**.
+  </Step>
+  <Step title="Set the parts" icon="arrow-right" title-type="p">
+    Move the handles to where the reason changed; **+ Part** adds a third part.
+  </Step>
+  <Step title="Choose reasons and save" icon="arrow-right" title-type="p">
+    Select each part and its reason, check the times and choose **Save**.
+  </Step>
+</Steps>
+
+## Choose the Operation Card Layout
+
+Choose **Classic** or **Grid** under **Card Display Settings → Card layout** and save; ask an Admin if the choice is fixed by a template.
 
 ## Decision Points
 

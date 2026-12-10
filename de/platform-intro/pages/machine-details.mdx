@@ -72,7 +72,7 @@ Datum und Uhrzeit verwenden Tag/Monat/Jahr und Stunden/Minuten. Dauern unter ein
 
 ## OEE, AVL, PRO und Zykluswerte lesen
 
-**AVL** ist Produktionszeit geteilt durch erfasste Zeit nach Abzug ausgenommener geplanter Stillstände. **PRO** ist Produktion plus Vorbereitung geteilt durch Einschaltzeit nach Abzug ausgenommenen geplanten Leerlaufs; es bedeutet Leistung, nicht Produktion. Die OEE multipliziert diese Verhältnisse mit 95 % Qualität. Admins steuern die Ausnahme in den [Pauseneinstellungen](/de/platform-intro/pages/break-settings). Diese Zeitdefinitionen weichen von üblichen OEE-Definitionen ab.
+**AVL** ist Produktionszeit geteilt durch erfasste Zeit nach Abzug ausgenommener geplanter Stillstände. **PRO** ist Produktion plus Vorbereitung geteilt durch Einschaltzeit nach Abzug ausgenommenen geplanten Leerlaufs; es bedeutet Leistung, nicht Produktion. Die OEE nutzt den Qualitätswert dieser Maschine, standardmäßig 95 %; Admins ändern ihn in den [Maschineneinstellungen](/de/platform-intro/pages/machine-configuration#oee-quality). Admins steuern die Ausnahme in den [Pauseneinstellungen](/de/platform-intro/pages/break-settings). Diese Zeitdefinitionen weichen von üblichen OEE-Definitionen ab.
 
 Zyklusdurchschnitte unterscheiden sich nach Quelle: gesamte Intervallzeit je erkanntem Zyklus, aktive Produktionszeit je erkanntem Zyklus oder Produktionszeit je eingegebenem Teil. Vergleichen Sie denselben Zeitraum und dieselbe Quelle. Siehe [Berechnungen und Beispiele](/de/platform-intro/concepts/calculations).
 
@@ -107,6 +107,8 @@ Nur Vorschläge, deren beste Option innerhalb der automatischen Grenze liegt, si
 Übernehmen Sie mit der Aktion für ausgewählte Vorschläge die angehakten Änderungen. Admins können nach Prüfung der Bestätigung **Überall das Beste übernehmen** wählen. Überlappungen und Vorschläge jenseits der automatischen Grenze bleiben dabei ausgeschlossen. **Produktion ohne Auftrag** ist nur ein Hinweis. Das Werkzeug erstellt keine fehlenden Intervalle.
 
 Die Suche nach Vorschlägen ändert nichts. Die Übernahme ändert historische Auftragszeiten sofort. OEE und Berichte folgen bei ihrer nächsten Berechnung. Ohne Maschinendaten lassen sich Intervalle nicht prüfen. Erlaubte Zeiten kommen aus **BDE Assist**, auch wenn die Intervallhilfe im laufenden Betrieb aus ist. Folgen Sie [Intervalle prüfen und verbessern](/de/platform-intro/workflows/improve-intervals).
+
+Tippe auf einen beendeten Stillstand und wähle **Stillstand aufteilen**, um seinen Teilen verschiedene Gründe zu geben. Folge [Stillstand aufteilen](/de/platform-intro/workflows/data-acquisition#split-downtime).
 
 ## Codes von Stillstandsgründen lesen
 

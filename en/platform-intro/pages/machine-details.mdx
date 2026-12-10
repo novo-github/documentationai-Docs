@@ -74,7 +74,7 @@ Dates and times use day/month/year and hours/minutes. Durations under a minute s
 
 ## Read OEE, AVL, PRO, and Cycle Figures
 
-**AVL** is production time divided by recorded time after excluded planned stops are removed. **PRO** is production plus preparation divided by switched-on time after excluded planned idle time is removed; it means Performance, not Production. OEE multiplies these ratios by 95% quality. Admins control planned-stop exclusion in [Break Settings](/en/platform-intro/pages/break-settings). These time definitions differ from textbook OEE.
+**AVL** is production time divided by recorded time after excluded planned stops are removed. **PRO** is production plus preparation divided by switched-on time after excluded planned idle time is removed; it means Performance, not Production. OEE uses this machine’s quality value, 95% by default; Admins change it in [machine settings](/en/platform-intro/pages/machine-configuration#oee-quality). Admins control planned-stop exclusion in [Break Settings](/en/platform-intro/pages/break-settings). These time definitions differ from textbook OEE.
 
 Cycle-time averages differ by source: full interval time per detected cycle, active production time per detected cycle, or production time divided by the quantity entered by the machine operator. Compare the same period and source. See [calculations and examples](/en/platform-intro/concepts/calculations).
 
@@ -109,6 +109,8 @@ Only suggestions whose best option falls within the automatic limit start select
 Use the selected-suggestions action to apply the changes you checked. Admins can choose **Apply best everywhere** after reviewing its confirmation. This excludes overlaps and suggestions beyond the automatic limit. **Production without an order** is information only; the tool does not create missing intervals.
 
 Finding suggestions changes nothing. Applying them changes historic order times immediately; OEE and reports follow at their next calculation. Without machine data, intervals cannot be checked. The allowed times come from **PDA Assist**, even when live assistance is off. Follow [Review and Improve Intervals](/en/platform-intro/workflows/improve-intervals).
+
+Tap a finished downtime and choose **Split downtime** to give its parts different reasons. Follow [split a downtime](/en/platform-intro/workflows/data-acquisition#split-downtime).
 
 ## Read Downtime Reason Codes
 

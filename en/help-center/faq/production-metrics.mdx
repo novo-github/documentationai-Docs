@@ -42,6 +42,7 @@ The Watchmen Platform combines production quantities and machine time to help yo
 | How do I stop breaks lowering OEE? | [Answer](/en/help-center/faq/production-metrics#planned-stops-oee) |
 | Why does my break still lower OEE for a while? | [Answer](/en/help-center/faq/production-metrics#break-still-counts) |
 | Why did OEE change for past days? | [Answer](/en/help-center/faq/production-metrics#planned-stop-history) |
+| Who can change OEE quality, and will old reports change? | [Answer](/en/help-center/faq/production-metrics#quality-setting) |
 
 ### One Example for All Four Metrics
 
@@ -62,7 +63,7 @@ The machine produces **100 units**: **95 good units** and **5 scrap units**. Pre
 
 ## How Is Quality Calculated?
 
-A **quantity-based quality rate** is the percentage of produced units that are good. Scrap reduces it. The following arithmetic explains this rate; the dashboard tooltip separately shows a configured quality of 95%. It does not confirm automatic calculation from these quantities.
+A **quantity-based quality rate** is the percentage of produced units that are good. Scrap reduces it. The following arithmetic explains this rate; OEE uses the machine’s configured quality, 95% by default, rather than calculating it from these quantities.
 
 **Formula:** Quality (%) = good units / total produced units × 100.
 
@@ -74,11 +75,7 @@ This means 95 out of every 100 produced units are good. Review quantities and sc
 
 ### Why Does Quality Show 95% Without Actual Good-Unit Data?
 
-The dashboard tooltip states that quality is **set at 95%** and tells you to contact an admin to change it. The setting location is not established by the frontend reference.
-
-Automatic replacement with actual good-unit data, per-order overrides, and planned-quantity fallback are not confirmed by the frontend reference. Treat the configured 95% as a configured value, not proof that 95% of units passed inspection. Continue recording good and scrap quantities for production analysis.
-
-See [ERP/PDA data ingestion](/en/erp-bde-integration) for integration context and [Run Data Acquisition](/en/platform-intro/workflows/data-acquisition) for recording production data.
+95% is the default quality value for OEE. Admins can choose a different value in **Basic Information → OEE calculation → Quality for OEE** and select **Save**.
 
 <a id="availability" />
 
@@ -144,7 +141,7 @@ In the multiplication example, the three ratios multiply. Even 80% performance a
 
 - Match the machine, date range, and shift before comparing values.
 - Use unrounded durations and quantities; round only the final result.
-- Treat dashboard quality as the configured value unless its data source is confirmed; the tooltip states 95%.
+- Use the machine’s configured quality for OEE, 95% by default; booked good parts and scrap do not set it automatically.
 - Check the state definitions, especially preparation and off time.
 - If a denominator is zero, such as no produced units or no switched-on time, the corresponding formula cannot give a meaningful percentage. Review the underlying data first.
 
@@ -339,3 +336,9 @@ Past days follow the company’s planned-stop setting and each reason’s **Plan
 ## Why does a fully planned-stop shift show 0% and disappear from averages?
 
 With planned stops excluded, that shift has no planned production time. Its figures show 0% and report averages leave it out. Admins control exclusion in **Break settings**. [Learn more](/en/platform-intro/pages/break-settings#settings).
+
+<a id="quality-setting" />
+
+## Who can change OEE quality, and will old reports change?
+
+Admins set **Basic Information → OEE calculation → Quality for OEE** in machine settings; the default is 95%. Saving also changes past-day figures. [Quality settings](/en/platform-intro/pages/machine-configuration#oee-quality).

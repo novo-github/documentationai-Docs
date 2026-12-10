@@ -1,75 +1,56 @@
 ---
-title: "Create a Ticket by Voice on the PDA Page"
-description: "Describe a problem, check the filled-in ticket and create it at the machine."
+title: "Create a Ticket or Handover Note by Voice on the PDA Page"
+description: "Speak a task, check the matching form and save it at the machine."
 ---
 
 ## Goal
 
-Create a ticket from your spoken description without filling in each detail by hand.
+Describe a machine issue or handover task by speaking, then check and save it.
 
 ## Before You Begin
 
 <Callout kind="info" title="Workflow access">
-Admins, Users and Machine operators need access to the machine, AI assistant access and permission to create tickets. The machine's BDE access template must allow **Fill in tickets with AI**. An Admin can check the [template setting](/en/platform-intro/pages/bde-access-templates#pda-ai).
+You need access to the machine and permission to create tickets. AI filling also needs AI access and **Fill in tickets with AI** in the machine’s template.
 </Callout>
 
 ### Preconditions
 
-- Open the machine's PDA page → **Tickets**.
-- Have the problem, people responsible and deadline ready. Include an order number if relevant.
-- Each filling in counts as one AI credit, like a **Fast** answer.
+- Open the machine’s PDA page → **Tickets**.
+- Your device must support recording and allow microphone use. Otherwise choose **Ticket** or **Handover note** and type.
 
 ## Steps
 
 <Steps>
-  <Step title="Tap the card's microphone" icon="arrow-right" title-type="p">
-    Tap the microphone in the corner of **Add Ticket**. Recording starts immediately. Say what happened, which machine, who should take care of it and by when. For example: “The spindle on the Hermle C42 is leaking oil. Anna and Tom should check it by Friday. Order 4711 is affected.”
-
-    Stop when finished. Recording also stops by itself after 2 minutes and keeps what you said as text.
+  <Step title="Choose ticket or handover as you speak" icon="arrow-right" title-type="p">
+    Tap the toolbar microphone with the sparkle. Say “ticket” or “handover”, followed by the task, then stop recording.
   </Step>
-  <Step title="Check your words" icon="arrow-right" title-type="p">
-    In **Your words**, correct the text or choose **Dictate more** to add to it. Choose **Fill with AI** to open the filled-in ticket.
+  <Step title="Check the matching form" icon="arrow-right" title-type="p">
+    “Handover” opens a handover note; “ticket” opens a ticket. Check that the text describes the task correctly.
   </Step>
-  <Step title="Check the ticket details" icon="arrow-right" title-type="p">
-    Review the name, description, people, machines, orders, tags and due date. A sparkle marks each field filled by AI; a pencil appears after you change it.
-
-    If a **Not found:** message names something, choose the matching person, machine, order or tag in the ticket yourself. To search **Orders**, type at least 2 characters of the order number.
+  <Step title="Complete missing details" icon="arrow-right" title-type="p">
+    Choose the responsible person and add any missing details.
   </Step>
-  <Step title="Answer the missing details" icon="arrow-right" title-type="p">
-    The floating bar above the panel asks one question at a time. Choose who should take care of the ticket or use **Someone else** to open the panel’s picker. Choose **Today**, **Tomorrow**, **This week** or **No date** for the due date. **This week** means Friday in the company’s local time; on Friday through Sunday, it means the coming Friday. You may also be asked to choose a matching name.
-
-    Choose **Skip** to leave a detail for later. These answers cost no extra credits. Closing the bar with × keeps the panel open with its values.
-  </Step>
-
-  <Step title="Create the ticket" icon="arrow-right" title-type="p">
-    At **Everything is filled in**, review the panel and press **Create Ticket** in the bar or panel. If a name is missing or voice input is still finishing, complete it or wait first. Until then, no ticket has been created. If you try to leave with unsaved input, choose **Create ticket**, **Discard** or **Keep editing** in **Create this ticket?**.
-  </Step>
-  <Step title="Continue with another problem if needed" icon="arrow-right" title-type="p">
-    If your words described several tickets, only the first is filled in. After creating it, tap the card's microphone again: **Your words** opens with the rest instead of starting a recording. Check the text, fill in and create the next ticket. If the hint asks you to create a new ticket for the rest, describe that problem again.
+  <Step title="Save and check the result" icon="arrow-right" title-type="p">
+    Choose **Create Ticket**, or **Save** for a handover note. The task is now available to others at the machine.
   </Step>
 </Steps>
 
 ## Decision Points
 
-- Want to fill in the ticket yourself? Tap the card away from the microphone to open an empty ticket.
-- Need to change a detail? Correct it in the panel before **Create Ticket**.
-- Need to leave without losing your input? Choose **Keep editing** in the closing question. **Discard** removes unsaved input.
+- Use a handover note for a task the next person at this machine must notice.
+- Use a ticket for other tracked issues.
+- Without AI filling, review and complete the form yourself.
 
 ## Expected Result
 
-Your ticket is created with the details you checked. When there is another problem in your description, its words are ready for the next ticket after the first is created.
+The saved ticket or handover note appears for this machine. Recording alone creates nothing.
 
 ## Common Problems and Edge Cases
 
-- No microphone on the card: ask an Admin to check your AI assistant access, ticket access and the machine's template. Without a template, this feature is off.
-- Credits are used up: fill in the ticket yourself.
-- Filling in failed: your words stay in the pop-up. Correct them or try again.
-- The name is missing: enter a name when **Please give the ticket a name.** appears, then create the ticket again.
-- Saving is unavailable during dictation: finish the recording and wait for the text, then save.
+If recording is unavailable, choose **Ticket** or **Handover note** and type the task instead.
 
 ## Related Pages
 
-- [PDA Tickets](/en/platform-intro/pages/data-acquisition#tickets)
-- [Ticket Panel](/en/platform-intro/pages/kanban#ticket-panel)
-- [PDA Access Templates](/en/platform-intro/pages/bde-access-templates#pda-ai)
-- [Ticket Questions](/en/help-center/faq/tickets)
+- [Tickets on the PDA page](/en/platform-intro/pages/data-acquisition#tickets)
+- [Ticket board](/en/platform-intro/pages/kanban)
+- [PDA access templates](/en/platform-intro/pages/bde-access-templates)

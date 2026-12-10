@@ -1,5 +1,5 @@
 ---
-title: "Kanban-Tickets verwalten"
+title: "Tickets verwalten"
 description: "Verfolgen Sie operative Tickets durch offene, laufende, gelöste und geschlossene Zustände."
 ---
 
@@ -10,13 +10,13 @@ Erstellen, prüfen, aktualisieren und verschieben Sie Support-Tickets durch ihre
 ## Bevor Sie beginnen
 
 <Callout kind="info" title="Ablaufzugriff">
-- Erforderlicher Zugriff: Admin oder Seitenfreigabe `tickets`.
-- Einstiegspunkte: `/ticket-kanban`
+- Erforderlicher Zugriff: Admins und User mit Seitenzugriff auf Tickets; Maschinenbediener mit eingeschaltetem **Ticket-Board** im Konto.
+- Einstiegspunkte: **Ticket-Board**
 </Callout>
 
 Mit KI-Zugang können Sie im Chat um ein neues Ticket bitten oder Angaben eines genannten Tickets ändern und einen Kommentar ergänzen lassen. Der Chat bleibt neben der Ticket-Seitenleiste. Prüfen Sie die Werte vor **Für mich speichern**. Folgen Sie [Formular mit dem Assistenten ausfüllen](/de/platform-intro/workflows/ai-guided-forms).
 
-Beginnen Sie auf der [Seite Kanban](/de/platform-intro/pages/kanban).
+Beginne auf der [Ticket-Board-Seite](/de/platform-intro/pages/kanban).
 
 ### Voraussetzungen
 - Der User kann Ticketdaten sehen.
@@ -24,17 +24,17 @@ Beginnen Sie auf der [Seite Kanban](/de/platform-intro/pages/kanban).
 ## Schritte
 
 <Steps>
-  <Step title="Öffnen Sie das Kanban-Board" icon="arrow-right" title-type="p">
-    Öffnen Sie das Kanban-Board.
+  <Step title="Öffne das Ticket-Board" icon="arrow-right" title-type="p">
+    Öffne das Ticket-Board.
   </Step>
   <Step title="Suchen oder filtern Sie, um den richtigen Ticketbestand zu finden" icon="arrow-right" title-type="p">
     Suchen oder filtern Sie, um den richtigen Ticketbestand zu finden.
   </Step>
   <Step title="Erstellen Sie ein neues Ticket, wenn ein neues Problem verfolgt werden soll" icon="arrow-right" title-type="p">
-    Öffnen Sie ein neues Ticket und geben Sie Name und Angaben ein. Wenn Sie lieber sprechen, nutzen Sie die Mikrofone in den Feldern für Name und Beschreibung. Um **Aufträge** zu verknüpfen, geben Sie mindestens 2 Zeichen der Auftragsnummer ein und wählen den passenden Auftrag. Prüfen Sie die Angaben und wählen Sie **Ticket Erstellen**. Um ein ganzes Ticket an der Maschine zu beschreiben, folgen Sie [ein Ticket per Sprache erstellen](/de/platform-intro/workflows/pda-ticket-voice).
+    Gib Titel und Angaben ein, verknüpfe den passenden **Auftrag** und wähle **Ticket Erstellen**.
   </Step>
   <Step title="Öffnen Sie eine Ticketkarte, um Details zu prüfen" icon="arrow-right" title-type="p">
-    Öffne eine Ticketkarte, um Details wie Beschreibung, Zuständigkeit, Tags und Fälligkeitsdatum zu prüfen. Weise Personen beim Erstellen oder später zu. Die zugewiesenen Personen erhalten einen Glockeneintrag, unabhängig davon, wo das Ticket erstellt wurde. Eine erneute Zuweisung bringt den Eintrag wieder nach oben.
+    Öffne eine Karte und tippe auf die zu ändernde Angabe. Änderungen werden beim Bearbeiten gespeichert; lies unter **Verlauf** die Unterhaltung und ergänze einen Kommentar.
   </Step>
   <Step title="Verschieben Sie das Ticket in den nächsten Status, während die Arbeit voranschreitet" icon="arrow-right" title-type="p">
     Verschieben Sie das Ticket in den nächsten Status, während die Arbeit voranschreitet.
@@ -43,13 +43,19 @@ Beginnen Sie auf der [Seite Kanban](/de/platform-intro/pages/kanban).
     Schauen Sie sich gelöste oder geschlossene Tickets erneut an, wenn eine Nachverfolgung nötig ist.
   </Step>
   <Step title="Vor dem Verlassen speichern oder verwerfen" icon="arrow-right" title-type="p">
-    Verlassen Sie ein Ticket mit ungespeicherten Eingaben, wählen Sie bei einem neuen Ticket **Ticket erstellen**, bei einem bestehenden **Speichern**. **Verwerfen** entfernt die ungespeicherten Eingaben. **Weiter bearbeiten** bringt Sie zurück zum Ticket. Das Anlegen und Speichern wartet, bis ein laufendes Diktat abgeschlossen ist.
+    Prüfe deine Änderungen vor dem Verlassen des Tickets.
   </Step>
 </Steps>
 
 ## Mit einer Benachrichtigung beginnen
 
 Wähle in der Glocke bei einem Automator-Alarm oder Routineergebnis **Ticket erstellen**. Markiere eine oder mehrere Personen und verwende die Schaltfläche zum Erstellen mit deren Anzahl. Das Ticket enthält die Angaben des Eintrags. Erstellen bestätigt verknüpfte offene Alarme. Löse oder schließe nach Abschluss der Arbeit das Ticket, um diese Alarme zu erledigen. Erneutes Öffnen, auch aus dem Archiv, öffnet über dieses Ticket erledigte Alarme wieder. Folge [Benachrichtigung bearbeiten](/de/platform-intro/workflows/handle-notifications).
+
+<a id="handover-notes" />
+
+## Eine Übergabe-Notiz hinterlassen und bearbeiten
+
+Wähle auf der BDE-Seite **Tickets → Übergabe-Notiz**, beschreibe die Aufgabe und speichere. Die nächste Person findet offene Notizen unten im Inhaltsbereich. Wähle **In Bearbeitung nehmen**, um dich zu kümmern, oder **Als gelöst markieren** nach dem Abschluss. Maschinenbediener können diese Notizen ohne Zugriff auf das vollständige Ticket-Board nutzen.
 
 ## Entscheidungspunkte
 
@@ -67,6 +73,6 @@ Tickets bleiben sichtbar, priorisiert und nach aktuellem Bearbeitungsstatus orga
 
 ## Verwandte Seiten
 
-- [Kanban](/de/platform-intro/pages/kanban)
+- [Ticket-Board](/de/platform-intro/pages/kanban)
 - [Wissensdatenbank](/de/platform-intro/pages/knowledge-base)
 - [Chat-Verlauf](/de/platform-intro/pages/chat-history)

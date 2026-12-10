@@ -333,6 +333,10 @@ English PDA and German BDE refer to the same machine operator screen for startin
 
 ## C
 
+### Card layout
+
+Choose **Classic** for the familiar arrangement or **Grid** for grouped values and quantity progress in **Card Display Settings**. [Card layouts](/en/platform-intro/pages/data-acquisition#card-layout).
+
 ### Can move / Place
 
 Clear **Can move** to keep an existing operation at its exact queue place in a proposal. Pool operations use **Place** instead: clearing it leaves the operation in the pool. Fixed-rule choices in **Improve plan** do not offer **Can move**.
@@ -420,6 +424,8 @@ Detected cycles belonging to no recorded work interval; useful for explaining co
 ### Cycles Per Product / Press per Product / Zyklen / Presshübe pro Produkt
 
 Number of machine cycles needed for one finished product, shown as **Press per Product** in [Orders & Products](/en/platform-intro/pages/orders-products). In [ERP Uploads](/en/platform-intro/pages/erp-upload-planner#cycle-import), **Cycles per product** converts cycle quantities and times into product quantities and times, for example 162 sheets per package.
+
+You can now keep this value with the operation; 0.5 means two products per stroke.
 
 ## D
 
@@ -718,6 +724,10 @@ A sparkle means the assistant filled in the field or section. A pencil means you
 
 ## H
 
+### Handover note
+
+A task for the next person at the machine, created under **Tickets → Handover note**. [Handover notes](/en/platform-intro/pages/data-acquisition#handover-notes).
+
 ### Help & Support
 
 The window at the right edge for asking the AI assistant, finding a guide and documentation for the current page, booking a meeting when offered, or reporting a platform problem. It is available on wide screens, even without meeting offers.
@@ -865,7 +875,7 @@ Notes from order, work order, operation, and assignment, shown together at the m
 
 ## K
 
-### Kanban / Tickets
+### Ticket board / Tickets
 
 Issue board with Open, In Progress, Resolved, Closed, and Archived tickets. Tickets can link to machines but cannot be moved into the Knowledge Base. Ticket numbers follow one company-wide sequence and are never reused.
 
@@ -1247,7 +1257,7 @@ See [Machines](/en/platform-intro/pages/machines#order-card-details) and [Hall P
 
 ### OEE / Overall Equipment Effectiveness / Gesamtanlageneffektivität
 
-Availability ratio × Performance ratio × 95% quality. Planned-stop settings affect the time used in these ratios. Watchmen's time definitions differ from textbook OEE.
+Availability ratio × Performance ratio × configured quality (95% by default). Planned-stop settings affect the time used in these ratios. Watchmen's time definitions differ from textbook OEE.
 
 [Learn more](/en/platform-intro/concepts/calculations#oee).
 
@@ -1568,9 +1578,7 @@ The number of units. Distinguish planned, entered, counted, good, and scrap quan
 
 ### Quality / Qualität
 
-The dashboard tooltip states 95% and directs changes to an admin. Automatic replacement from quantities and the setting location are unconfirmed.
-
-[Learn more](/en/platform-intro/concepts/calculations#oee).
+The quality value used for OEE, 95% by default. Admins set it under **Basic Information → OEE calculation → Quality for OEE**. [Machine settings](/en/platform-intro/pages/machine-configuration#oee-quality).
 
 ### Queue Order and Operation Priority Stay in Step
 
@@ -1873,6 +1881,9 @@ AI proposals for import columns, machine matches and settings. **Sure**, **Likel
 
 ## T
 
+### Target strokes/min
+
+The intended press speed for an operation. Enter **Target strokes/min** beside its planned times, or import it with the work. [Operation details](/en/platform-intro/pages/order-detail).
 
 ### Tentative
 

@@ -42,6 +42,7 @@ Die Watchmen-Plattform verbindet Produktionsmengen und Maschinenzeiten. Vergleic
 | Wie verhindere ich, dass Pausen die OEE senken? | [Antwort](/de/help-center/faq/production-metrics#planned-stops-oee) |
 | Warum senkt meine Pause die OEE zunächst noch? | [Antwort](/de/help-center/faq/production-metrics#break-still-counts) |
 | Warum hat sich die OEE vergangener Tage geändert? | [Antwort](/de/help-center/faq/production-metrics#planned-stop-history) |
+| Wer kann die OEE-Qualität ändern und ändern sich alte Berichte? | [Antwort](/de/help-center/faq/production-metrics#quality-setting) |
 
 ### Ein Beispiel für alle vier Kennzahlen
 
@@ -62,7 +63,7 @@ Die Maschine produziert **100 Teile**: **95 Gutteile** und **5 Ausschussteile**.
 
 ## Wie wird die Qualität berechnet?
 
-Eine **mengenbasierte Qualitätsquote** ist der Anteil der Gutteile an allen produzierten Teilen. Ausschuss verringert diesen Anteil. Die folgende Rechnung erklärt diese Quote. Der Dashboard-Tooltip zeigt getrennt davon eine konfigurierte Qualität von 95 % und bestätigt keine automatische Berechnung aus diesen Mengen.
+Eine **mengenbasierte Qualitätsquote** ist der Anteil der Gutteile an allen produzierten Teilen. Ausschuss verringert diesen Anteil. Die folgende Rechnung erklärt diese Quote. Die OEE nutzt die eingestellte Qualität der Maschine, standardmäßig 95 %, statt sie aus diesen Mengen zu berechnen.
 
 **Formel:** Qualität (%) = Gutteile / produzierte Gesamtmenge × 100.
 
@@ -74,11 +75,7 @@ Das bedeutet: Von 100 produzierten Teilen sind 95 Gutteile. Prüfen Sie Mengen u
 
 ### Warum wird ohne tatsächliche Gutteildaten eine Qualität von 95 % angezeigt?
 
-Der Dashboard-Tooltip nennt eine **auf 95 % gesetzte Qualität** und verweist für Änderungen auf einen Admin. Wo Sie diesen Wert ändern können, ist nicht bestätigt.
-
-Automatische Ersetzung durch Gutteildaten, auftragsspezifische Werte und Ersatz durch Planmengen sind durch die Frontend-Referenz nicht bestätigt. Der konfigurierte Wert belegt keine bestandene Prüfung von 95 % der Teile. Erfassen Sie weiterhin Gut- und Ausschussmengen für die Produktionsanalyse.
-
-Informationen zum Auftragsimport finden Sie unter [ERP-Upload-Planer](/de/platform-intro/pages/erp-upload-planner). Die Erfassung von Produktionsdaten erklärt der Ablauf [Betriebsdatenerfassung durchführen](/de/platform-intro/workflows/data-acquisition).
+95 % ist der voreingestellte Qualitätswert für die OEE. Admins können unter **Grundinformationen → OEE-Berechnung → Qualität für OEE** einen anderen Wert wählen und mit **Speichern** übernehmen.
 
 <a id="availability" />
 
@@ -144,7 +141,7 @@ Im Multiplikationsbeispiel werden die drei Verhältnisse multipliziert. Auch 80 
 
 - Vergleichen Sie dieselbe Maschine, denselben Datumsbereich und dieselbe Schicht.
 - Verwenden Sie ungerundete Zeiten und Mengen. Runden Sie erst das Endergebnis.
-- Behandeln Sie Dashboardqualität ohne bestätigte Datenquelle als konfigurierten Wert; der Tooltip nennt 95 %.
+- Für die OEE gilt die eingestellte Qualität der Maschine, standardmäßig 95 %. Gebuchte Gutteile und Ausschuss legen sie nicht automatisch fest.
 - Prüfen Sie die Zustandsdefinitionen, insbesondere Vorbereitung und ausgeschaltete Zeit.
 - Ist ein Nenner null, etwa bei fehlender Produktionsmenge oder Einschaltzeit, liefert die jeweilige Formel keinen aussagekräftigen Prozentwert. Prüfen Sie zunächst die zugrunde liegenden Daten.
 
@@ -339,3 +336,9 @@ Vergangene Tage folgen dem unternehmensweiten Schalter und der Einstufung **Gepl
 ## Warum zeigt eine vollständig geplante Stillstandsschicht 0 % und fehlt im Durchschnitt?
 
 Bei ausgeschlossenen geplanten Stillständen hat diese Schicht keine geplante Produktionszeit. Die Werte zeigen 0 % und sie fehlt in den Berichtsdurchschnitten. Admins steuern den Ausschluss in **Pauseneinstellungen**. [Mehr erfahren](/de/platform-intro/pages/break-settings#settings).
+
+<a id="quality-setting" />
+
+## Wer kann die OEE-Qualität ändern und ändern sich alte Berichte?
+
+Admins stellen **Grundinformationen → OEE-Berechnung → Qualität für OEE** in den Maschineneinstellungen ein; der Standardwert ist 95 %. Speichern ändert auch die Kennzahlen vergangener Tage. [Qualitätseinstellung](/de/platform-intro/pages/machine-configuration#oee-quality).

@@ -31,6 +31,8 @@ On a tablet left open, the PDA page loads new Watchmen versions automatically wi
 
 Open ⓘ beside the machine name at the top to learn what the PDA page is for, what appears on its left and right sides, and how the assignment views differ. Choose **Show me** to start the page guide. Tapping **Pool** switches tabs directly. For individual settings, open the ⓘ beside the setting; see [Help on every page (ⓘ)](/en/platform-intro/concepts/field-help).
 
+The top bar has larger touch buttons and no bell, making it easier to use at the machine. The PDA page also loads faster on machines with many operations.
+
 <a id="field-help" />
 
 ### Get an Explanation of a Setting
@@ -52,33 +54,23 @@ If you have [AI assistant access](/en/platform-intro/pages/chat-history), you ca
 
 ## Create and Review Tickets at the Machine
 
-Open **Tickets** to review machine issues. Status tabs show **Open / In Progress / Resolved / Closed**. Tap the **Add Ticket** card to open an empty new ticket.
+Open **Tickets** to review machine issues, with open work first. Choose **Ticket** to add an issue, or open a card to read and update it. Finished work is under **Resolved & closed (N)**; search finds tickets across all statuses.
 
-### Describe a Ticket by Voice
+### Describe a Ticket or Handover Note by Voice
 
-**Access:** You need AI assistant access and permission to create tickets. The machine's BDE access template must allow [**Fill in tickets with AI**](/en/platform-intro/pages/bde-access-templates#pda-ai). This enables the microphone in the card's corner. Without a template, it is not available.
+Tap the toolbar microphone with the sparkle and say “ticket” or “handover”, followed by what needs doing. Check the prepared details, then choose **Create Ticket** or **Save** for a handover note. See [voice entry](/en/platform-intro/workflows/pda-ticket-voice).
 
-Tap that microphone to start recording. Say what happened, which machine, who should take care of it and by when. Stop when finished. In **Your words**, correct the text or use **Dictate more** to add to it. Choose **Fill with AI** to open the new-ticket panel with the title, description, people, machines, orders, tags and due date filled in. Tapping elsewhere on the card still opens an empty ticket.
+<a id="handover-notes" />
 
-A sparkle marks a field filled by AI; a pencil appears after you change it. A **Not found:** message names people, machines, orders or tags that could not be matched. Choose the right ones in the ticket. Check every filled-in detail before pressing **Create Ticket**. Nothing is created until you do.
+### Leave and Handle Handover Notes
 
-If your words describe several tickets, only the first is filled in. After you create it, tap the microphone again to open **Your words** with the rest. Follow [create a ticket by voice](/en/platform-intro/workflows/pda-ticket-voice).
-
-After filling, a floating bar above the ticket panel can ask **Who should take care of it?**, **By when?**, or which name you meant. It shows one question at a time. Choose a suggested person, **Someone else** to use the panel’s picker, or **Choose another** where offered. **Skip** leaves that detail for you to complete in the panel.
-
-For the due date, choose **Today**, **Tomorrow**, **This week** or **No date**. Dates follow the company’s local time. **This week** means Friday; from Friday through Sunday it means the coming Friday. Answering the questions costs no extra credits.
-
-At **Everything is filled in**, check the panel and press **Create Ticket**. If a name is missing or voice input is still finishing, complete it or wait first. Closing the bar with × leaves the ticket panel and its current values open; it does not create a ticket.
-
-Each filling in counts as one AI credit, like a **Fast** answer. When credits are used up, fill in the ticket yourself. If filling in fails, the pop-up keeps your words so you can correct them or try again.
-
-Every recording on this page stops after 2 minutes and keeps what you said as text. The timer warns you in the last 15 seconds. This also applies to dictation in the knowledge tab. See [ticket editing and unsaved changes](/en/platform-intro/pages/kanban#ticket-panel).
+Choose **Tickets → Handover note**, describe the task and save it for the next person. Find open notes at the bottom of the PDA page; **Mark in progress** assigns the task to you and **Mark resolved** finishes it. Machine operators can use these notes without access to the full **Ticket board**.
 
 <a id="knowledge" />
 
 ## Save and Find Knowledge at the Machine
 
-**Access:** The **Knowledge Base** tab appears when you have Knowledge Base page access and access to this machine. Entries added here go into the knowledge base instead of becoming tickets.
+**Access:** Machine operators with access to this machine can use its **Knowledge Base** tab. Other roles need Knowledge Base page access as well. The full Knowledge Base page stays unavailable to Machine operators. Entries added here go into the knowledge base instead of becoming tickets.
 
 ### Add a Note, Photo or File
 
@@ -90,7 +82,7 @@ Check **Machine**, **Order** and **Product** above the box. The machine always s
 
 Choose **Save**. Your text becomes a note; each photo or file becomes its own entry with the same links. New entries appear at the top while they are read, then show a title and summary.
 
-Entries use **Whole company** visibility and follow machine access. Everyone in your company who may see this machine can find them here, on the Knowledge Base page and through the AI assistant. Admins find them on the Knowledge Base page; these entries send no Admin email. For other ways to add or share documents, see [visibility and sharing](/en/platform-intro/pages/knowledge-base#visibility).
+Entries use **Whole company** visibility and follow machine access. People with access to this machine can find them in the PDA knowledge tab. The Knowledge Base page and AI assistant additionally require their own access. Admins find them on the Knowledge Base page; these entries send no Admin email. For other ways to add or share documents, see [visibility and sharing](/en/platform-intro/pages/knowledge-base#visibility).
 
 ### Find, Read and Correct an Entry
 
@@ -129,6 +121,18 @@ Preparation, production start, stop, quantity booking, downtime reasons, **PDA A
 Under **AI on the PDA page**, the template separately allows **Ask AI in the knowledge base tab** and **Fill in tickets with AI**. Both are off by default. Saving in the knowledge tab stays available with Knowledge Base access. These choices do not affect other pages.
 
 Template changes appear at the next automatic refresh, every 5 minutes unless another interval is set. Use the page’s refresh button or reload the page to pick them up immediately. Other devices do not update instantly; a screen left open keeps the old choices until one of these happens.
+
+<a id="card-layout" />
+
+### Choose the Card Layout
+
+Choose **Classic** or **Grid** under **Card Display Settings → Card layout** and save; **Grid** groups values and shows quantity progress. Ask an Admin if a template fixes the layout.
+
+<a id="operator-change" />
+
+### Start and Sign Out as a Machine Operator
+
+Choose **Sign out → Stop and sign out** to book quantities and finish work, or **Sign out without stopping the interval** to leave it running for the next person. An offered earlier start such as **Start from 14:00** records continued work without a gap; **Start now** uses the present time.
 
 ## Choosing and Understanding Work
 
@@ -309,7 +313,7 @@ On the PDA page, choose **Recently completed**, the fourth view mode. It shows o
 
 Cards follow your display settings and show booked quantities and **Completed** with the completion time; a missing time appears as “–”. The cards are read-only: you cannot select them, start or stop them, change their status from a menu, or edit their notes or intervals here. Switching to this view keeps any previously selected open operation selected; the page’s main controls still refer to that operation.
 
-If the machine’s template allows **Reopen completed operations**, choose **Set on hold** on a card. In the confirmation, check the order, operation sequence and product. Under **Put in queue**, choose:
+If the machine’s template allows **Reopen completed operations**, choose **Reopen (on hold)** on a card. In the confirmation, check the order, operation sequence and product. Under **Put in queue**, choose:
 
 | Choice | Where the operation returns |
 | --- | --- |
@@ -319,11 +323,11 @@ If the machine’s template allows **Reopen completed operations**, choose **Set
 
 Your last successful choice is remembered. Otherwise, **By company sorting** is selected when company sorting exists, and **At the top** when it does not. Without saved company sorting, **By company sorting** is unavailable. If that sorting is removed while the confirmation is open, the choice falls back to **At the top**. Company rules update when the page refreshes and when you open the confirmation.
 
-Confirm with **Set on hold**. To leave the operation completed, tap outside the confirmation. Reopening changes its queue placement without changing priorities, dates, or the saved company sorting. Your display sorting can affect where the card appears.
+Confirm with **Reopen (on hold)**. To leave the operation completed, tap outside the confirmation. Reopening changes its queue placement without changing priorities, dates, or the saved company sorting. Your display sorting can affect where the card appears.
 
 After reopening, the card leaves this view. Choose **Show** in the notice to switch to **All Open** and select it. You can then book more parts. **Reopened** with the time appears on PDA and Planner cards. Its explanation names the person, date, time, machine when available, and queue placement. The badge disappears when the operation is completed or cancelled again.
 
-**No completed operations yet** means this machine has none to show. Refresh if the list cannot be loaded. If reopening fails, review the message before trying again. **Set on hold** stays visible but disabled when the template blocks reopening. Hover over or tap it to read **Locked for this machine (PDA template).** It is absent on **Handed over** parts. Ask your planner about reversing a handover. Follow [Reopen a Completed Operation](/en/platform-intro/workflows/data-acquisition#reopen-completed).
+**No completed operations yet** means this machine has none to show. Refresh if the list cannot be loaded. If reopening fails, review the message before trying again. **Reopen (on hold)** stays visible but disabled when the template blocks reopening. Hover over or tap it to read **Locked for this machine (PDA template).** It is absent on **Handed over** parts. Ask your planner about reversing a handover. Follow [Reopen a Completed Operation](/en/platform-intro/workflows/data-acquisition#reopen-completed).
 
 ## Check Assisted Interval Times
 
@@ -359,7 +363,7 @@ When the machine starts again, your choice is saved onto that downtime. To corre
 
 A reason chosen by the machine operator or set by hand takes priority. When [automatic break labels](/en/platform-intro/pages/break-settings) are enabled, an eligible break's reason comes next. **Downtime reason rules** apply to the remaining idle or off time; without a matching reason, the time stays unlabelled. Follow [choose a downtime reason](/en/platform-intro/workflows/data-acquisition#label-downtime-with-an-available-reason).
 
-Automatic break labels appear only after downtime ends, not in the running downtime's tooltip. If the machine operator chooses a reason after the downtime ended, that reason replaces the break label for the whole downtime, also when the downtime had been split into parts around the break. Parts whose reason someone set or cleared by hand keep that choice. A reason you set or clear by hand is never replaced by automatic break labelling.
+Check automatic break reasons on the timeline after the downtime ends.
 
 **Downtime Reason** offers only the reasons available on this machine. An Admin can leave the machine with no available reasons. You then cannot choose a downtime reason; ask an Admin to check the selection if you need one. A tile can show a code in its corner. Use the category chips above the tiles to narrow the list; these appear only when reasons have categories.
 
@@ -436,6 +440,12 @@ Your Admin can limit sound to active shifts. This limits sound, not the warning 
 If an Admin enables **Reasons before the shift ends** for this machine, the PDA page asks about finished idle stops in this shift that still have no reason and meet the chosen minimum length. It shows up to 20 stops, oldest first, and waits while another PDA question is open. Stops already labelled as breaks are counted separately and do not need another choice.
 
 Check each time range and preselected suggestion. Use **Change** or **Choose** to select an available reason, then **Done** to return. Save with the button showing how many reasons will be saved. Suggestions are not saved on their own; unselected stops remain without a reason. **Later** closes the window and asks once more at shift end. After that, unanswered stops remain unknown in reports. Follow [review the shift’s missing reasons](/en/platform-intro/workflows/data-acquisition#shift-end-reasons).
+
+<a id="split-downtime" />
+
+### Give a Downtime Several Reasons
+
+Choose **Split downtime** on a finished stop, move the handles, pick each part’s reason and choose **Save**; **+ Part** adds a third part. Follow [split a downtime](/en/platform-intro/workflows/data-acquisition#split-downtime).
 
 ## Main Entities
 
