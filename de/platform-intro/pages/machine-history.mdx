@@ -72,7 +72,7 @@ Zum stündlichen Trend-Diagramm unten auf der Seite findest du eine Erklärung u
 
 Wählen Sie den Pfeil neben dem Maschinennamen in der Pfadzeile oben auf der Seite zum Maschinenwechsel. Der Name selbst öffnet weiterhin die Maschinenseite. Die Liste zeigt Ihre Maschinen nach Halle gruppiert; die aktuelle Maschine hat ein Häkchen. Bei mehr als 8 Maschinen nutzen Sie **Maschinen suchen…**. ↑/↓ und Enter wählen, Esc schließt.
 
-Beim Wechsel bleiben der Zeitraum und die Auswahl **1W** / **1M** / **3M** erhalten. Die gleichnamige Schicht wird ausgewählt, auch bei einer anderen Schichtreihenfolge. Gibt es auf der anderen Maschine keine gleichnamige Schicht, wird **Alle Schichten** gewählt. Die Zurück-Funktion des Browsers öffnet die vorherige Maschine mit ihrem vorherigen Zeitraum. Folgen Sie [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review).
+Beim Wechsel bleiben der Zeitraum und die Auswahl **1W** / **1M** / **3M** erhalten. Die gleichnamige Schicht wird ausgewählt, auch bei einer anderen Schichtreihenfolge. Gibt es auf der anderen Maschine keine gleichnamige Schicht, wird der erste Reiter gewählt. Die Zurück-Funktion des Browsers öffnet die vorherige Maschine mit ihrem vorherigen Zeitraum. Folgen Sie [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review).
 
 ## Bearbeitete Aufträge prüfen
 
@@ -110,11 +110,21 @@ Ohne erfasste Arbeit behält der Bereich seinen Platz und zeigt statt eines Diag
 
 Fehlende Zustandsangaben sind davon getrennt: Die Zustandszeile kann **Keine Maschinenzustände in diesem Zeitraum.** zeigen, der gewählte Arbeitsgang **Keine Maschinenzustände für diesen Arbeitsgang.** Folgen Sie [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review).
 
-## All Day oder geplante Schichtzeit?
+## Ganzer Tag oder Schichtzeit?
 
-Bei Maschinen mit geplanten Schichten verwendet **Ganzer Tag** 24 Stunden und **Geplant** die geplante Schichtzeit. Gleichen Sie Modus, Datumsbereich und Einbeziehung von Tagen ohne Produktion beim Durchschnittsvergleich ab. Arbeitsplätze haben keine sensorbasierte Analyse.
+Öffne den Pfeil am ersten Schichtreiter und wähle **Ganzer Tag** oder **Schichtzeit**. Der erste Reiter trägt den gewählten Namen. Die einzelnen Schichtreiter zeigen weiterhin jeweils eine Schicht.
 
-**AVL** bedeutet Verfügbarkeit; **PRO** bedeutet Leistung. Die zeitbasierten Watchmen-Definitionen weichen von üblichen OEE-Definitionen ab. Prüfen Sie [Berechnungen](/de/platform-intro/concepts/calculations#oee) vor dem Zeitraumvergleich.
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+
+Ein Admin legt die Startansicht unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** fest. Zunächst gilt **Ganzer Tag**. Deine Auswahl auf einer Seite gilt vorübergehend. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+
+Auf dem ersten Reiter verwenden Kennzahlen, Diagramme, Zyklen, Energie und Stillstandsgründe die gewählte Ansicht. Tage ohne Schichten zählen nicht zu Schichtzeit-Durchschnitten für Prozentwerte und Zykluszeiten. Prozentdiagramme zeigen für diese Tage eine Lücke. Ohne Schichten im gesamten Zeitraum erscheint **In diesem Zeitraum sind keine Schichten geplant**.
+
+Wenn genügend Platz vorhanden ist, zeigt der erste Reiter auch den Zeitraum: 00:00 – 24:00 bei **Ganzer Tag** oder die zusammengefassten Schichtzeiträume bei **Schichtzeit**. (+1) bedeutet, dass das Ende am nächsten Tag liegt. Zeige darauf, um die einzelnen Schichten zu sehen.
+
+Eine Nachtschicht gehört zum Tag ihres Beginns. Aktive Schichten zählen ebenfalls. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt.
+
+Gleiche beim Vergleich von Durchschnitten Ansicht, Zeitraum und Auswahl von Tagen ohne Produktion ab. Arbeitsplätze haben keine sensorbasierte Analyse. Die [Berechnungen](/de/platform-intro/concepts/calculations#oee) erklären die Zeitdefinitionen.
 
 ## Aktive Schichten verstehen
 

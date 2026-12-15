@@ -6,6 +6,38 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-15" description="v1.5.236" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
+  {/* commits: 2cf1d225, 00a287b3, 4a5eecab, 63481bc5, 8653d311, a6d8e6ac, ec9ea38b, 076b1578, 79dca4b8, 30efc7df, 137269d2, 45682557, 4ef64540, cbcb0205, 8a8edb83, 583b84e0, 3d3b2a13, 68dfd37e, fc957e6c, b7e5e799, 319ac88a, a4fa1da5, 6d90a927, 7bf4e6ed, 38024ade, 467a468f, eb6f224b, 30e386f9, 40c5990c, b411bd2a, 25822aa8, 1e8bf43b, f052f3e7 */}
+
+  **Release-Datum:** 15. Dezember 2026
+
+  ### Neue Funktionen
+
+  #### [Tageswerte für 24 Stunden oder Schichten wählen](/de/platform-intro/pages/admin-panel#day-figures)
+  {/* feature: day-figures */}
+
+  Du kannst jetzt auf der Maschinenseite, in der Maschinenhistorie, der Zeitleistenanalyse und den Organisationsstatistiken **Ganzer Tag** oder **Schichtzeit** wählen. Auf den Maschinenseiten öffnest du dazu den Pfeil am ersten Schichtreiter. Die anderen beiden Seiten haben einen Umschalter. Versus behält **Ganzer Tag** (bisher **Alle Schichten**) und seine einzelnen Schichtreiter.
+
+  Admins wählen den Unternehmensstandard unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** im Bereich **Tageswerte** und anschließend **Speichern**. Zunächst gilt **Ganzer Tag**. Die Auswahl auf einer Seite gilt vorübergehend. Berichte in Version 2 einschließlich Vergleichszeitraum und die Rangfolge der Maschinenkarten folgen dem Unternehmensstandard. Folge [Standard festlegen](/de/platform-intro/workflows/shift-management#day-figures).
+
+  Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird. Tage ohne Schichten zeigen einen Hinweis und zählen in Maschinenhistorie und Zeitleistenanalyse nicht zu Schichtzeit-Durchschnitten.
+
+  ### Verbesserungen
+
+  #### [Zeitraumergebnisse im Blick behalten](/de/platform-intro/pages/org-stats)
+  {/* feature: org-stats-focus */}
+
+  Die Schaltfläche **XLSX herunterladen** ist jetzt weiß und zeigt vor dem Text ein Downloadsymbol. Die Bereiche „**Ranglisten in diesem Zeitraum**“ bleiben erhalten. Die Karten „**OEE-Rang**“ und „**Leistungsrang**“ entfallen.
+
+  ### Fehlerbehebungen
+
+  #### [Zusammengefasste Schichten passend vergleichen](/de/platform-intro/pages/org-stats)
+  {/* feature: day-figures-weighting */}
+
+  Die Prozentwerte für zusammengefasste Schichten in den Organisationsstatistiken berücksichtigen jetzt die Zeit jeder Schicht. Eine kurze Schicht hat dadurch nicht mehr denselben Einfluss wie eine lange.
+
+</Update>
+
 <Update label="2026-12-15" description="v1.5.235" tags={["Fehlerbehebung"]}>
   {/* commits: 15d1645a */}
 

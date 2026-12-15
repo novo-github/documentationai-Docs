@@ -72,7 +72,7 @@ For the hourly trend chart at the bottom of the page, see [read the trend chart]
 
 Select the arrow beside the machine name in the breadcrumb path at the top of the page to switch machines. The name itself still opens the machine page. The list shows your machines grouped by hall, with the current machine checked. With more than 8 machines, use **Search machines…**; ↑/↓ and Enter choose, and Esc closes.
 
-Switching keeps the date range and the **1W** / **1M** / **3M** choice, and selects the shift with the same name even if the shifts are listed in a different order. If the other machine has no shift with that name, **All Shifts** is selected. Browser Back returns to the previous machine with its previous range. Follow [review machine history](/en/platform-intro/workflows/machine-history-review).
+Switching keeps the date range and the **1W** / **1M** / **3M** choice, and selects the shift with the same name even if the shifts are listed in a different order. If the other machine has no shift with that name, the first tab is selected. Browser Back returns to the previous machine with its previous range. Follow [review machine history](/en/platform-intro/workflows/machine-history-review).
 
 ## Review Worked Orders
 
@@ -112,11 +112,21 @@ Without recorded work, the section keeps its space and shows **No orders were wo
 
 Missing state information is separate: the state row can show **No machine state data in this period.** and the selected operation can show **No machine state data for this operation.** Follow [Review Machine History](/en/platform-intro/workflows/machine-history-review).
 
-## All Day or Planned Shift Time?
+## Whole Day or Shift Time?
 
-For machines using scheduled shifts, **All Day** uses 24 hours and **Planned** uses scheduled shift time. Match this mode, the date range, and the zero-output-day choice when comparing averages. Work centers have no sensor-based analytics.
+Open the arrow on the first shift tab and choose **Whole day** or **Shift time**. The first tab takes the chosen name; individual shift tabs still show one shift.
 
-**AVL** means Availability; **PRO** means Performance. Watchmen's time-based definitions differ from textbook OEE. Use [calculations](/en/platform-intro/concepts/calculations#oee) to interpret them before comparing periods.
+**Whole day** counts the full local day from midnight to midnight. **Shift time** combines the shifts of that day. A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used.
+
+An Admin sets the opening view in **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display**. It starts as **Whole day**. Your choice on a page is temporary; opening a page again uses the company default.
+
+The first tab uses the chosen view for tiles, charts, cycles, energy and downtime reasons. Days without shifts are left out of shift-time percentage and cycle-time averages. Percentage charts show a gap for those days. If the whole period has no shifts, **No shifts planned in this period** appears.
+
+Where space allows, the first tab also shows the time range: 00:00 – 24:00 for **Whole day**, or the combined shift ranges for **Shift time**. (+1) means an end on the next day. Hover to see the individual shifts.
+
+A night shift belongs to the day it starts. Active shifts count too. If two shifts overlap, the overlapping hours are counted twice in **Shift time**.
+
+Match the view, date range and zero-output-day choice when comparing averages. Work centers have no sensor-based analytics. See [calculations](/en/platform-intro/concepts/calculations#oee) for the time definitions.
 
 ## Understand Active Shifts
 

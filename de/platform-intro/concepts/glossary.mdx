@@ -197,11 +197,19 @@ Klassische Maschinenalarme mit Bedingungen, Empfängern und E-Mail-, SMS- oder W
 
 [Mehr erfahren](/de/platform-intro/pages/alert-rules#outside-shift).
 
-### All Day / Planned
+### Ganzer Tag / Schichtzeit
 
-Analyseumfang: voller 24-Stunden-Tag gegenüber geplanter Schichtzeit. Vergleichen Sie denselben Modus.
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
 
-[Mehr erfahren](/de/platform-intro/pages/machine-history).
+Diese Auswahl ersetzt **Ganzer Tag** / **Geplant** in den Organisationsstatistiken. Der erste Maschinenreiter hieß zuvor **Alle Schichten** und zeigt jetzt die gewählte Ansicht.
+
+### Tageswerte / Datenanzeige
+
+Ein Admin legt die Startansicht unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** fest. Zunächst gilt **Ganzer Tag**. Deine Auswahl auf einer Seite gilt vorübergehend. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+
+Berichte in Version 2 und die Rangfolge der Maschinenkarten folgen dem Unternehmensstandard. Versus behält **Ganzer Tag**.
+
+[Mehr erfahren](/de/platform-intro/pages/admin-panel#day-figures).
 
 ### Ansichtsoptionen
 

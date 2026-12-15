@@ -40,11 +40,11 @@ The table keeps its headings at the top below **Filter Float** and its machine c
 
 ## Shifts, Shift Groups, and Active Shifts
 
-A **Shift (Schicht)** has a start, end, and optional breaks. A **Shift group (Schichtgruppe)** is a weekly pattern of shifts by weekday assigned to machines. **Whole day** covers the full day.
+A **Shift (Schicht)** has a start, end, and optional breaks. A **Shift group (Schichtgruppe)** is a weekly pattern of shifts by weekday assigned to machines.
 
 **This machine uses active shifts** means that the machine follows activity instead of the weekly shift schedule. An **Active shift** starts at idle, production, or preparation. The shift group stays assigned but is not used. Switching on removes scheduled shifts from today onward and keeps shifts already recorded today. Switching off ends the running active shift immediately and creates scheduled shifts from the group from today. Admins change this in [Machine Configuration](/en/platform-intro/workflows/machine-configuration).
 
-For machines using scheduled shifts, **All Day** uses 24 hours while **Planned** uses scheduled shift time. A changed schedule can therefore change the time window being compared.
+**Whole day** counts all 24 hours. **Shift time** counts only the planned shifts of that day. A changed schedule can therefore change the time window being compared.
 
 ## Main Entities
 

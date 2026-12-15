@@ -9,6 +9,13 @@ Die Watchmen-Plattform verbindet Produktionsmengen und Maschinenzeiten. Vergleic
 
 | Ihre Frage | Zur Antwort |
 | --- | --- |
+| Warum ist meine OEE bei Schichtzeit höher? | [Antwort](/de/help-center/faq/production-metrics#day-figures) |
+| Wo lege ich fest, was mein Team standardmäßig sieht? | [Antwort](/de/help-center/faq/production-metrics#day-figures-default) |
+| Warum wechselt meine Tagesansicht beim erneuten Öffnen zurück? | [Antwort](/de/help-center/faq/production-metrics#day-figures-reset) |
+| Warum fehlen bei Schichtzeit Werte oder entstehen Lücken? | [Antwort](/de/help-center/faq/production-metrics#day-figures-no-shifts) |
+| Was bedeutet (+1) neben den Schichtzeiten? | [Antwort](/de/help-center/faq/production-metrics#day-figures-times) |
+| Warum kann ich in Versus keine Schichtzeit wählen? | [Antwort](/de/help-center/faq/production-metrics#versus-whole-day) |
+| Wo sind die Ranglistenkarten für OEE und Leistung? | [Antwort](/de/help-center/faq/production-metrics#org-rank-cards) |
 | Wie viele produzierte Teile sind Gutteile? | [Qualität](#quality) |
 | Welcher Anteil des ausgewählten Zeitraums entfällt auf die Produktion? | [Verfügbarkeit](#availability) |
 | Welcher Anteil der Einschaltzeit entfällt auf Produktion oder Vorbereitung? | [Leistung](#performance) |
@@ -287,7 +294,7 @@ Der Seitenbereich lädt die gespeicherten Intervalle neu und aktualisiert sofort
 
 ## Wie wechsle ich Maschinen, ohne das Datum erneut zu wählen?
 
-Wählen Sie auf der Maschinenseite den Maschinennamen in der Pfadzeile oben auf der Seite und eine andere Maschine. Der Tag bleibt ausgewählt. Nutzen Sie in der Historie den Pfeil neben dem Namen, um Zeitraum und Tab zu behalten. Die Schicht bleibt anhand ihres Namens ausgewählt, auch bei einer anderen Reihenfolge. Gibt es auf der anderen Maschine keine gleichnamige Schicht, gilt **Alle Schichten**. Die Zurück-Funktion des Browsers stellt den vorherigen Zeitraum wieder her. Folgen Sie [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review).
+Wählen Sie auf der Maschinenseite den Maschinennamen in der Pfadzeile oben auf der Seite und eine andere Maschine. Der Tag bleibt ausgewählt. Nutzen Sie in der Historie den Pfeil neben dem Namen, um Zeitraum und Tab zu behalten. Die Schicht bleibt anhand ihres Namens ausgewählt, auch bei einer anderen Reihenfolge. Gibt es auf der anderen Maschine keine gleichnamige Schicht, wird der erste Reiter ausgewählt. Die Zurück-Funktion des Browsers stellt den vorherigen Zeitraum wieder her. Folgen Sie [Maschinenhistorie prüfen](/de/platform-intro/workflows/machine-history-review).
 
 <a id="switch-machine-search" />
 
@@ -342,3 +349,45 @@ Bei ausgeschlossenen geplanten Stillständen hat diese Schicht keine geplante Pr
 ## Wer kann die OEE-Qualität ändern und ändern sich alte Berichte?
 
 Admins stellen **Grundinformationen → OEE-Berechnung → Qualität für OEE** in den Maschineneinstellungen ein; der Standardwert ist 95 %. Speichern ändert auch die Kennzahlen vergangener Tage. [Qualitätseinstellung](/de/platform-intro/pages/machine-configuration#oee-quality).
+
+<a id="day-figures" />
+
+## Warum ist meine OEE bei Schichtzeit höher?
+
+Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird. OEE, Verfügbarkeit, Leistung, Produktionszeit, Leerlaufzeit, ausgeschaltete Zeit und Energie folgen deiner Auswahl. OEE und Leistung berücksichtigen die gemeinsame Zeit statt des Durchschnitts der Schichtprozente. [Tageswerte wählen](/de/platform-intro/pages/machine-history).
+
+<a id="day-figures-default" />
+
+## Wo lege ich fest, was mein Team standardmäßig sieht?
+
+Ein Admin kann unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** im Bereich **Tageswerte** die Option **Ganzer Tag** oder **Schichtzeit** und anschließend **Speichern** wählen. Dies gilt für Maschinenseite, Maschinenhistorie, Zeitleistenanalyse und Organisationsstatistiken sowie Berichte in Version 2 und die Rangfolge der Maschinenkarten. Versus behält **Ganzer Tag**. [Standard festlegen](/de/platform-intro/workflows/shift-management#day-figures).
+
+<a id="day-figures-reset" />
+
+## Warum wechselt meine Tagesansicht beim erneuten Öffnen zurück?
+
+Deine Auswahl gilt vorübergehend. Jede Seite öffnet wieder mit dem Unternehmensstandard. Auf Maschinenseite und Maschinenhistorie verwende den Pfeil am ersten Schichtreiter. Zeitleistenanalyse und Organisationsstatistiken haben den Umschalter **Ganzer Tag** / **Schichtzeit**. Bitte einen Admin, den Standard zu ändern, wenn dein Team eine andere Startansicht benötigt. [Tageswerte einstellen](/de/platform-intro/pages/admin-panel#day-figures).
+
+<a id="day-figures-no-shifts" />
+
+## Warum fehlen bei Schichtzeit Werte oder entstehen Lücken?
+
+**An diesem Tag sind keine Schichten geplant** bedeutet, dass es für den Tag keine Schichten zum Zusammenfassen gibt. **In diesem Zeitraum sind keine Schichten geplant** bedeutet, dass dies für die gesamte Auswahl gilt. In Maschinenhistorie und Zeitleistenanalyse senken Tage oder Maschinen ohne Schichten die Schichtzeit-Prozentdurchschnitte nicht. Historiendiagramme zeigen für diese Tage Lücken. Wähle **Ganzer Tag**, um vollständige Tage zu prüfen. [Historie prüfen](/de/platform-intro/workflows/machine-history-review).
+
+<a id="day-figures-times" />
+
+## Was bedeutet (+1) neben den Schichtzeiten?
+
+Die Schicht endet am nächsten Tag und gehört zum Tag ihres Beginns. Bei **Schichtzeit** erscheinen direkt aneinander anschließende Schichten als ein Zeitraum. Getrennte Zeiträume sind durch einen Punkt getrennt. Zeige darauf, um jede Schicht zu sehen. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt. [Zeiträume lesen](/de/platform-intro/pages/machine-details).
+
+<a id="versus-whole-day" />
+
+## Warum kann ich in Versus keine Schichtzeit wählen?
+
+Versus vergleicht Maschinenzeitleisten auf einer gemeinsamen Zeitachse. Der erste Reiter bleibt unabhängig vom Unternehmensstandard bei **Ganzer Tag** mit 00:00 – 24:00. Nutze einzelne Schichtreiter zum Schichtvergleich oder die Maschinenhistorie für zusammengefasste Schichtwerte. [Maschinen vergleichen](/de/platform-intro/workflows/compare-machines).
+
+<a id="org-rank-cards" />
+
+## Wo sind die Ranglistenkarten für OEE und Leistung?
+
+Die Bereiche „**Ranglisten in diesem Zeitraum**“ bleiben erhalten. Die Karten „**OEE-Rang**“ und „**Leistungsrang**“ entfallen. Nutze die Zeitraumdiagramme für Unternehmensergebnisse oder Versus zum Maschinenvergleich. [Organisationsstatistiken](/de/platform-intro/pages/org-stats).

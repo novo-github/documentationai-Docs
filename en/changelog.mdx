@@ -6,6 +6,38 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-15" description="v1.5.236" tags={["feature", "improvement", "fix"]}>
+  {/* commits: 2cf1d225, 00a287b3, 4a5eecab, 63481bc5, 8653d311, a6d8e6ac, ec9ea38b, 076b1578, 79dca4b8, 30efc7df, 137269d2, 45682557, 4ef64540, cbcb0205, 8a8edb83, 583b84e0, 3d3b2a13, 68dfd37e, fc957e6c, b7e5e799, 319ac88a, a4fa1da5, 6d90a927, 7bf4e6ed, 38024ade, 467a468f, eb6f224b, 30e386f9, 40c5990c, b411bd2a, 25822aa8, 1e8bf43b, f052f3e7 */}
+
+  **Release date:** December 15, 2026
+
+  ### New Features
+
+  #### [Choose whether day figures cover 24 hours or shifts](/en/platform-intro/pages/admin-panel#day-figures)
+  {/* feature: day-figures */}
+
+  You can now choose **Whole day** or **Shift time** on Machine Day, Machine History, Timeline Analysis and Organization Statistics. The machine pages use the arrow on the first shift tab; the other two pages have a switch. Versus keeps **Whole day** (previously **All Shifts**) and its individual shift tabs.
+
+  Admins set the company default in **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display** under **Day figures**, then select **Save**. It starts as **Whole day**. Page choices are temporary. Version 2 reports, including the comparison period, and machine-card ranking follow the company default. Follow [set the default](/en/platform-intro/workflows/shift-management#day-figures).
+
+  A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used. Days without shifts show a notice and are left out of shift-time averages in Machine History and Timeline Analysis.
+
+  ### Improvements
+
+  #### [Focus on period results](/en/platform-intro/pages/org-stats)
+  {/* feature: org-stats-focus */}
+
+  The **Download Report (XLSX)** button is now white, with a download icon before the text. The “**Rankings This Period**” panels stay. The “**OEE Rank**” and “**Performance Rank**” cards are gone.
+
+  ### Fixes
+
+  #### [Compare combined shifts fairly](/en/platform-intro/pages/org-stats)
+  {/* feature: day-figures-weighting */}
+
+  The combined-shift percentages in Organization Statistics now reflect the time in each shift. A short shift no longer has the same influence as a long shift.
+
+</Update>
+
 <Update label="2026-12-15" description="v1.5.235" tags={["fix"]}>
   {/* commits: 15d1645a */}
 

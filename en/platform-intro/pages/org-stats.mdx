@@ -1,6 +1,6 @@
 ---
 title: "Organization Statistics"
-description: "A responsive organization dashboard for production states, performance rankings, and operational energy indicators."
+description: "A responsive organization dashboard for production states, period results, and operational energy indicators."
 ---
 
 ## Overview
@@ -22,7 +22,6 @@ Users open it from the main navigation when the role allows it.
 
 - Live distribution of producing, idle, stopped, and preparation states.
 - Performance views by day, week, month, custom date range, or shift.
-- Rankings of machines and machine operators for OEE and performance.
 - Energy consumption, energy wastage, associated costs, and rated targets.
 - Operational-impact indicators and daily energy trends.
 
@@ -73,13 +72,22 @@ Each bar shows estimated CO₂ tonnes per day, week or month for the chosen shif
 ## What You Can Do
 
 - Compare production performance across the selected period or shift.
-- Review rankings of machines and machine operators.
 - Monitor energy and operational-impact indicators.
 - Use the page as a starting point before drilling into more focused machine or report pages.
 
+### Choose Day Figures
+
+Use the **Whole day** / **Shift time** switch to choose the view. In **Shift time**, choose **All** for the combined shifts or a named shift for that shift alone. Combined OEE, availability and performance use the combined time, so short and long shifts contribute according to their duration.
+
+**Whole day** counts the full local day from midnight to midnight. **Shift time** combines the shifts of that day. A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used.
+
+An Admin sets the opening view in **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display**. It starts as **Whole day**. Your choice on a page is temporary; opening a page again uses the company default.
+
+Refreshing returns to the company default and selects **All**. The “**Rankings This Period**” panels stay. The “**OEE Rank**” and “**Performance Rank**” cards are gone.
+
 ### Download a report
 
-As an Admin, choose **Download Report (XLSX)** beside the refresh button. The export dialog is also titled **Download Report (XLSX)**. The report includes all machines of the company for the date range shown, without work centers. The **All Day** / **Planned** shift filter does not change which machines are included.
+As an Admin, choose **Download Report (XLSX)** beside the refresh button. The **Download Report (XLSX)** button is now white, with a download icon before the text. The export dialog is also titled **Download Report (XLSX)**. The report includes all machines of the company for the date range shown, without work centers. The day-figures choice does not change which machines are included. Version 2 day figures follow the company default, rather than your temporary choice on this page.
 
 For example, before a Monday meeting, choose last month’s date range to download a report for all machines.
 
@@ -109,7 +117,7 @@ Energy consumption is measured in kilowatt-hours. **CO₂** is an emission estim
 
 Downtime reason bars and pie charts mark planned-stop reasons **Planned**. Their full durations remain in the charts and totals. The tag stays visible even when planned stops are counted in OEE. See [Break Settings](/en/platform-intro/pages/break-settings) for how they affect the key figures.
 
-The downtime-reasons chart adds up the reasons of the chosen period per reason for all machines on the page. The **All Day** tab shows whole days; **Planned** shows the chosen shift. With no reasons, it shows **No downtime reasons in this period**.
+The downtime-reasons chart adds up the reasons of the chosen period per reason for all machines on the page. **Whole day** shows full days. **Shift time** shows combined shifts with **All**, or the named shift you select. With no reasons, it shows **No downtime reasons in this period**.
 
 Downtime chart labels include a reason's code when one is set. Short labels may be cut off; hover over a bar or pie slice to read the full name, code, and category. Categories help identify reasons; the charts still group by reason.
 

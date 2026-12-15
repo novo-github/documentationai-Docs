@@ -34,6 +34,20 @@ Open this page by selecting a machine from the Machines page or clicking its col
 
 To compare another machine on the same day, select the machine name in the breadcrumb path at the top of the page. The list shows only machines you can access, grouped by hall when there is more than one group. A check mark identifies the current machine. With more than 8 machines, use **Search machines…** to narrow the list. Choose with ↑/↓ and Enter; Esc closes it. Switching keeps the selected day. Follow [monitor a machine live](/en/platform-intro/workflows/live-machine-monitoring).
 
+### Choose Day Figures
+
+Open the arrow on the first shift tab and choose **Whole day** or **Shift time**. The first tab takes the chosen name; individual shift tabs still show one shift.
+
+**Whole day** counts the full local day from midnight to midnight. **Shift time** combines the shifts of that day. A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used.
+
+An Admin sets the opening view in **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display**. It starts as **Whole day**. Your choice on a page is temporary; opening a page again uses the company default.
+
+On the first tab, **Shift time** changes the key figures, cycles, energy and downtime reasons to the combined shifts. The machine timeline, downtime-reason timeline and hourly energy chart span the first shift start to the last shift end. Gaps between shifts are greyed out; hourly energy bars appear only for hours touching a shift.
+
+The time display beside the tabs shows 00:00 – 24:00 for **Whole day**. For **Shift time**, touching shifts share one range; separate ranges are divided by a dot. (+1) marks an end on the next day. Hover over the range to see each shift and its times. With no shifts, **No shifts planned on this day** replaces the figures and no time range appears.
+
+A night shift belongs to the day it starts. Active shifts count too. If two shifts overlap, the overlapping hours are counted twice in **Shift time**.
+
 ## Worked Orders and Up Next
 
 **Worked** opens by default. It shows operations worked on the date selected at the top of the page, with running work first and recent work after it. Use the page's date controls to change the day. Today's list refreshes every minute while you view it. **See earlier days in the machine history** opens the longer review period.

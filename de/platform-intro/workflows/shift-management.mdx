@@ -77,10 +77,31 @@ Nutzen Sie diesen Ablauf, wenn Stillstände in Leerlauf oder Aus während geplan
 
 Zum Beenden der automatischen Kennzeichnung schalten Sie **Pausen automatisch kennzeichnen** aus und wählen **Speichern**. Gespeicherte Pausengründe bleiben erhalten. Ihre Auswahl wird ausgegraut und die Tabelle blendet sie aus. Die [Pauseneinstellungen](/de/platform-intro/pages/break-settings) erklären Beispiele und Grenzen.
 
+<a id="day-figures" />
+
+## Unternehmensstandard für Tageswerte festlegen
+
+Als Admin wählst du, ob Tageswerte zunächst 24 Stunden oder die zusammengefassten Schichten des Tages zeigen. Du brauchst Admin-Zugriff. Prüfe für **Schichtzeit**, ob die Maschinen geplante oder aktive Schichten haben.
+
+<Steps>
+  <Step title="Datenanzeige öffnen" icon="arrow-right" title-type="p">
+    Öffne **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige**. Die Schaltfläche steht neben **Pauseneinstellungen**.
+  </Step>
+  <Step title="Ansicht wählen" icon="arrow-right" title-type="p">
+    Wähle unter **Tageswerte** die Option **Ganzer Tag** für Mitternacht bis Mitternacht oder **Schichtzeit** für die zusammengefassten Schichten des Tages. Zunächst gilt **Ganzer Tag**. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+  </Step>
+  <Step title="Speichern und eine Maschine prüfen" icon="arrow-right" title-type="p">
+    Wähle **Speichern** und öffne eine Maschinenseite. Der erste Schichtreiter sollte die gewählte Ansicht zeigen. Über seinen Pfeil kannst du die andere Ansicht vorübergehend prüfen. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+  </Step>
+</Steps>
+
+Der Standard gilt für Maschinenseite, Maschinenhistorie, Zeitleistenanalyse und Organisationsstatistiken. Berichte in Version 2 verwenden ihn für Tageswerte und den vorherigen Vergleichszeitraum. Auch die Rangfolge der Maschinenkarten folgt dieser Auswahl. Versus behält **Ganzer Tag**. Mehr zu [Einstellungen und Grenzen](/de/platform-intro/pages/admin-panel#day-figures).
+
 ## Entscheidungspunkte
 
 - Ob eine neue Schicht eigenständig bestehen soll oder zu einer vorhandenen Gruppe gehört.
 - Wählen Sie für automatische Gründe, ob nur die Pause oder der ganze Stillstand den Grund erhalten soll.
+- Wähle **Ganzer Tag**, um Zeit außerhalb von Schichten einzubeziehen, oder **Schichtzeit**, um nur Schichtstunden zu prüfen.
 
 ## Erwartetes Ergebnis
 
@@ -92,6 +113,8 @@ Die Plattform kann die Schichteinrichtung für die Wochenplanung und die täglic
 - Das Bearbeiten einer gemeinsamen Schichtstruktur kann mehrere Maschinen betreffen.
 - Ist der Pausengrund ausgegraut, speichern Sie **Pausen automatisch kennzeichnen** als eingeschaltet und warten Sie, bis die Einstellungen geladen sind. Scheitert das Laden, öffnen Sie **Pauseneinstellungen** erneut und versuchen Sie es noch einmal.
 - Ein laufender Stillstand erhält noch keinen automatischen Pausengrund. Früher beendete Stillstände bleiben unverändert.
+
+Bei **Schichtzeit** zeigen Tage ohne Schichten einen Hinweis. Eine Nachtschicht gehört zum Tag ihres Beginns. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt.
 
 ## Verwandte Seiten
 

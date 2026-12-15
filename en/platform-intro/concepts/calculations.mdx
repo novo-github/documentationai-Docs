@@ -5,7 +5,7 @@ description: "Definitions, formulas, units, filters, and limits for Watchmen OEE
 
 ## Compare the Same Data Before Comparing Numbers
 
-Match the machine, period, shift, and quantity source. **All Day** uses the full 24 hours; **Planned** uses scheduled shift time. A work center has no AVA sensor KPIs and is excluded from machine-state counters and analytics.
+Match the machine, period, shift, and quantity source. **Whole day** uses the full local day from midnight to midnight; **Shift time** combines that day’s shifts, including active shifts. A night shift belongs to its start day. Percentages use the combined durations rather than the average of shift percentages. If two shifts overlap, the overlapping hours are counted twice in **Shift time**. See [day figures](/en/platform-intro/pages/admin-panel#day-figures). A work center has no AVA sensor KPIs and is excluded from machine-state counters and analytics.
 
 This reference separates definitions visible in the platform from calculations that still need confirmation. For abbreviations such as **AVL**, **PRO**, **MA**, and **AA**, use the [glossary](/en/platform-intro/concepts/glossary).
 

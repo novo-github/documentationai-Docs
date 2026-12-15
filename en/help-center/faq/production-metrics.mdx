@@ -9,6 +9,13 @@ The Watchmen Platform combines production quantities and machine time to help yo
 
 | Your question | Read the answer |
 | --- | --- |
+| Why is my OEE higher in Shift time? | [Answer](/en/help-center/faq/production-metrics#day-figures) |
+| Where do I set what my team sees by default? | [Answer](/en/help-center/faq/production-metrics#day-figures-default) |
+| Why does my day view change back when I reopen the page? | [Answer](/en/help-center/faq/production-metrics#day-figures-reset) |
+| Why are there no figures or gaps in Shift time? | [Answer](/en/help-center/faq/production-metrics#day-figures-no-shifts) |
+| What does (+1) mean beside the shift times? | [Answer](/en/help-center/faq/production-metrics#day-figures-times) |
+| Why can’t I choose Shift time in Versus? | [Answer](/en/help-center/faq/production-metrics#versus-whole-day) |
+| Where did the OEE and performance ranking cards go? | [Answer](/en/help-center/faq/production-metrics#org-rank-cards) |
 | How many produced units are good? | [Quality](#quality) |
 | How much of the selected time was spent producing? | [Availability](#availability) |
 | How much switched-on time was used for production or preparation? | [Performance](#performance) |
@@ -287,7 +294,7 @@ The panel reloads the saved intervals and updates the row’s interval count imm
 
 ## How do I switch machines without choosing the date again?
 
-On the machine page, select the machine name in the breadcrumb path at the top of the page and choose another machine; the day stays selected. In history, use the arrow beside the name to keep the date range and tab. The shift is kept by name, even with a different shift order. If the other machine has no shift with that name, **All Shifts** is selected. Browser Back restores the earlier machine’s range. Follow [review machine history](/en/platform-intro/workflows/machine-history-review).
+On the machine page, select the machine name in the breadcrumb path at the top of the page and choose another machine; the day stays selected. In history, use the arrow beside the name to keep the date range and tab. The shift is kept by name, even with a different shift order. If the other machine has no shift with that name, the first tab is selected. Browser Back restores the earlier machine’s range. Follow [review machine history](/en/platform-intro/workflows/machine-history-review).
 
 <a id="switch-machine-search" />
 
@@ -342,3 +349,45 @@ With planned stops excluded, that shift has no planned production time. Its figu
 ## Who can change OEE quality, and will old reports change?
 
 Admins set **Basic Information → OEE calculation → Quality for OEE** in machine settings; the default is 95%. Saving also changes past-day figures. [Quality settings](/en/platform-intro/pages/machine-configuration#oee-quality).
+
+<a id="day-figures" />
+
+## Why is my OEE higher in Shift time?
+
+A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used. OEE, availability, performance, production time, idle time, off time and energy all follow your choice. OEE and performance use the combined time rather than the average of shift percentages. [Choose day figures](/en/platform-intro/pages/machine-history).
+
+<a id="day-figures-default" />
+
+## Where do I set what my team sees by default?
+
+An Admin can open **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display**, choose **Whole day** or **Shift time** under **Day figures**, then **Save**. It applies to Machine Day, Machine History, Timeline Analysis and Organization Statistics, and to Version 2 reports and machine-card ranking. Versus keeps **Whole day**. [Set the default](/en/platform-intro/workflows/shift-management#day-figures).
+
+<a id="day-figures-reset" />
+
+## Why does my day view change back when I reopen the page?
+
+Your page choice is temporary. Each page opens with the company default again. On Machine Day and Machine History, use the arrow on the first shift tab; Timeline Analysis and Organization Statistics have a **Whole day** / **Shift time** switch. Ask an Admin to change the default if your team needs another starting view. [Day figures settings](/en/platform-intro/pages/admin-panel#day-figures).
+
+<a id="day-figures-no-shifts" />
+
+## Why are there no figures or gaps in Shift time?
+
+**No shifts planned on this day** means that day has no shifts to combine. **No shifts planned in this period** means the entire selection has none. In Machine History and Timeline Analysis, days or machines without shifts do not lower shift-time percentage averages; history charts show gaps for those days. Choose **Whole day** to review full days. [Review history](/en/platform-intro/workflows/machine-history-review).
+
+<a id="day-figures-times" />
+
+## What does (+1) mean beside the shift times?
+
+The shift ends on the next day and belongs to the day it started. In **Shift time**, adjacent shifts share one displayed range; separate ranges have a dot between them. Hover over the range to see each shift. Overlapping shifts count shared time more than once in the figures. [Read the time ranges](/en/platform-intro/pages/machine-details).
+
+<a id="versus-whole-day" />
+
+## Why can’t I choose Shift time in Versus?
+
+Versus compares machine timelines on one shared time axis. Its first tab stays **Whole day**, with 00:00 – 24:00, regardless of the company default. Use individual shift tabs for a shift comparison, or Machine History for combined shift figures. [Compare machines](/en/platform-intro/workflows/compare-machines).
+
+<a id="org-rank-cards" />
+
+## Where did the OEE and performance ranking cards go?
+
+The “**Rankings This Period**” panels stay. The “**OEE Rank**” and “**Performance Rank**” cards are gone. Use its period charts to review company results or Versus to compare machines. [Organization Statistics](/en/platform-intro/pages/org-stats).

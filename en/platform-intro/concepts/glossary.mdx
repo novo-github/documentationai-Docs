@@ -187,11 +187,19 @@ Classic machine alerts using conditions, recipients, and email, SMS, or webhook 
 
 [Learn more](/en/platform-intro/pages/alert-rules#outside-shift).
 
-### All Day / Planned
+### Whole day / Shift time
 
-Analytics scope: a full 24-hour day versus scheduled shift time. Compare the same mode.
+**Whole day** counts the full local day from midnight to midnight. **Shift time** combines the shifts of that day. A CNC machine runs two shifts: Early 06:00–14:00 and Late 14:00–22:00, for 16 hours in total. It produces for 12 hours within those shifts. **Whole day**: 12 of 24 hours = 50% availability, because the empty night counts as downtime. **Shift time**: 12 of 16 hours = 75% availability. Neither is wrong: **Whole day** shows unused capacity; **Shift time** shows how well planned time is used.
 
-[Learn more](/en/platform-intro/pages/machine-history).
+These replace the older **All Day** / **Planned** choices in Organization Statistics. The first machine tab previously called **All Shifts** now shows the selected view.
+
+### Day figures / Data display
+
+An Admin sets the opening view in **Admin Panel → Configure Shifts and Scheduling → Shifts → Data display**. It starts as **Whole day**. Your choice on a page is temporary; opening a page again uses the company default.
+
+Version 2 reports and machine-card ranking follow the company default. Versus keeps **Whole day**.
+
+[Learn more](/en/platform-intro/pages/admin-panel#day-figures).
 
 ### API-Access Keys
 

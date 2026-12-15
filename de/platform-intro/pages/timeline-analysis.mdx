@@ -74,6 +74,18 @@ Wenn Sie einen Export anfordern, kann die Berichtserstellung etwas dauern. Dauer
 
 Im Archiv kennzeichnet **Stand** einen aktualisierten Bericht. **Version 2** neben dem Zeitraum bezeichnet dessen Aufbau. Zeigen Sie mit dem Mauszeiger auf eine der beiden Angaben, um die Erklärung zu lesen. Downloads enthalten immer den neuesten Stand. Bereits versendete E-Mails werden nicht erneut versendet. Siehe [Berichtsarchiv](/de/platform-intro/pages/report-archive).
 
+### Tageswerte wählen
+
+Wähle am Umschalter oberhalb der ersten Zusammenfassung **Ganzer Tag** oder **Schichtzeit**. Der erste Reiter und die Zusammenfassung tragen diesen Namen. Werte, Tagesdiagramme, Energie und Stillstandsgründe folgen der Auswahl. Einzelne Schichtreiter zeigen weiterhin eine Schicht.
+
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+
+Ein Admin legt die Startansicht unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** fest. Zunächst gilt **Ganzer Tag**. Deine Auswahl auf einer Seite gilt vorübergehend. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+
+Bei **Schichtzeit** senken Maschinen ohne Schichten an einem Tag dessen Prozentdurchschnitte nicht. Hat keine gewählte Maschine Schichten im Zeitraum, erscheint **In diesem Zeitraum sind keine Schichten geplant**. Aufträge umfassen weiterhin ganze Tage.
+
+Eine Nachtschicht gehört zum Tag ihres Beginns. Aktive Schichten zählen ebenfalls. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt.
+
 <a id="machine-orders" />
 
 ## Aufträge unter jeder Maschine prüfen
@@ -102,7 +114,7 @@ Version 2 enthält Zyklen, Stillstandsgründe sowie im Zeitraum bearbeitete Auft
 
 **Trend-Analyse** zeigt typische Lauflängen je Tagesstunde über die gewählten Tage.
 
-Stillstand bedeutet Leerlauf (orange) oder Aus (rot). **Analyse der Stillstandszeiten (gelabelt)** gruppiert ihn nach Gründen. Eine unbeschriftete Warnung zeigt fehlende Gründe. **Zeitspannen** sind Dauerklassen, etwa 1–5 oder 5–30 Minuten, für **Verteilung der Stillstandszeiten (Ganztägige Daten)**. **Fokusmodus umschalten** vergrößert die Analyse durch Ausblenden umliegender Bedienung.
+Stillstand bedeutet Leerlauf (orange) oder Aus (rot). **Analyse der Stillstandszeiten (gelabelt)** gruppiert ihn nach Gründen. Eine unbeschriftete Warnung zeigt fehlende Gründe. **Zeitspannen** sind Dauerklassen, etwa 1–5 oder 5–30 Minuten, für **Verteilung der Stillstandszeiten (Ganzer Tag)**. **Fokusmodus umschalten** vergrößert die Analyse durch Ausblenden umliegender Bedienung.
 
 Je Maschine und Status (Aus, Leerlauf oder Vorbereitung) erhält der Stillstand zuerst den Grund der Regel, deren Zeitbereich passt. Passt kein Bereich, erhält er den **Standardgrund** dieses Status. Ergibt beides keinen Grund oder bietet die Maschine diesen Grund nicht an, erhält der Stillstand keinen automatischen Grund. Die Wirkung administrativer Typ- und Stufe-1–5-Felder ist unbestätigt. [Berechnungen](/de/platform-intro/concepts/calculations) erklärt AVL, PRO und den gewählten Zeitraum.
 

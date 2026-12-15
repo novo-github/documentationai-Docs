@@ -1,6 +1,6 @@
 ---
 title: "Organisationsstatistiken"
-description: "Ein responsives Organisations-Dashboard für Produktionszustände, Leistungsranglisten und betriebliche Energiekennzahlen."
+description: "Ein responsives Organisations-Dashboard für Produktionszustände, Zeitraumergebnisse und betriebliche Energiekennzahlen."
 ---
 
 ## Überblick
@@ -22,7 +22,6 @@ User öffnen diese Seite über die Hauptnavigation, wenn ihre Rolle es zulässt.
 
 - Die Live-Verteilung der Zustände Produktion, Leerlauf, Stopp und Vorbereitung.
 - Leistungsansichten nach Tag, Woche, Monat, benutzerdefiniertem Datumsbereich oder Schicht.
-- Ranglisten für Maschinen und Maschinenbediener nach OEE und Leistung.
 - Energieverbrauch, Energieverschwendung, zugehörige Kosten und Nennziele.
 - Kennzahlen für betriebliche Auswirkungen und tägliche Energietrends.
 
@@ -73,13 +72,22 @@ Jeder Balken zeigt geschätzte CO₂-Tonnen je Tag, Woche oder Monat für die ge
 ## Was Sie tun können
 
 - Vergleichen Sie die Produktionsleistung über den ausgewählten Zeitraum oder die ausgewählte Schicht.
-- Prüfen Sie Ranglisten für Maschinen und Maschinenbediener.
 - Überwachen Sie Energiekennzahlen und betriebliche Auswirkungen.
 - Nutzen Sie die Seite als Ausgangspunkt, bevor Sie zu spezifischeren Maschinen- oder Berichtseiten wechseln.
 
+### Tageswerte wählen
+
+Wähle am Umschalter **Ganzer Tag** oder **Schichtzeit**. Bei **Schichtzeit** wähle **Alle** für die zusammengefassten Schichten oder eine benannte Schicht für deren Werte. Gemeinsame OEE, Verfügbarkeit und Leistung berücksichtigen die zusammengefasste Zeit. Kurze und lange Schichten tragen entsprechend ihrer Dauer bei.
+
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+
+Ein Admin legt die Startansicht unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** fest. Zunächst gilt **Ganzer Tag**. Deine Auswahl auf einer Seite gilt vorübergehend. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+
+Beim Aktualisieren gilt wieder der Unternehmensstandard und **Alle** ist ausgewählt. Die Bereiche „**Ranglisten in diesem Zeitraum**“ bleiben erhalten. Die Karten „**OEE-Rang**“ und „**Leistungsrang**“ entfallen.
+
 ### Bericht herunterladen
 
-Wähle als Admin neben der Schaltfläche zum Aktualisieren **XLSX herunterladen**. Der Exportdialog heißt ebenfalls **XLSX herunterladen**. Der Bericht enthält alle Maschinen des Unternehmens für den angezeigten Zeitraum, ohne Arbeitsplätze. Die Schichtauswahl **Ganzer Tag** / **Geplant** ändert nicht, welche Maschinen enthalten sind.
+Wähle als Admin neben der Schaltfläche zum Aktualisieren **XLSX herunterladen**. Die Schaltfläche **XLSX herunterladen** ist jetzt weiß und zeigt vor dem Text ein Downloadsymbol. Der Exportdialog heißt ebenfalls **XLSX herunterladen**. Der Bericht enthält alle Maschinen des Unternehmens für den angezeigten Zeitraum, ohne Arbeitsplätze. Die Auswahl der Tageswerte ändert nicht, welche Maschinen enthalten sind. Die Tageswerte in Version 2 folgen dem Unternehmensstandard statt deiner vorübergehenden Auswahl auf dieser Seite.
 
 Wähle zum Beispiel vor einer Besprechung am Montag den letzten Monat als Zeitraum, um den Bericht für alle Maschinen herunterzuladen.
 
@@ -109,7 +117,7 @@ Der Energieverbrauch wird in Kilowattstunden gemessen. **CO₂** ist eine Emissi
 
 Balken- und Kreisdiagramme nach Stillstandsgründen kennzeichnen geplante Gründe mit **Geplant**. Ihre volle Dauer bleibt in Diagrammen und Summen enthalten. Die Kennzeichnung bleibt auch sichtbar, wenn geplante Stillstände in die OEE eingehen. Die [Pauseneinstellungen](/de/platform-intro/pages/break-settings) erklären die Wirkung auf die Kennzahlen.
 
-Das Diagramm der Stillstandsgründe summiert die Gründe des gewählten Zeitraums je Grund über alle Maschinen auf der Seite. Der Reiter **Ganzer Tag** zeigt ganze Tage, **Geplant** die gewählte Schicht. Ohne Gründe erscheint **Keine Stillstandsgründe in diesem Zeitraum**.
+Das Diagramm der Stillstandsgründe summiert die Gründe des gewählten Zeitraums je Grund über alle Maschinen auf der Seite. **Ganzer Tag** zeigt vollständige Tage. **Schichtzeit** zeigt mit **Alle** die zusammengefassten Schichten oder die von dir gewählte benannte Schicht. Ohne Gründe erscheint **Keine Stillstandsgründe in diesem Zeitraum**.
 
 Beschriftungen in Stillstandsdiagrammen enthalten den Code eines Grundes, sofern vorhanden. Kurze Beschriftungen können abgeschnitten sein. Zeigen Sie auf einen Balken oder ein Kreissegment, um Name, Code und Kategorie vollständig zu lesen. Kategorien helfen beim Erkennen der Gründe. Die Diagramme gruppieren weiterhin nach Grund.
 

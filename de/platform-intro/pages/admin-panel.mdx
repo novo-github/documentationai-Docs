@@ -208,6 +208,20 @@ Admins können in der User-Verwaltung des Administrationsbereichs oder der Unter
 
 Der Hinweis zur ausstehenden Änderung zeigt die noch zu bestätigende Adresse. Wählen Sie nach der angezeigten Wartezeit **Erneut senden** oder bei Bedarf **Änderung abbrechen**. Folgen Sie [E-Mail-Adresse ändern](/de/platform-intro/workflows/change-email).
 
+<a id="day-figures" />
+
+## Standard für Tageswerte festlegen
+
+**Nur Admin.** Öffne **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** neben **Pauseneinstellungen**. Wähle unter **Tageswerte** die Option **Ganzer Tag** oder **Schichtzeit** und anschließend **Speichern**.
+
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+
+Dies legt die Startansicht für Maschinenseite, Maschinenhistorie, Zeitleistenanalyse und Organisationsstatistiken fest. Personen mit Zugriff können die Ansicht für die geöffnete Seite wechseln. Berichte in Version 2 verwenden denselben Standard für Tageswerte und den vorherigen Vergleichszeitraum. Auch die Rangfolge der Maschinenkarten folgt dieser Auswahl. Versus behält die ganztägige Ansicht.
+
+Eine Nachtschicht gehört zum Tag ihres Beginns. Aktive Schichten zählen ebenfalls. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt.
+
+Folge [Unternehmensstandard festlegen](/de/platform-intro/workflows/shift-management#day-figures).
+
 ## Schichtpausen verwalten
 
 Die Spalte **Pausen** folgt auf das Schichtende. Sie zeigt Beginn, Ende und Länge jeder Pause in einer eigenen Zeile, in derselben Reihenfolge wie beim Bearbeiten. Ohne Pausen erscheint ein Strich. Eine Pause von 23:30 bis 00:15 zeigt ihre tatsächliche Länge von 45 Minuten.

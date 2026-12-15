@@ -34,6 +34,20 @@ Geben Sie Usern eine detaillierte, datumsbezogene Sicht auf die Live- oder jüng
 
 Wählen Sie den Maschinennamen in der Pfadzeile oben auf der Seite, um eine andere Maschine am selben Tag zu prüfen. Die Liste zeigt nur zugängliche Maschinen, nach Halle gruppiert, sofern es mehrere Gruppen gibt. Ein Häkchen markiert die aktuelle Maschine. Bei mehr als 8 Maschinen grenzt **Maschinen suchen…** die Liste ein. Wählen Sie mit ↑/↓ und Enter; Esc schließt sie. Der gewählte Tag bleibt beim Wechsel erhalten. Folgen Sie [Maschine live überwachen](/de/platform-intro/workflows/live-machine-monitoring).
 
+### Tageswerte wählen
+
+Öffne den Pfeil am ersten Schichtreiter und wähle **Ganzer Tag** oder **Schichtzeit**. Der erste Reiter trägt den gewählten Namen. Die einzelnen Schichtreiter zeigen weiterhin jeweils eine Schicht.
+
+**Ganzer Tag** zählt den vollständigen Tag von Mitternacht bis Mitternacht in der örtlichen Zeit. **Schichtzeit** fasst die Schichten dieses Tages zusammen. Eine CNC-Maschine läuft in zwei Schichten: Frühschicht 06:00–14:00 und Spätschicht 14:00–22:00, zusammen 16 Stunden. Innerhalb dieser Schichten produziert sie 12 Stunden. **Ganzer Tag**: 12 von 24 Stunden = 50 % Verfügbarkeit, weil die ungenutzte Nacht als Stillstand zählt. **Schichtzeit**: 12 von 16 Stunden = 75 % Verfügbarkeit. Beide Ansichten sind richtig: **Ganzer Tag** zeigt ungenutzte Kapazität, **Schichtzeit** zeigt, wie gut die geplante Zeit genutzt wird.
+
+Ein Admin legt die Startansicht unter **Admin-Panel → Schichten und Zeitplanung konfigurieren → Schichten → Datenanzeige** fest. Zunächst gilt **Ganzer Tag**. Deine Auswahl auf einer Seite gilt vorübergehend. Beim erneuten Öffnen gilt wieder der Unternehmensstandard.
+
+Auf dem ersten Reiter zeigt **Schichtzeit** Kennzahlen, Zyklen, Energie und Stillstandsgründe für die zusammengefassten Schichten. Maschinenzeitleiste, Zeitleiste der Stillstandsgründe und stündliches Energiediagramm reichen vom Beginn der ersten bis zum Ende der letzten Schicht. Lücken zwischen Schichten sind grau markiert. Stündliche Energiebalken erscheinen nur für Stunden, die eine Schicht berühren.
+
+Die Zeitanzeige neben den Reitern zeigt für **Ganzer Tag** 00:00 – 24:00. Bei **Schichtzeit** erscheinen direkt aneinander anschließende Schichten als ein Zeitraum. Getrennte Zeiträume sind durch einen Punkt getrennt. (+1) kennzeichnet ein Ende am nächsten Tag. Zeige auf den Zeitraum, um die einzelnen Schichten mit ihren Zeiten zu sehen. Ohne Schichten erscheint **An diesem Tag sind keine Schichten geplant** statt der Werte. Die Zeitanzeige entfällt.
+
+Eine Nachtschicht gehört zum Tag ihres Beginns. Aktive Schichten zählen ebenfalls. Wenn sich zwei Schichten überschneiden, zählen die überlappenden Stunden bei **Schichtzeit** doppelt.
+
 ## Bearbeitete Aufträge und nächste Arbeit
 
 **Gearbeitet** öffnet sich zuerst. Die Ansicht zeigt Arbeitsgänge, die am oben gewählten Datum bearbeitet wurden, laufende Arbeit zuerst und danach die jüngste Arbeit. Ändern Sie den Tag mit der Datumsauswahl der Seite. Die heutige Liste wird während der Ansicht jede Minute aktualisiert. **Frühere Tage in der Maschinenhistorie ansehen** öffnet die längere Betrachtung.
