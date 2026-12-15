@@ -1,0 +1,74 @@
+---
+title: "Einsparpotenzial"
+description: "Lade Pilotergebnisse herunter und prüfe anpassbare Einsparschätzungen für dein Werk."
+---
+
+## Überblick
+
+**Zugriff:** Nur Admin, für das eigene Unternehmen in den ersten 90 Tagen nach dem Anlegen des Unternehmens. Danach wird die Schaltfläche nicht mehr angezeigt.
+
+Öffne die [Organisationsstatistiken](/de/platform-intro/pages/org-stats) und wähle **Excel** neben der Angabe **noch erreichbar**. Der Hinweis lautet **Einsparpotenzial als Excel**.
+
+## Was du sehen kannst
+
+Die Datei **Einsparpotenzial** enthält fünf Blätter: **Potenzial**, **Pilotergebnisse**, **Stillstandsgründe**, **Was du bekommst** und **So haben wir gerechnet**.
+
+Auf dem ersten Blatt zeigt **Mögliche Einsparung pro Jahr** die gesamte geschätzte Einsparspanne. **Pro Maschine und Monat** zeigt den monatlichen Betrag für eine Maschine. **Zusätzliche Kapazität, in Maschinen** drückt die frei werdenden Stunden als entsprechende Maschinenzahl aus. Zeige auf eine Zahl, um die Erklärung im Hinweis zu lesen.
+
+Fünf Quellen tragen zur Gesamtsumme bei:
+
+- **Leerlaufzeit (4 Schritte)**: **Live-Maschinendaten & Analyse**, **Stillstandsgründe & Warnungen**, **Auftragsplanung & ERP-Anbindung** und **Beratung auf Abruf**.
+- **Berichte & Datenerfassung**: weniger Zeit für Berichte und Dateneingabe.
+- **Instandhaltung**: niedrigere Ausgaben für Teile, Service und Überstunden. Störungsstunden zählen bereits zum Leerlauf.
+- **Energie im Leerlauf**: vorhandene Messwerte, sonst eine Schätzung aus Maschinenzuständen und Nennleistung.
+- **Wissen statt Schätzen**: schnellere Vorbereitung bei Wiederholaufträgen, echte Zeiten für Angebote und Pläne, schnellere Einarbeitung und weniger Suchen und Nachfragen.
+
+Zusätzlicher Umsatz wird getrennt gezeigt. Er setzt voraus, dass die frei werdenden Maschinenstunden mit Aufträgen gefüllt werden, und wird nicht zu den Einsparungen addiert.
+
+## Was du tun kannst
+
+Wähle die Exportangaben, lade die Datei herunter und ersetze die gelben Zellen durch eigene Werte. Folge [Einsparpotenzial herunterladen und prüfen](/de/platform-intro/workflows/savings-potential).
+
+### Exportauswahl
+
+| Auswahl | Wirkung |
+| --- | --- |
+| **Sprache** | Wähle Englisch oder Deutsch für die Datei. |
+| **Zeitraum** | Wähle **Erste 4 Wochen**, **Erste 6 Wochen**, **Letzte 4 Wochen**, **Letzte 6 Wochen** oder **Eigener Zeitraum**. Die ersten Wochen beginnen mit der ersten live geschalteten Maschine; die letzten Wochen enden gestern. |
+| **Von** / **Bis** | Lege einen eigenen Zeitraum von 7–92 Tagen einschließlich beider Daten fest. Das Ende muss gestern oder früher sein. |
+| **Maschinen** | Öffne die Auswahl, um Pilotmaschinen festzulegen. Maschinen, die bis zum Ende des Zeitraums noch nicht live waren, sind nicht auswählbar. |
+| **Maschinen im Werk** | Gib optional eine ganze Zahl von 1 bis 10000 ein. Sie füllt eine bearbeitbare gelbe Zelle in Excel. Die gemessenen Pilotsummen bleiben gleich. |
+
+Der empfohlene Zeitraum ist bereits ausgewählt. **kürzer als geplant** bedeutet, dass der vorgeschlagene Zeitraum noch nicht vollständig verfügbar ist. Umfassen die ersten vier und sechs Wochen dieselben Daten, wird nur **Erste 6 Wochen** angeboten.
+
+### Annahmen prüfen
+
+Prüfe auf dem ersten Blatt die Maschinenzahl im Werk und die gelben Zellen für geplante Stunden, Arbeitswochen, Stundensätze und jede Einsparquelle. Änderungen aktualisieren die Schätzungen. Hinweise an den Zahlen erklären ihre Bedeutung; beim Auswählen einer gelben Zelle erscheint eine Eingabehilfe. Ohne Schichten umfassen die geplanten Stunden den ganzen Tag: Trage realistische Stunden für dein Werk ein.
+
+Zum Beispiel trägt ein Admin mit 4 Pilotmaschinen und 25 vergleichbaren Maschinen im Werk unter **Maschinen im Werk** die Zahl 25 ein. Die Datei zeigt, was das ganze Werk einsparen könnte. Die gemessenen Pilotergebnisse beziehen sich weiterhin auf 4 Maschinen.
+
+<a id="pilot-monthly-figures" />
+
+### Pilot- und Monatswerte verstehen
+
+**Im Pilot schon gespart:** erscheint nur, wenn mindestens drei Wochen mit Daten vorliegen und der Leerlauf gesunken ist. **Pilotergebnisse** erklärt, wenn diese Angabe fehlt.
+
+**Jeden Monat ohne Ausbau:** zeigt geschätzte Einsparungen, die jeden Monat auf Maschinen außerhalb des Piloten entgehen. Hat das Werk nicht mehr Maschinen als der Pilot, zeigt **Jeden Monat ohne die nächsten Schritte:** stattdessen das monatliche Potenzial dieser Schritte.
+
+## Ergebnisse und Grenzen
+
+- Wähle **Herunterladen** und lass den Dialog geöffnet, während **Die Excel-Datei wird erstellt …** erscheint. Sobald die Datei bereit ist, beginnt der Download und der Dialog schließt sich.
+- Du kannst nur eine Datei gleichzeitig erstellen lassen. Wähle bei fehlenden Maschinendaten einen späteren Beginn.
+- Schätzungen für das Werk setzen typische Pilotmaschinen voraus. Prüfe die gelben Zellen vor der Weitergabe.
+- Einsparungen aus Leerlauf schließen geplante Stopps, Vorbereitung und Auszeit aus. Einsparungen bei der Vorbereitung gehören zu **Wissen statt Schätzen**.
+- Die Datei enthält keine Angebotspreise, Nettoeinsparung oder Amortisationsrechnung und erscheint nicht im Berichtsarchiv.
+
+## Verwandte Seiten
+
+- [Organisationsstatistiken](/de/platform-intro/pages/org-stats)
+- [Fragen zu Berichten](/de/help-center/faq/reports)
+- [Glossar](/de/platform-intro/concepts/glossary)
+
+## Verwandte Abläufe
+
+- [Einsparpotenzial herunterladen und prüfen](/de/platform-intro/workflows/savings-potential)

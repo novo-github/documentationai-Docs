@@ -126,6 +126,11 @@
                             "title": "Org Stats",
                             "path": "en/platform-intro/pages/org-stats",
                             "icon": "file-text"
+                          },
+                          {
+                            "title": "Savings Potential",
+                            "path": "en/platform-intro/pages/savings-potential",
+                            "icon": "file-text"
                           }
                         ]
                       },
@@ -464,6 +469,11 @@
                           {
                             "title": "Choose, Download and Update Reports",
                             "path": "en/platform-intro/workflows/reports",
+                            "icon": "play-circle"
+                          },
+                          {
+                            "title": "Download and Review Savings Potential",
+                            "path": "en/platform-intro/workflows/savings-potential",
                             "icon": "play-circle"
                           }
                         ]
@@ -832,6 +842,11 @@
                             "title": "Org-stats",
                             "path": "de/platform-intro/pages/org-stats",
                             "icon": "file-text"
+                          },
+                          {
+                            "title": "Einsparpotenzial",
+                            "path": "de/platform-intro/pages/savings-potential",
+                            "icon": "file-text"
                           }
                         ]
                       },
@@ -1170,6 +1185,11 @@
                           {
                             "title": "Berichte wählen, herunterladen und aktualisieren",
                             "path": "de/platform-intro/workflows/reports",
+                            "icon": "play-circle"
+                          },
+                          {
+                            "title": "Einsparpotenzial herunterladen und prüfen",
+                            "path": "de/platform-intro/workflows/savings-potential",
                             "icon": "play-circle"
                           }
                         ]

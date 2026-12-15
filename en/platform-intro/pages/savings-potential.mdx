@@ -1,0 +1,74 @@
+---
+title: "Savings potential"
+description: "Download pilot results and review editable savings estimates for your factory."
+---
+
+## Overview
+
+**Access:** Admin only, for your own company during the first 90 days after the company was created. After that, the button is no longer shown.
+
+Open [Organization Statistics](/en/platform-intro/pages/org-stats) and choose **Excel** next to the **still reachable** figure. Its tooltip is **Savings potential as Excel**.
+
+## What You Can See
+
+The **Savings potential** workbook has five sheets: **Potential**, **Pilot results**, **Downtime reasons**, **What you get** and **How we calculated**.
+
+On the first sheet, **Possible saving per year** shows the total estimated savings range. **Per machine and month** shows the monthly amount for one machine. **Extra capacity, in machines** expresses the freed hours as an equivalent number of machines. Point to a figure to read its explanation in a hover note.
+
+Five sources contribute to the total:
+
+- **Idle time (4 steps)**: **Live machine data & analysis**, **Downtime reasons & alerts**, **Order planning & ERP link** and **Always-on consulting**.
+- **Reports & data entry**: less time preparing reports and entering data.
+- **Maintenance**: lower spending on parts, service and overtime. Breakdown hours already belong to idle time.
+- **Energy while idle**: measured where available, otherwise estimated from machine states and rated power.
+- **Knowledge instead of guesswork**: faster preparation on repeat orders, real times for quotes and plans, faster onboarding, and less searching and asking.
+
+Added revenue is separate. It assumes the freed machine hours are filled with orders and is not added to the savings.
+
+## What You Can Do
+
+Choose your export options, download the workbook and replace the yellow cells with your own figures. Follow [download and review savings potential](/en/platform-intro/workflows/savings-potential).
+
+### Export choices
+
+| Choice | Effect |
+| --- | --- |
+| **Language** | Choose English or German for the workbook. |
+| **Period** | Choose **First 4 weeks**, **First 6 weeks**, **Last 4 weeks**, **Last 6 weeks**, or **Custom**. First periods start when the first machine went live; last periods end yesterday. |
+| **From** / **To** | Set a custom period of 7–92 days, including both dates. The end must be yesterday or earlier. |
+| **Machines** | Expand the selection to choose pilot machines. Machines not yet live by the end of the period are unavailable. |
+| **Machines in the factory** | Optionally enter a whole number from 1 to 10000. It fills an editable yellow cell in Excel. It does not change measured pilot totals. |
+
+The recommended period is already selected. **shorter than planned** means the full suggested period is not available yet. If the first four and six weeks cover the same dates, only **First 6 weeks** is offered.
+
+### Review your assumptions
+
+On the first sheet, check the factory machine count and the yellow cells for planned hours, working weeks, hourly rates and each savings source. Changes update the estimates. Hover notes explain the figures; selecting a yellow cell shows guidance. Without shifts, planned hours cover the whole day: enter realistic hours for your factory.
+
+For example, an Admin with 4 pilot machines and 25 comparable machines in the factory enters 25 under **Machines in the factory**. The workbook shows what the whole factory could save. The measured pilot results still cover 4 machines.
+
+<a id="pilot-monthly-figures" />
+
+### Understand the pilot and monthly figures
+
+**Already saved during the pilot:** appears only when there are at least three weeks with data and idle time went down. **Pilot results** explains when this figure is absent.
+
+**Every month without rollout:** shows the estimated savings missed each month on machines outside the pilot. If the factory has no more machines than the pilot, **Every month without the next steps:** shows the monthly potential of those steps instead.
+
+## Outcomes and Limits
+
+- Select **Download** and keep the dialog open while **Building the workbook…** is shown. The download starts when ready and the dialog closes.
+- You can create only one workbook at a time. With no machine data, try a later start.
+- Factory estimates assume the pilot machines are representative. Check the yellow cells before sharing.
+- Idle-time savings exclude planned stops, preparation and off time. Preparation savings belong to **Knowledge instead of guesswork**.
+- The workbook has no offer prices, net savings or payback calculation and does not appear in the report archive.
+
+## Related Pages
+
+- [Organization Statistics](/en/platform-intro/pages/org-stats)
+- [Report FAQs](/en/help-center/faq/reports)
+- [Glossary](/en/platform-intro/concepts/glossary)
+
+## Related Workflows
+
+- [Download and review savings potential](/en/platform-intro/workflows/savings-potential)
