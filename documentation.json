@@ -623,6 +623,11 @@
                             "title": "Change Your Email Address",
                             "path": "en/platform-intro/workflows/change-email",
                             "icon": "play-circle"
+                          },
+                          {
+                            "title": "Switch Off the Holiday Theme (Christmas Decoration)",
+                            "path": "en/platform-intro/workflows/holiday-theme",
+                            "icon": "play-circle"
                           }
                         ]
                       }
@@ -1343,6 +1348,11 @@
                           {
                             "title": "E-Mail-Adresse ändern",
                             "path": "de/platform-intro/workflows/change-email",
+                            "icon": "play-circle"
+                          },
+                          {
+                            "title": "Feiertags-Design (Weihnachtsdeko) ausschalten",
+                            "path": "de/platform-intro/workflows/holiday-theme",
                             "icon": "play-circle"
                           }
                         ]
