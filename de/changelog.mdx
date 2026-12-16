@@ -6,6 +6,65 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-16" description="v1.5.240" tags={["Funktion", "Verbesserung", "Fehlerbehebung"]}>
+  {/* commits: dd6180c6, bd59b8f3, e584d919, 4fec65d1, 5bf5e1da, 6c647216, 01ba6157, efe9dda1, 9d2989d5, 5775a758, 0c7a6e00, d21d8f7e, 444ac2dd, 2ac4633b, 1eeb612a, 91212494, 4001a061, 18161d6b, d0d2a8e8, 0430cf47, 4bc07733, ca0b7ffc, 498f1ee3, 85b097ca, bd1247df, 35f08176, cb7fae01, bf6b5068, 6e18ca27, 6ee210cb, 48922212, 4f0d387b, 0ec529e9, d7c9c105, 07509c99, 7f116215, 9de1e526, 54ebc1ce, 48869fe6, 1961e2ca, 416e516c, 09f8d679, 91495b2f, 608e75ab, 4f4b7106 */}
+
+  **Release-Zeitraum:** 15.–16. Dezember 2026
+
+  ### Neue Funktionen
+
+  #### [Passende Fragen und Routinen-Ideen finden](/de/platform-intro/pages/chat-history#suggested-questions)
+  {/* feature: assistant-suggestions */}
+
+  Ein leerer Chat bietet jetzt **Für dich vorgeschlagen**, passend zu deiner Rolle und den verfügbaren Unternehmensdaten. **Mehr Ideen** öffnet Fragen nach Themen. Wähle eine Zeile zum Fragen oder ihr Uhrsymbol zum Vorbereiten einer Routine. Auch **Als Routine einrichten** unter einer passenden Antwort startet einen Vorschlag. Prüfe ihn und wähle **Behalten**, bevor die Routine läuft. [Routine erstellen](/de/platform-intro/workflows/assistant-routines).
+
+  Gesperrte Vorschläge nennen den ausgeschalteten Bereich. Admins können ihn auf der Karte nach einer Bestätigung einschalten. Danach können alle Personen mit Zugang zum Assistenten im Rahmen ihrer Seiten- und Maschinenrechte dazu fragen. User und Maschinenbediener können mit **Meinen Admin informieren** eine Nachricht in der Glocke senden, einmal pro Person und Bereich innerhalb von 24 Stunden. [Datenzugriff freigeben](/de/platform-intro/workflows/assistant-data-access).
+
+  #### [Ungefähre Kosten verlorener Zeit sehen](/de/platform-intro/pages/admin-panel#ai-settings)
+  {/* feature: assistant-value */}
+
+  Antworten zu verlorener Zeit können jetzt eine kurze Kostenschätzung anhand des Stundensatzes pro Maschine und der Unternehmenswährung enthalten. Die Zeile nennt den verwendeten Satz. Das gilt auch für Routinen. Ohne positiven Satz erscheint keine Schätzung.
+
+  Admins können unter **Admin-Panel → K.I. → KI-Assistent** die Option **Kosten in Antworten nennen** ausschalten und **Speichern** wählen. Sie ist zunächst eingeschaltet.
+
+  #### [Nach der Antwort einen nächsten Schritt wählen](/de/platform-intro/pages/chat-history#next-step)
+  {/* feature: assistant-next-step */}
+
+  Eine Antwort kann jetzt eine passende Seite zum Fortfahren anbieten, etwa einen Maschinentag mit Stillständen ohne Grund oder einen gefährdeten Auftrag. Die Karte wartet auf deine Auswahl, auch wenn **Seiten öffnen** auf **Automatisch** steht. Ergebnisse aus Routinen bieten diese Seitenkarten nicht an. Ein vorbereitetes Ticket benötigt weiterhin deine Prüfung und Bestätigung.
+
+  ### Verbesserungen
+
+  #### [Fehlende Daten und unvollständige Antworten verstehen](/de/platform-intro/pages/chat-history#missing-data)
+  {/* feature: assistant-data-access */}
+
+  Der Assistent erklärt jetzt, welche Daten er nicht nutzen kann und ob Unternehmenseinstellungen, der Seitenzugriff deines Kontos oder eine vorübergehende Störung die Antwort verhindern. Admins erhalten Hinweise auf die passenden Einstellungen. Andere Personen erfahren, dass sie einen Admin fragen müssen. Der Assistent sagt dir, wenn eine Antwort nur einen Teil der Daten umfasst.
+
+  Admins finden unter **Admin-Panel → K.I. → KI-Assistent** jetzt **Zugriff für alle Bereiche** (bisher **Ausgangspunkt**).
+
+  #### [Im Assistenten zu letzten Unterhaltungen zurückkehren](/de/platform-intro/pages/chat-history#recent-chats)
+  {/* feature: assistant-recent-chats */}
+
+  Öffne **Letzte Chats** in der Kopfzeile des Assistenten. Neben den Titeln steht kurz, wie lange sie zurückliegen. Scrolle für weitere Chats oder wähle **Alle Chats**, sofern du Zugriff auf die Verlaufsseite hast. Im seitlichen Chat lädt Scrollen nach oben ältere Nachrichten. Deine Leseposition bleibt erhalten. Die Credit-Anzeige steht jetzt neben dem Plus zum Starten eines neuen Chats.
+
+  ### Fehlerbehebungen
+
+  #### [Vor dem Fortfahren die vollständige Antwort lesen](/de/platform-intro/pages/chat-history#next-step)
+  {/* feature: assistant-answer-visibility */}
+
+  Antworten, die Daten lesen und eine Seite als nächsten Schritt anbieten, zeigen jetzt den Antworttext statt nur auf eine Karte oder eine nicht sichtbare Antwort zu verweisen.
+
+  #### [Vorgeschlagene Fragen auch im hellen Modus klar erkennen](/de/platform-intro/pages/chat-history#suggested-questions)
+  {/* feature: assistant-suggestion-colours */}
+
+  Die Symbole vorgeschlagener Fragen behalten jetzt im hellen Modus ihre Farben.
+
+  #### [Noch laufende Stillstände berücksichtigen](/de/platform-intro/pages/chat-history#routines)
+  {/* feature: assistant-stop-watch */}
+
+  Routinen-Prüfungen berücksichtigen jetzt einen noch laufenden Stillstand, solange die Maschine im Leerlauf ist und der Stillstand in den Prüfzeitraum fällt.
+
+</Update>
+
 <Update label="2026-12-16" description="v1.5.238" tags={["Verbesserung"]}>
   {/* commits: a2cb0e73 */}
 

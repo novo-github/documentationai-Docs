@@ -6,6 +6,65 @@ toc: false
 
 ## Releases
 
+<Update label="2026-12-16" description="v1.5.240" tags={["feature", "improvement", "fix"]}>
+  {/* commits: dd6180c6, bd59b8f3, e584d919, 4fec65d1, 5bf5e1da, 6c647216, 01ba6157, efe9dda1, 9d2989d5, 5775a758, 0c7a6e00, d21d8f7e, 444ac2dd, 2ac4633b, 1eeb612a, 91212494, 4001a061, 18161d6b, d0d2a8e8, 0430cf47, 4bc07733, ca0b7ffc, 498f1ee3, 85b097ca, bd1247df, 35f08176, cb7fae01, bf6b5068, 6e18ca27, 6ee210cb, 48922212, 4f0d387b, 0ec529e9, d7c9c105, 07509c99, 7f116215, 9de1e526, 54ebc1ce, 48869fe6, 1961e2ca, 416e516c, 09f8d679, 91495b2f, 608e75ab, 4f4b7106 */}
+
+  **Release period:** December 15–16, 2026
+
+  ### New Features
+
+  #### [Find useful questions and routine ideas](/en/platform-intro/pages/chat-history#suggested-questions)
+  {/* feature: assistant-suggestions */}
+
+  An empty chat now offers **Suggested for you**, suited to your role and your company’s available data. **More ideas** opens questions grouped by topic. Choose a row to ask, or its clock icon to prepare a routine. **Set up as routine** under a suitable answer also starts a proposal; review it and choose **Keep** before it runs. [Create a routine](/en/platform-intro/workflows/assistant-routines).
+
+  Locked suggestions name the area that is switched off. Admins can enable it from the card after confirming; everyone with assistant access can then ask about it within their own page and machine access. People with the User or Machine operator role can choose **Let my admin know** to send a bell request, once per person and area per 24 hours. [Restore data access](/en/platform-intro/workflows/assistant-data-access).
+
+  #### [See an approximate cost for lost time](/en/platform-intro/pages/admin-panel#ai-settings)
+  {/* feature: assistant-value */}
+
+  Answers about lost time can now include one short cost estimate using your company’s cost per machine hour and currency. The line names the rate used; routine answers can include it too. Without a positive rate, no estimate appears.
+
+  Admins can switch off **Mention costs in answers** under **Admin Panel → A.I. → AI assistant**, then choose **Save**. It starts on.
+
+  #### [Take one next step after an answer](/en/platform-intro/pages/chat-history#next-step)
+  {/* feature: assistant-next-step */}
+
+  An answer can now offer one relevant page to continue, such as a machine day with stops needing reasons or an order at risk. The card waits for your choice even when **Opening pages** is **Automatic**. Routine results do not offer these page cards. A prepared ticket still needs your review and confirmation.
+
+  ### Improvements
+
+  #### [Understand missing data and incomplete answers](/en/platform-intro/pages/chat-history#missing-data)
+  {/* feature: assistant-data-access */}
+
+  The assistant now explains which data it cannot use and whether company settings, your account’s page access or a temporary fault prevent an answer. Admins get guidance for the relevant settings; everyone else is told to ask an Admin. The assistant tells you when an answer covers only part of the data.
+
+  Admins now find **Access for all areas** (previously **Starting point**) in **Admin Panel → A.I. → AI assistant**.
+
+  #### [Return to recent conversations from the assistant](/en/platform-intro/pages/chat-history#recent-chats)
+  {/* feature: assistant-recent-chats */}
+
+  Open **Recent chats** in the assistant header to see titles with a short age. Scroll for more or choose **All chats** if you have access to the history page. In the side panel, scrolling up loads older messages while keeping your reading position. The credits ring now sits beside the plus button for a new chat.
+
+  ### Fixes
+
+  #### [Read the full answer before continuing](/en/platform-intro/pages/chat-history#next-step)
+  {/* feature: assistant-answer-visibility */}
+
+  Answers that read data and offer a next-step page now show the answer text, instead of only referring to a card or an answer that was not visible.
+
+  #### [Keep suggested questions clear in light mode](/en/platform-intro/pages/chat-history#suggested-questions)
+  {/* feature: assistant-suggestion-colours */}
+
+  Suggested-question icons now keep their colours in light mode.
+
+  #### [Include stops that are still ongoing](/en/platform-intro/pages/chat-history#routines)
+  {/* feature: assistant-stop-watch */}
+
+  Routine checks now include an ongoing stop while the machine is idle and the stop falls within the check’s period.
+
+</Update>
+
 <Update label="2026-12-16" description="v1.5.238" tags={["improvement"]}>
   {/* commits: a2cb0e73 */}
 

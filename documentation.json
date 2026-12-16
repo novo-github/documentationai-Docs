@@ -523,6 +523,11 @@
                             "icon": "git-branch"
                           },
                           {
+                            "title": "Restore the Assistant’s Access to Data",
+                            "path": "en/platform-intro/workflows/assistant-data-access",
+                            "icon": "git-branch"
+                          },
+                          {
                             "title": "Handle a Notification or Create a Ticket",
                             "path": "en/platform-intro/workflows/handle-notifications",
                             "icon": "git-branch"
@@ -1236,6 +1241,11 @@
                           {
                             "title": "Routine im Assistenten erstellen und verwalten",
                             "path": "de/platform-intro/workflows/assistant-routines",
+                            "icon": "git-branch"
+                          },
+                          {
+                            "title": "Datenzugriff des Assistenten freigeben",
+                            "path": "de/platform-intro/workflows/assistant-data-access",
                             "icon": "git-branch"
                           },
                           {
